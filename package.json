@@ -1,0 +1,37 @@
+{
+  "name": "cn-edu-app",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:types": "supabase gen types typescript --local > src/lib/supabase/database.types.ts",
+    "import": "tsx scripts/import-content.ts",
+    "build:hsk": "tsx scripts/build-hsk.ts",
+    "validate": "tsx scripts/validate-content.ts",
+    "import:hsk": "for l in 1 2 3 4 5 6; do tsx scripts/import-content.ts --file data/hsk/hsk$l.json --level $l --prune || exit 1; done"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "hanzi-writer": "^3.7.3",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "pinyin-pro": "^3.29.5",
+    "tailwindcss": "^4.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

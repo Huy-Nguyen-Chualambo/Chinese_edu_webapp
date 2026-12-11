@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "hsk5-nghe-thue-nha",
+    "hsk_level": 5,
+    "sort_order": 1,
+    "title_vi": "Đi xem nhà thuê",
+    "title_hanzi": "租房子",
+    "audio_url": null,
+    "lines": [
+      {"speaker": "A", "hanzi": "您好，我在网上看到这套房子在出租，想来看看。", "pinyin": "Nín hǎo, wǒ zài wǎngshang kàndào zhè tào fángzi zài chūzū, xiǎng lái kànkan.", "vi": "Chào anh, tôi thấy trên mạng căn hộ này đang cho thuê nên muốn đến xem."},
+      {"speaker": "B", "hanzi": "欢迎！房子面积八十平方米，两个卧室，装修是去年刚做的。", "pinyin": "Huānyíng! Fángzi miànjī bāshí píngfāngmǐ, liǎng ge wòshì, zhuāngxiū shì qùnián gāng zuò de.", "vi": "Chào mừng! Căn hộ rộng tám mươi mét vuông, có hai phòng ngủ, năm ngoái mới sửa sang."},
+      {"speaker": "A", "hanzi": "环境挺不错的，就是离地铁站好像有点儿远。", "pinyin": "Huánjìng tǐng búcuò de, jiùshì lí dìtiě zhàn hǎoxiàng yǒudiǎnr yuǎn.", "vi": "Môi trường khá tốt, chỉ là hình như hơi xa ga tàu điện ngầm."},
+      {"speaker": "B", "hanzi": "步行大概十五分钟。不过小区门口就有公交车站，交通还算方便。", "pinyin": "Bùxíng dàgài shíwǔ fēnzhōng. Búguò xiǎoqū ménkǒu jiù yǒu gōngjiāo chēzhàn, jiāotōng hái suàn fāngbiàn.", "vi": "Đi bộ khoảng mười lăm phút. Có điều ngay cổng khu có bến xe buýt, giao thông cũng khá tiện."},
+      {"speaker": "A", "hanzi": "租金每个月多少？包括物业费吗？", "pinyin": "Zūjīn měi ge yuè duōshao? Bāokuò wùyè fèi ma?", "vi": "Tiền thuê mỗi tháng bao nhiêu? Có bao gồm phí quản lý không?"},
+      {"speaker": "B", "hanzi": "每个月四千，物业费包括在内，押金是一个月的租金。", "pinyin": "Měi ge yuè sìqiān, wùyè fèi bāokuò zàinèi, yājīn shì yí ge yuè de zūjīn.", "vi": "Mỗi tháng bốn nghìn, đã bao gồm phí quản lý, tiền cọc là một tháng tiền thuê."},
+      {"speaker": "A", "hanzi": "价格比我预计的高了一点儿。如果我签一年的合同，能不能便宜些？", "pinyin": "Jiàgé bǐ wǒ yùjì de gāole yìdiǎnr. Rúguǒ wǒ qiān yì nián de hétong, néng bu néng piányi xiē?", "vi": "Giá cao hơn tôi dự tính một chút. Nếu tôi ký hợp đồng một năm thì có thể rẻ hơn chút không?"},
+      {"speaker": "B", "hanzi": "签一年的话，可以每个月少收两百。", "pinyin": "Qiān yì nián de huà, kěyǐ měi ge yuè shǎo shōu liǎngbǎi.", "vi": "Nếu ký một năm thì mỗi tháng có thể bớt hai trăm."},
+      {"speaker": "A", "hanzi": "好的，我回去跟家人商量一下，明天给您回复。", "pinyin": "Hǎo de, wǒ huíqù gēn jiārén shāngliang yíxià, míngtiān gěi nín huífù.", "vi": "Được, tôi về bàn với gia đình rồi mai trả lời anh."}
+    ]
+  },
+  {
+    "slug": "hsk5-nghe-thoi-quen-doc-sach",
+    "hsk_level": 5,
+    "sort_order": 2,
+    "title_vi": "Thói quen đọc sách",
+    "title_hanzi": "读书的习惯",
+    "audio_url": null,
+    "lines": [
+      {"speaker": null, "hanzi": "如今，越来越多的人习惯在手机上看新闻、刷视频，很少有时间安静地读一本书。", "pinyin": "Rújīn, yuèláiyuè duō de rén xíguàn zài shǒujī shang kàn xīnwén, shuā shìpín, hěn shǎo yǒu shíjiān ānjìng de dú yì běn shū.", "vi": "Ngày nay, ngày càng nhiều người quen đọc tin và lướt video trên điện thoại, hiếm khi có thời gian yên tĩnh đọc một cuốn sách."},
+      {"speaker": null, "hanzi": "我曾经也是这样，每天花好几个小时上网，看完却什么都记不住。", "pinyin": "Wǒ céngjīng yě shì zhèyàng, měi tiān huā hǎo jǐ ge xiǎoshí shàngwǎng, kànwán què shénme dōu jì bu zhù.", "vi": "Tôi cũng từng như vậy, mỗi ngày mất mấy tiếng lên mạng, xem xong lại chẳng nhớ được gì."},
+      {"speaker": null, "hanzi": "后来，一位朋友建议我每天睡觉前读二十分钟书。", "pinyin": "Hòulái, yí wèi péngyou jiànyì wǒ měi tiān shuìjiào qián dú èrshí fēnzhōng shū.", "vi": "Về sau, một người bạn khuyên tôi mỗi ngày đọc sách hai mươi phút trước khi ngủ."},
+      {"speaker": null, "hanzi": "刚开始的时候，我很难坚持，看着看着就想拿起手机。", "pinyin": "Gāng kāishǐ de shíhou, wǒ hěn nán jiānchí, kànzhe kànzhe jiù xiǎng náqǐ shǒujī.", "vi": "Lúc mới bắt đầu, tôi rất khó kiên trì, đọc được một lúc là lại muốn cầm điện thoại lên."},
+      {"speaker": null, "hanzi": "哪怕只读几页，我也要求自己每天都读。", "pinyin": "Nǎpà zhǐ dú jǐ yè, wǒ yě yāoqiú zìjǐ měi tiān dōu dú.", "vi": "Dù chỉ đọc vài trang, tôi cũng bắt mình ngày nào cũng đọc."},
+      {"speaker": null, "hanzi": "渐渐地，读书成了我生活的一部分，我的睡眠也比以前好多了。", "pinyin": "Jiànjiàn de, dú shū chéngle wǒ shēnghuó de yí bùfen, wǒ de shuìmián yě bǐ yǐqián hǎo duō le.", "vi": "Dần dần, đọc sách trở thành một phần cuộc sống của tôi, giấc ngủ cũng tốt hơn trước nhiều."},
+      {"speaker": null, "hanzi": "由此可见，好习惯一旦养成，就会给生活带来很大的变化。", "pinyin": "Yóucǐ kějiàn, hǎo xíguàn yídàn yǎngchéng, jiù huì gěi shēnghuó dàilái hěn dà de biànhuà.", "vi": "Từ đó có thể thấy, thói quen tốt một khi đã hình thành sẽ mang lại thay đổi lớn cho cuộc sống."}
+    ]
+  }
+]

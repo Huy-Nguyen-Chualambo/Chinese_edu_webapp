@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "hsk5-de-thi-thu-mini",
+    "hsk_level": 5,
+    "title_vi": "Đề thi thử mini HSK 5",
+    "time_limit_min": 35,
+    "pass_score": 60,
+    "questions": [
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói muốn làm gì?",
+        "tts_text": "这件衣服太小了，我想换一件大一点儿的。",
+        "options": [
+          "Đổi cỡ to hơn",
+          "Trả lại lấy tiền",
+          "Mua thêm một bộ",
+          "Sửa quần áo"
+        ],
+        "answer": "Đổi cỡ to hơn",
+        "points": 6,
+        "explanation_vi": "换一件大一点儿的 — đổi cái to hơn."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Vì sao trận đấu bị hoãn?",
+        "tts_text": "由于下了一场暴雨，比赛推迟到了明天。",
+        "options": [
+          "Vì cầu thủ bị thương",
+          "Vì mưa lớn",
+          "Vì sân hỏng",
+          "Vì ít khán giả"
+        ],
+        "answer": "Vì mưa lớn",
+        "points": 6,
+        "explanation_vi": "由于下了一场暴雨 — do có trận mưa lớn."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Thái độ của người nói thế nào?",
+        "tts_text": "这么简单的题，他居然做错了，真让人想不到。",
+        "options": [
+          "Hài lòng",
+          "Không quan tâm",
+          "Tức giận",
+          "Ngạc nhiên"
+        ],
+        "answer": "Ngạc nhiên",
+        "points": 6,
+        "explanation_vi": "居然 — không ngờ (ngoài dự đoán)."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói khuyên điều gì?",
+        "tts_text": "带上伞吧，万一下雨就麻烦了。",
+        "options": [
+          "Ở nhà",
+          "Đi sớm",
+          "Mặc thêm áo",
+          "Mang ô phòng khi mưa"
+        ],
+        "answer": "Mang ô phòng khi mưa",
+        "points": 6,
+        "explanation_vi": "万一 — lỡ như."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Kết quả uống thuốc thế nào?",
+        "tts_text": "吃了药以后，他的病不但没有好，反而更严重了。",
+        "options": [
+          "Khỏi hẳn",
+          "Nặng hơn",
+          "Đỡ một chút",
+          "Không thay đổi"
+        ],
+        "answer": "Nặng hơn",
+        "points": 6,
+        "explanation_vi": "不但没有……反而…… — không những không… mà còn…."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói làm gì mỗi ngày?",
+        "tts_text": "哪怕工作再忙，我每天也要读半个小时书。",
+        "options": [
+          "Làm thêm giờ",
+          "Chạy bộ nửa tiếng",
+          "Đọc sách nửa tiếng",
+          "Nấu ăn"
+        ],
+        "answer": "Đọc sách nửa tiếng",
+        "points": 6,
+        "explanation_vi": "哪怕……也…… — dù… cũng…."
+      },
+      {
+        "section": "reading",
+        "prompt": "“坚持” nghĩa là:",
+        "options": [
+          "kiên trì",
+          "từ bỏ",
+          "khuyến khích",
+          "chuẩn bị"
+        ],
+        "answer": "kiên trì",
+        "points": 7
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 别怪他了，他___还是个孩子。",
+        "options": [
+          "毕竟",
+          "居然",
+          "果然",
+          "根本"
+        ],
+        "answer": "毕竟",
+        "points": 7,
+        "explanation_vi": "毕竟 — dù sao thì."
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 这个习惯___养成，就很难改变。",
+        "options": [
+          "一旦",
+          "万一",
+          "假如",
+          "尽管"
+        ],
+        "answer": "一旦",
+        "points": 7,
+        "explanation_vi": "一旦……就…… — một khi… thì…."
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 他连饭都没吃，___他有多忙。",
+        "options": [
+          "因而",
+          "从而",
+          "可见",
+          "反而"
+        ],
+        "answer": "可见",
+        "points": 7,
+        "explanation_vi": "可见 — có thể thấy."
+      },
+      {
+        "section": "reading",
+        "prompt": "“Tôi muốn đổi một trăm tệ này thành tiền lẻ.” — câu nào dùng đúng cấu trúc 把…换成…?",
+        "options": [
+          "我想换成零钱把这一百块。",
+          "我想把这一百块换零钱成。",
+          "我想把这一百块换成零钱。",
+          "把我想这一百块换成零钱。"
+        ],
+        "answer": "我想把这一百块换成零钱。",
+        "points": 7,
+        "explanation_vi": "把 + O1 + 换成 + O2."
+      },
+      {
+        "section": "reading",
+        "prompt": "Đọc: 小明以前每天熬夜，后来身体越来越差。现在他每天十一点以前睡觉，精神好多了。Câu nào đúng?",
+        "options": [
+          "Tiểu Minh vẫn thức khuya",
+          "Tiểu Minh ngủ trước 11 giờ và khỏe hơn",
+          "Tiểu Minh bị ốm nặng",
+          "Tiểu Minh thích đọc sách ban đêm"
+        ],
+        "answer": "Tiểu Minh ngủ trước 11 giờ và khỏe hơn",
+        "points": 7
+      },
+      {
+        "section": "writing",
+        "prompt": "Viết chữ Hán cho “zhēnxī” (trân trọng):",
+        "options": [],
+        "answer": "珍惜",
+        "points": 11
+      },
+      {
+        "section": "writing",
+        "prompt": "Sắp xếp và viết lại thành câu: 越来越 / 天气 / 了 / 暖和",
+        "options": [],
+        "answer": "天气越来越暖和了",
+        "points": 11,
+        "explanation_vi": "越来越 + tính từ + 了."
+      }
+    ]
+  }
+]

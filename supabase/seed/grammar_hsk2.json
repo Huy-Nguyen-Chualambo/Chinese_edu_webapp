@@ -1,0 +1,4425 @@
+[
+ {
+  "slug": "hsk2-cau-so-sanh-bi",
+  "hsk_level": 2,
+  "sort_order": 1,
+  "title_hanzi": "比较句",
+  "title_pinyin": "bǐjiàojù",
+  "title_vi": "Câu so sánh: 比, 有/没有 … (这么/那么)",
+  "summary_vi": "Câu so sánh hơn dùng A 比 B + tính từ; muốn nói hơn bao nhiêu thì đặt số lượng hoặc 一点儿/多了 sau tính từ. Câu A 有/没有 B (这么/那么) + tính từ nói A bằng/không bằng B. Khi so sánh cách làm một việc, dùng A 比 B + động từ + 得 + tính từ hoặc A + động từ + 得 + 比 B + tính từ.",
+  "patterns": [
+   {
+    "formula": "A 比 B + Tính từ",
+    "explanation_vi": "A hơn B về một tính chất. Trước tính từ KHÔNG dùng 很/非常/太; muốn nhấn mạnh thì dùng 还.",
+    "examples": [
+     {
+      "hanzi": "哥哥比我高。",
+      "pinyin": "Gēge bǐ wǒ gāo.",
+      "vi": "Anh trai cao hơn tôi."
+     },
+     {
+      "hanzi": "今天比昨天冷。",
+      "pinyin": "Jīntiān bǐ zuótiān lěng.",
+      "vi": "Hôm nay lạnh hơn hôm qua."
+     },
+     {
+      "hanzi": "这个饭馆比那个饭馆还便宜。",
+      "pinyin": "Zhège fànguǎn bǐ nàge fànguǎn hái piányi.",
+      "vi": "Quán cơm này còn rẻ hơn quán kia."
+     }
+    ]
+   },
+   {
+    "formula": "A 比 B + Tính từ + Số lượng / 一点儿 / 多了",
+    "explanation_vi": "Nói rõ chênh lệch: số lượng (三岁, 十块), hơi hơn (一点儿) hoặc hơn nhiều (多了 / 得多).",
+    "examples": [
+     {
+      "hanzi": "我哥哥比我大三岁。",
+      "pinyin": "Wǒ gēge bǐ wǒ dà sān suì.",
+      "vi": "Anh tôi lớn hơn tôi ba tuổi."
+     },
+     {
+      "hanzi": "这件衣服比那件贵一百块。",
+      "pinyin": "Zhè jiàn yīfu bǐ nà jiàn guì yìbǎi kuài.",
+      "vi": "Bộ quần áo này đắt hơn bộ kia một trăm tệ."
+     },
+     {
+      "hanzi": "坐地铁比坐公交车快多了。",
+      "pinyin": "Zuò dìtiě bǐ zuò gōngjiāochē kuài duō le.",
+      "vi": "Đi tàu điện ngầm nhanh hơn đi xe buýt nhiều."
+     }
+    ]
+   },
+   {
+    "formula": "A 有 / 没有 B (这么 / 那么) + Tính từ",
+    "explanation_vi": "A bằng / không bằng B. 这么 dùng khi B ở gần người nói, 那么 khi B ở xa hoặc không có mặt.",
+    "examples": [
+     {
+      "hanzi": "弟弟有我这么高了。",
+      "pinyin": "Dìdi yǒu wǒ zhème gāo le.",
+      "vi": "Em trai đã cao bằng tôi rồi."
+     },
+     {
+      "hanzi": "北京没有这里那么热。",
+      "pinyin": "Běijīng méiyǒu zhèlǐ nàme rè.",
+      "vi": "Bắc Kinh không nóng bằng ở đây."
+     }
+    ]
+   },
+   {
+    "formula": "A 比 B + Động từ + 得 + Tính từ · A + Động từ + 得 + 比 B + Tính từ",
+    "explanation_vi": "So sánh cách làm một việc. 比 B có thể đứng trước động từ hoặc sau 得, nghĩa như nhau.",
+    "examples": [
+     {
+      "hanzi": "小明比我跑得快。",
+      "pinyin": "Xiǎomíng bǐ wǒ pǎo de kuài.",
+      "vi": "Tiểu Minh chạy nhanh hơn tôi."
+     },
+     {
+      "hanzi": "她唱得比我好。",
+      "pinyin": "Tā chàng de bǐ wǒ hǎo.",
+      "vi": "Cô ấy hát hay hơn tôi."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "他比我很高。",
+    "right": "他比我高。",
+    "note": "Câu có 比 không dùng 很, 非常, 太 trước tính từ."
+   },
+   {
+    "wrong": "我比他三岁大。",
+    "right": "我比他大三岁。",
+    "note": "Số lượng chênh lệch đứng SAU tính từ."
+   },
+   {
+    "wrong": "我不比他高。",
+    "right": "我没有他高。",
+    "note": "Muốn nói “không cao bằng” thì dùng 没有; 不比 mang nghĩa phản bác khác."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "比",
+    "b": "没有",
+    "note": "A 比 B 高: A cao hơn B. A 没有 B 高: A không cao bằng B."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "哥哥___我高。(Anh trai cao hơn tôi)",
+    "options": [
+     "比",
+     "给",
+     "跟",
+     "有"
+    ],
+    "answer": "比"
+   },
+   {
+    "kind": "choice",
+    "prompt": "今天比昨天___。(Hôm nay lạnh hơn hôm qua)",
+    "options": [
+     "很冷",
+     "冷",
+     "非常冷",
+     "太冷"
+    ],
+    "answer": "冷",
+    "explanation_vi": "Sau 比 không dùng 很/非常/太."
+   },
+   {
+    "kind": "choice",
+    "prompt": "我比他大___。(Tôi lớn hơn anh ấy hai tuổi)",
+    "options": [
+     "很多",
+     "两个岁",
+     "两岁",
+     "一些岁"
+    ],
+    "answer": "两岁"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___他高。(Tôi không cao bằng anh ấy)",
+    "options": [
+     "没比",
+     "不比",
+     "不有",
+     "没有"
+    ],
+    "answer": "没有"
+   },
+   {
+    "kind": "choice",
+    "prompt": "坐飞机比坐火车快___。(Đi máy bay nhanh hơn tàu hỏa nhiều)",
+    "options": [
+     "多了",
+     "太",
+     "很多",
+     "非常"
+    ],
+    "answer": "多了"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这里没有北京___冷。(Ở đây không lạnh bằng Bắc Kinh)",
+    "options": [
+     "为什么",
+     "那么",
+     "什么",
+     "怎么"
+    ],
+    "answer": "那么"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他跑___比我快。(Anh ấy chạy nhanh hơn tôi)",
+    "options": [
+     "的",
+     "了",
+     "得",
+     "地"
+    ],
+    "answer": "得"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "他比我很忙。",
+     "他比我一点儿忙。",
+     "他比我太忙。",
+     "他比我忙一点儿。"
+    ],
+    "answer": "他比我忙一点儿。"
+   },
+   {
+    "kind": "fill",
+    "prompt": "这个苹果___那个大。(Quả táo này to hơn quả kia)",
+    "answer": "比"
+   },
+   {
+    "kind": "fill",
+    "prompt": "她的汉字写得___我好。(Chữ Hán cô ấy viết đẹp hơn tôi)",
+    "answer": "比"
+   },
+   {
+    "kind": "fill",
+    "prompt": "弟弟已经有我___高了。(Em trai đã cao bằng tôi — ở gần người nói)",
+    "answer": "这么"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Hôm nay nóng hơn hôm qua.",
+    "options": [
+     "热",
+     "比",
+     "今天",
+     "昨天"
+    ],
+    "answer": "今天比昨天热"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy lớn hơn tôi ba tuổi.",
+    "options": [
+     "他",
+     "大",
+     "比我",
+     "三岁"
+    ],
+    "answer": "他比我大三岁"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi không cao bằng anh trai.",
+    "options": [
+     "高",
+     "没有",
+     "哥哥",
+     "我"
+    ],
+    "answer": "我没有哥哥高"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Mẹ nấu cơm ngon hơn bố.",
+    "options": [
+     "做得",
+     "好",
+     "妈妈",
+     "比爸爸"
+    ],
+    "answer": "妈妈做得比爸爸好"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-tro-tu-guo",
+  "hsk_level": 2,
+  "sort_order": 2,
+  "title_hanzi": "动态助词“过”",
+  "title_pinyin": "dòngtài zhùcí “guo”",
+  "title_vi": "Trợ từ 过: đã từng trải qua",
+  "summary_vi": "Động từ + 过 diễn tả một trải nghiệm đã từng có trong quá khứ (“đã từng”). Phủ định: 没(有) + động từ + 过. Câu hỏi: … 过 … 吗? hoặc … 过 … 没有? Số lần đặt sau 过: 去过两次.",
+  "patterns": [
+   {
+    "formula": "Chủ ngữ + Động từ + 过 + Tân ngữ",
+    "explanation_vi": "Nhấn mạnh kinh nghiệm: việc này đã xảy ra ít nhất một lần.",
+    "examples": [
+     {
+      "hanzi": "我去过中国。",
+      "pinyin": "Wǒ qùguo Zhōngguó.",
+      "vi": "Tôi đã từng đến Trung Quốc."
+     },
+     {
+      "hanzi": "他吃过北京的饺子。",
+      "pinyin": "Tā chīguo Běijīng de jiǎozi.",
+      "vi": "Anh ấy đã từng ăn sủi cảo Bắc Kinh."
+     },
+     {
+      "hanzi": "我们在北京见过。",
+      "pinyin": "Wǒmen zài Běijīng jiànguo.",
+      "vi": "Chúng ta đã từng gặp nhau ở Bắc Kinh."
+     }
+    ]
+   },
+   {
+    "formula": "没(有) + Động từ + 过 + Tân ngữ",
+    "explanation_vi": "Chưa từng. Giữ 过 trong câu phủ định (khác với 了 phải bỏ).",
+    "examples": [
+     {
+      "hanzi": "我没坐过飞机。",
+      "pinyin": "Wǒ méi zuòguo fēijī.",
+      "vi": "Tôi chưa từng đi máy bay."
+     },
+     {
+      "hanzi": "她没有学过汉语。",
+      "pinyin": "Tā méiyǒu xuéguo Hànyǔ.",
+      "vi": "Cô ấy chưa từng học tiếng Hán."
+     }
+    ]
+   },
+   {
+    "formula": "Động từ + 过 + Số lần + 次 (+ Tân ngữ) · … 过 … 吗 / 没有?",
+    "explanation_vi": "Số lần đặt sau 过. Hỏi kinh nghiệm bằng 吗 hoặc 没有 ở cuối câu.",
+    "examples": [
+     {
+      "hanzi": "我去过两次北京。",
+      "pinyin": "Wǒ qùguo liǎng cì Běijīng.",
+      "vi": "Tôi đã đến Bắc Kinh hai lần."
+     },
+     {
+      "hanzi": "你看过这个电影没有？",
+      "pinyin": "Nǐ kànguo zhège diànyǐng méiyǒu?",
+      "vi": "Bạn đã xem bộ phim này chưa?"
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "我没去过了中国。",
+    "right": "我没去过中国。",
+    "note": "Không dùng 了 cùng 过 trong câu phủ định."
+   },
+   {
+    "wrong": "我过去中国。",
+    "right": "我去过中国。",
+    "note": "过 đứng SAU động từ."
+   },
+   {
+    "wrong": "我去两次过北京。",
+    "right": "我去过两次北京。",
+    "note": "Số lần đứng sau 过."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "了",
+    "b": "过",
+    "note": "了: hành động đã hoàn thành (có thể vẫn còn kết quả). 过: từng trải qua, nay đã kết thúc. 我去了中国 (đã đi, có thể còn ở đó) — 我去过中国 (từng đi, giờ đã về)."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "我去___中国。(Tôi đã từng đến Trung Quốc)",
+    "options": [
+     "过",
+     "地",
+     "着",
+     "得"
+    ],
+    "answer": "过"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___吃过饺子。(Tôi chưa từng ăn sủi cảo)",
+    "options": [
+     "不",
+     "没",
+     "没有过",
+     "别"
+    ],
+    "answer": "没"
+   },
+   {
+    "kind": "choice",
+    "prompt": "你看过这个电影___？(Bạn xem phim này chưa?)",
+    "options": [
+     "啊",
+     "吧",
+     "没有",
+     "呢"
+    ],
+    "answer": "没有"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他去过___北京。(Anh ấy đã đến Bắc Kinh ba lần)",
+    "options": [
+     "次三",
+     "三些",
+     "三个",
+     "三次"
+    ],
+    "answer": "三次"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "我没学过汉语。",
+     "我不学过汉语。",
+     "我学没过汉语。",
+     "我没学过了汉语。"
+    ],
+    "answer": "我没学过汉语。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào nói “từng trải qua”?",
+    "options": [
+     "我要吃饭。",
+     "我吃过这个菜。",
+     "我在吃饭。",
+     "我吃了饭。"
+    ],
+    "answer": "我吃过这个菜。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "A: 你坐过飞机吗？ B: ___。",
+    "options": [
+     "坐得",
+     "坐了",
+     "坐过",
+     "坐着"
+    ],
+    "answer": "坐过"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我小时候学___游泳。(Hồi nhỏ tôi từng học bơi)",
+    "answer": "过"
+   },
+   {
+    "kind": "fill",
+    "prompt": "她没去___医院。(Cô ấy chưa từng đi bệnh viện)",
+    "answer": "过"
+   },
+   {
+    "kind": "fill",
+    "prompt": "这本书我看过两___。(Cuốn sách này tôi đã đọc hai lần)",
+    "answer": "次"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi đã từng đến Bắc Kinh.",
+    "options": [
+     "我",
+     "北京",
+     "去过"
+    ],
+    "answer": "我去过北京"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy chưa từng uống cà phê.",
+    "options": [
+     "咖啡",
+     "他",
+     "喝过",
+     "没"
+    ],
+    "answer": "他没喝过咖啡"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bạn đã từng học tiếng Hán chưa?",
+    "options": [
+     "学过",
+     "你",
+     "汉语",
+     "吗"
+    ],
+    "answer": "你学过汉语吗"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi đã xem phim này hai lần.",
+    "options": [
+     "看过",
+     "我",
+     "两次",
+     "这个电影"
+    ],
+    "answer": "我看过两次这个电影|这个电影我看过两次"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我们在北京___过。(Chúng ta từng gặp nhau ở Bắc Kinh)",
+    "options": [
+     "看",
+     "认识过",
+     "去",
+     "见"
+    ],
+    "answer": "见"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-tro-tu-zhe",
+  "hsk_level": 2,
+  "sort_order": 3,
+  "title_hanzi": "动态助词“着”",
+  "title_pinyin": "dòngtài zhùcí “zhe”",
+  "title_vi": "Trợ từ 着: trạng thái kéo dài và câu tồn hiện",
+  "summary_vi": "Động từ + 着 diễn tả trạng thái hoặc hành động đang kéo dài (cửa đang mở, đang ngồi, đang cầm). Phủ định: 没(有) + động từ + 着. Câu tồn hiện: Nơi chốn + động từ + 着 + (số lượng) + danh từ, nghĩa “ở đâu có cái gì đang ở trạng thái nào”. V1 着 V2: làm V2 trong trạng thái V1.",
+  "patterns": [
+   {
+    "formula": "Chủ ngữ + Động từ + 着 (+ Tân ngữ)",
+    "explanation_vi": "Trạng thái đang được duy trì: 门开着 (cửa đang mở), 他穿着红色的衣服 (anh ấy mặc áo đỏ). Thường thêm 呢 cuối câu.",
+    "examples": [
+     {
+      "hanzi": "门开着呢。",
+      "pinyin": "Mén kāizhe ne.",
+      "vi": "Cửa đang mở."
+     },
+     {
+      "hanzi": "她穿着红色的衣服。",
+      "pinyin": "Tā chuānzhe hóngsè de yīfu.",
+      "vi": "Cô ấy đang mặc áo màu đỏ."
+     },
+     {
+      "hanzi": "外面下着雨呢。",
+      "pinyin": "Wàimiàn xiàzhe yǔ ne.",
+      "vi": "Bên ngoài đang mưa."
+     }
+    ]
+   },
+   {
+    "formula": "Nơi chốn + Động từ + 着 (+ Số lượng) + Danh từ",
+    "explanation_vi": "Câu tồn hiện: mô tả ở đâu có vật/người gì đang ở trạng thái nào.",
+    "examples": [
+     {
+      "hanzi": "本子上写着很多汉字。",
+      "pinyin": "Běnzi shang xiězhe hěn duō Hànzì.",
+      "vi": "Trong vở có viết rất nhiều chữ Hán."
+     },
+     {
+      "hanzi": "门口站着一个人。",
+      "pinyin": "Ménkǒu zhànzhe yí ge rén.",
+      "vi": "Ở cửa có một người đang đứng."
+     },
+     {
+      "hanzi": "床上坐着两个小孩儿。",
+      "pinyin": "Chuáng shang zuòzhe liǎng ge xiǎoháir.",
+      "vi": "Trên giường có hai đứa trẻ đang ngồi."
+     }
+    ]
+   },
+   {
+    "formula": "V1 + 着 + V2 · 没(有) + V + 着",
+    "explanation_vi": "V1 着 V2: làm V2 trong trạng thái V1 (坐着吃, 笑着说). Phủ định bằng 没.",
+    "examples": [
+     {
+      "hanzi": "我们走着去吧。",
+      "pinyin": "Wǒmen zǒuzhe qù ba.",
+      "vi": "Chúng ta đi bộ đến đó nhé."
+     },
+     {
+      "hanzi": "他笑着说：“没关系。”",
+      "pinyin": "Tā xiàozhe shuō: “Méi guānxi.”",
+      "vi": "Anh ấy cười nói: “Không sao.”"
+     },
+     {
+      "hanzi": "门没开着。",
+      "pinyin": "Mén méi kāizhe.",
+      "vi": "Cửa không mở."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "门开着了。",
+    "right": "门开着呢。",
+    "note": "着 diễn tả trạng thái kéo dài, không đi với 了; dùng 呢 cuối câu."
+   },
+   {
+    "wrong": "门不开着。",
+    "right": "门没开着。",
+    "note": "Phủ định 着 dùng 没(有)."
+   },
+   {
+    "wrong": "桌子上有着一本书。",
+    "right": "桌子上有一本书。",
+    "note": "Động từ 有 không cần 着 ở trình độ này."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "在 + V",
+    "b": "V + 着",
+    "note": "在 + V nhấn mạnh hành động đang diễn ra (他在穿衣服: đang mặc). V + 着 nhấn mạnh trạng thái kéo dài (他穿着衣服: đang mặc sẵn trên người)."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "门开___呢。(Cửa đang mở)",
+    "options": [
+     "着",
+     "过",
+     "得",
+     "了"
+    ],
+    "answer": "着"
+   },
+   {
+    "kind": "choice",
+    "prompt": "她穿___一件白色的衣服。(Cô ấy mặc một chiếc áo trắng)",
+    "options": [
+     "地",
+     "着",
+     "过",
+     "得"
+    ],
+    "answer": "着"
+   },
+   {
+    "kind": "choice",
+    "prompt": "门口___着一个人。(Ở cửa có một người đang đứng)",
+    "options": [
+     "跑",
+     "来",
+     "站",
+     "去"
+    ],
+    "answer": "站"
+   },
+   {
+    "kind": "choice",
+    "prompt": "门___开着。(Cửa không mở)",
+    "options": [
+     "别",
+     "没有过",
+     "不",
+     "没"
+    ],
+    "answer": "没"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我们走___去吧。(Chúng ta đi bộ đi nhé)",
+    "options": [
+     "着",
+     "了",
+     "过",
+     "得"
+    ],
+    "answer": "着"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "门口站两个人着。",
+     "门口站着两个人。",
+     "门口着站两个人。",
+     "两个人站着门口。"
+    ],
+    "answer": "门口站着两个人。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他___着说：“谢谢！”(Anh ấy cười nói: “Cảm ơn!”)",
+    "options": [
+     "跑",
+     "笑了",
+     "笑",
+     "看着"
+    ],
+    "answer": "笑"
+   },
+   {
+    "kind": "fill",
+    "prompt": "外面下___雨呢。(Bên ngoài đang mưa)",
+    "answer": "着"
+   },
+   {
+    "kind": "fill",
+    "prompt": "床上坐___两个孩子。(Trên giường có hai đứa trẻ đang ngồi)",
+    "answer": "着"
+   },
+   {
+    "kind": "fill",
+    "prompt": "他拿___一本书。(Anh ấy đang cầm một quyển sách)",
+    "answer": "着"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Cửa đang mở.",
+    "options": [
+     "开着",
+     "呢",
+     "门"
+    ],
+    "answer": "门开着呢"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Trong vở có viết tên của tôi.",
+    "options": [
+     "我的名字",
+     "本子上",
+     "写着"
+    ],
+    "answer": "本子上写着我的名字"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy ngồi xem tivi.",
+    "options": [
+     "看电视",
+     "他",
+     "坐着"
+    ],
+    "answer": "他坐着看电视"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Cô ấy đang mặc quần màu đen.",
+    "options": [
+     "黑色的裤子",
+     "她",
+     "穿着"
+    ],
+    "answer": "她穿着黑色的裤子"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào dùng 着 để tả trạng thái?",
+    "options": [
+     "我去过北京。",
+     "他跑得快。",
+     "我吃完了。",
+     "电视开着。"
+    ],
+    "answer": "电视开着。"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-bo-ngu-trang-thai-de",
+  "hsk_level": 2,
+  "sort_order": 4,
+  "title_hanzi": "状态补语与结构助词“得、地”",
+  "title_pinyin": "zhuàngtài bǔyǔ yǔ jiégòu zhùcí “de, de”",
+  "title_vi": "Bổ ngữ trạng thái với 得 và trợ từ kết cấu 地",
+  "summary_vi": "Động từ + 得 + (phó từ) + tính từ đánh giá cách làm một việc (跑得很快: chạy rất nhanh). Có tân ngữ thì lặp động từ hoặc đưa tân ngữ lên trước. Phủ định đặt 不 sau 得. Còn Tính từ + 地 + động từ mô tả cách thức hành động (高兴地说).",
+  "patterns": [
+   {
+    "formula": "Động từ + 得 + (很/非常/不) + Tính từ",
+    "explanation_vi": "Đánh giá kết quả, mức độ của hành động. Phủ định: Động từ + 得 + 不 + tính từ.",
+    "examples": [
+     {
+      "hanzi": "他跑得很快。",
+      "pinyin": "Tā pǎo de hěn kuài.",
+      "vi": "Anh ấy chạy rất nhanh."
+     },
+     {
+      "hanzi": "你说得非常好。",
+      "pinyin": "Nǐ shuō de fēicháng hǎo.",
+      "vi": "Bạn nói rất hay."
+     },
+     {
+      "hanzi": "我昨天睡得不好。",
+      "pinyin": "Wǒ zuótiān shuì de bù hǎo.",
+      "vi": "Hôm qua tôi ngủ không ngon."
+     }
+    ]
+   },
+   {
+    "formula": "(Động từ) + Tân ngữ + Động từ + 得 + Tính từ",
+    "explanation_vi": "Có tân ngữ: lặp lại động từ (说汉语说得…) hoặc bỏ động từ đầu (汉语说得…).",
+    "examples": [
+     {
+      "hanzi": "她说汉语说得很好。",
+      "pinyin": "Tā shuō Hànyǔ shuō de hěn hǎo.",
+      "vi": "Cô ấy nói tiếng Hán rất giỏi."
+     },
+     {
+      "hanzi": "他汉字写得很漂亮。",
+      "pinyin": "Tā Hànzì xiě de hěn piàoliang.",
+      "vi": "Anh ấy viết chữ Hán rất đẹp."
+     },
+     {
+      "hanzi": "你做饭做得怎么样？",
+      "pinyin": "Nǐ zuòfàn zuò de zěnmeyàng?",
+      "vi": "Bạn nấu ăn thế nào?"
+     }
+    ]
+   },
+   {
+    "formula": "Tính từ / Cụm từ + 地 + Động từ",
+    "explanation_vi": "地 nối trạng ngữ với động từ: mô tả thái độ, cách thức của người làm.",
+    "examples": [
+     {
+      "hanzi": "孩子们高兴地跑过来。",
+      "pinyin": "Háizimen gāoxìng de pǎo guòlái.",
+      "vi": "Bọn trẻ vui vẻ chạy lại."
+     },
+     {
+      "hanzi": "请你慢慢地说。",
+      "pinyin": "Qǐng nǐ mànmàn de shuō.",
+      "vi": "Xin bạn nói chậm thôi."
+     },
+     {
+      "hanzi": "他快快地吃完了早饭。",
+      "pinyin": "Tā kuàikuài de chīwánle zǎofàn.",
+      "vi": "Anh ấy ăn xong bữa sáng thật nhanh."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "他说汉语得很好。",
+    "right": "他说汉语说得很好。",
+    "note": "得 phải đứng ngay sau động từ, không đứng sau tân ngữ."
+   },
+   {
+    "wrong": "他跑不得快。",
+    "right": "他跑得不快。",
+    "note": "Phủ định đặt 不 sau 得."
+   },
+   {
+    "wrong": "他很高兴得说。",
+    "right": "他很高兴地说。",
+    "note": "Trước động từ dùng 地, sau động từ dùng 得."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "的",
+    "b": "得 / 地",
+    "note": "的 đứng trước danh từ (我的书); 地 đứng trước động từ (高兴地说); 得 đứng sau động từ (说得好). Cả ba đều đọc là de."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "他跑___很快。(Anh ấy chạy rất nhanh)",
+    "options": [
+     "得",
+     "着",
+     "的",
+     "地"
+    ],
+    "answer": "得"
+   },
+   {
+    "kind": "choice",
+    "prompt": "她高兴___说：“谢谢！”(Cô ấy vui vẻ nói: “Cảm ơn!”)",
+    "options": [
+     "的",
+     "地",
+     "过",
+     "得"
+    ],
+    "answer": "地"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这是我___书。(Đây là sách của tôi)",
+    "options": [
+     "地",
+     "得",
+     "的",
+     "着"
+    ],
+    "answer": "的"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他说汉语___很好。(Anh ấy nói tiếng Hán rất giỏi)",
+    "options": [
+     "的",
+     "地",
+     "得",
+     "说得"
+    ],
+    "answer": "说得"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我昨天睡得___。(Hôm qua tôi ngủ không ngon)",
+    "options": [
+     "不好",
+     "没有好",
+     "好不",
+     "没好"
+    ],
+    "answer": "不好"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "他写汉字得很好。",
+     "他汉字写得很好。",
+     "他汉字很好写得。",
+     "他写得汉字很好。"
+    ],
+    "answer": "他汉字写得很好。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "你唱歌唱得___？(Bạn hát thế nào?)",
+    "options": [
+     "怎么",
+     "什么",
+     "怎么样",
+     "几"
+    ],
+    "answer": "怎么样"
+   },
+   {
+    "kind": "fill",
+    "prompt": "请你慢慢___说。(Xin bạn nói chậm thôi)",
+    "answer": "地"
+   },
+   {
+    "kind": "fill",
+    "prompt": "你今天来___很早。(Hôm nay bạn đến rất sớm)",
+    "answer": "得"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我妈妈做饭做___非常好吃。(Mẹ tôi nấu ăn rất ngon)",
+    "answer": "得"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy viết rất nhanh.",
+    "options": [
+     "很快",
+     "他",
+     "写得"
+    ],
+    "answer": "他写得很快"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Cô ấy nói tiếng Hán không tốt lắm.",
+    "options": [
+     "说得",
+     "不太好",
+     "说汉语",
+     "她"
+    ],
+    "answer": "她说汉语说得不太好"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bọn trẻ vui vẻ chạy lại.",
+    "options": [
+     "孩子们",
+     "跑过来",
+     "高兴地"
+    ],
+    "answer": "孩子们高兴地跑过来"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Hôm qua bạn ngủ có ngon không?",
+    "options": [
+     "昨天",
+     "好吗",
+     "你",
+     "睡得"
+    ],
+    "answer": "你昨天睡得好吗"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Từ nào điền vào cả hai chỗ? 他走___很慢，我们慢慢___走吧。",
+    "options": [
+     "得 / 的",
+     "的 / 得",
+     "地 / 得",
+     "得 / 地"
+    ],
+    "answer": "得 / 地"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-bo-ngu-ket-qua",
+  "hsk_level": 2,
+  "sort_order": 5,
+  "title_hanzi": "结果补语",
+  "title_pinyin": "jiéguǒ bǔyǔ",
+  "title_vi": "Bổ ngữ kết quả: 完, 好, 懂, 会, 错, 见",
+  "summary_vi": "Bổ ngữ kết quả đứng ngay sau động từ, cho biết hành động đạt kết quả gì: 做完 (làm xong), 听懂 (nghe hiểu), 学会 (học được), 写错 (viết sai), 准备好 (chuẩn bị xong). Thường đi với 了; phủ định dùng 没(有) và bỏ 了.",
+  "patterns": [
+   {
+    "formula": "Động từ + 完 / 好",
+    "explanation_vi": "完: làm xong hết. 好: làm xong và tốt, sẵn sàng.",
+    "examples": [
+     {
+      "hanzi": "我吃完饭了。",
+      "pinyin": "Wǒ chīwán fàn le.",
+      "vi": "Tôi ăn cơm xong rồi."
+     },
+     {
+      "hanzi": "你准备好了吗？",
+      "pinyin": "Nǐ zhǔnbèi hǎo le ma?",
+      "vi": "Bạn chuẩn bị xong chưa?"
+     },
+     {
+      "hanzi": "这本书我看完了。",
+      "pinyin": "Zhè běn shū wǒ kànwán le.",
+      "vi": "Cuốn sách này tôi đọc xong rồi."
+     }
+    ]
+   },
+   {
+    "formula": "Động từ + 懂 / 会 / 见",
+    "explanation_vi": "懂: hiểu (听懂, 看懂). 会: học xong và biết làm (学会). 见: cảm nhận được (看见, 听见).",
+    "examples": [
+     {
+      "hanzi": "老师说的我都听懂了。",
+      "pinyin": "Lǎoshī shuō de wǒ dōu tīngdǒng le.",
+      "vi": "Những gì cô giáo nói tôi đều nghe hiểu."
+     },
+     {
+      "hanzi": "我学会游泳了。",
+      "pinyin": "Wǒ xuéhuì yóuyǒng le.",
+      "vi": "Tôi đã học được bơi rồi."
+     },
+     {
+      "hanzi": "你看见我的手机了吗？",
+      "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+      "vi": "Bạn có thấy điện thoại của tôi không?"
+     }
+    ]
+   },
+   {
+    "formula": "Động từ + 错 · 没(有) + Động từ + Bổ ngữ",
+    "explanation_vi": "错: làm sai (写错, 说错, 走错). Phủ định dùng 没, không dùng 不 và bỏ 了.",
+    "examples": [
+     {
+      "hanzi": "对不起，我写错了。",
+      "pinyin": "Duìbuqǐ, wǒ xiěcuò le.",
+      "vi": "Xin lỗi, tôi viết sai rồi."
+     },
+     {
+      "hanzi": "我们走错路了。",
+      "pinyin": "Wǒmen zǒucuò lù le.",
+      "vi": "Chúng ta đi nhầm đường rồi."
+     },
+     {
+      "hanzi": "我没听懂。",
+      "pinyin": "Wǒ méi tīngdǒng.",
+      "vi": "Tôi không nghe hiểu."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "我没听懂了。",
+    "right": "我没听懂。",
+    "note": "Phủ định bằng 没 thì bỏ 了."
+   },
+   {
+    "wrong": "我不看完这本书。",
+    "right": "我没看完这本书。",
+    "note": "Phủ định kết quả đã xảy ra dùng 没."
+   },
+   {
+    "wrong": "我吃饭完了。",
+    "right": "我吃完饭了。",
+    "note": "Bổ ngữ kết quả đứng ngay sau động từ, trước tân ngữ."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "看",
+    "b": "看见",
+    "note": "看: hành động nhìn (có thể không thấy gì). 看见: nhìn và thấy được. 我看了，可是没看见 = Tôi đã nhìn nhưng không thấy."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "我吃___饭了。(Tôi ăn cơm xong rồi)",
+    "options": [
+     "完",
+     "错",
+     "会",
+     "懂"
+    ],
+    "answer": "完"
+   },
+   {
+    "kind": "choice",
+    "prompt": "老师说的我都听___了。(Lời cô giáo nói tôi đều nghe hiểu)",
+    "options": [
+     "好",
+     "懂",
+     "见",
+     "完"
+    ],
+    "answer": "懂"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我学___开车了。(Tôi học được lái xe rồi)",
+    "options": [
+     "完",
+     "错",
+     "会",
+     "见"
+    ],
+    "answer": "会"
+   },
+   {
+    "kind": "choice",
+    "prompt": "对不起，我写___了。(Xin lỗi, tôi viết sai rồi)",
+    "options": [
+     "会",
+     "完",
+     "好",
+     "错"
+    ],
+    "answer": "错"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___听懂。(Tôi không nghe hiểu)",
+    "options": [
+     "没",
+     "不要",
+     "不",
+     "别"
+    ],
+    "answer": "没"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "我完看书了。",
+     "我看完书了。",
+     "我看完了书了。",
+     "我看书完了。"
+    ],
+    "answer": "我看完书了。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "你准备___了吗？我们走吧。(Bạn chuẩn bị xong chưa? Chúng ta đi thôi)",
+    "options": [
+     "懂",
+     "见",
+     "好",
+     "错"
+    ],
+    "answer": "好"
+   },
+   {
+    "kind": "fill",
+    "prompt": "你看___我的书包了吗？(Bạn có thấy cặp sách của tôi không?)",
+    "answer": "见"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我们走___路了。(Chúng ta đi nhầm đường rồi)",
+    "answer": "错"
+   },
+   {
+    "kind": "fill",
+    "prompt": "这个题你做___了没有？(Bài này bạn làm xong chưa?)",
+    "answer": "完"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi học được bơi rồi.",
+    "options": [
+     "游泳了",
+     "我",
+     "学会"
+    ],
+    "answer": "我学会游泳了"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bạn có nghe hiểu không?",
+    "options": [
+     "听懂了",
+     "你",
+     "吗"
+    ],
+    "answer": "你听懂了吗"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi chưa làm xong.",
+    "options": [
+     "做完",
+     "没",
+     "我"
+    ],
+    "answer": "我没做完"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy nói sai tên tôi rồi.",
+    "options": [
+     "说错了",
+     "他",
+     "我的名字"
+    ],
+    "answer": "他说错了我的名字"
+   },
+   {
+    "kind": "choice",
+    "prompt": "A: 你听见了吗？ B: ___。",
+    "options": [
+     "没听见了",
+     "听不见了",
+     "不听见",
+     "没听见"
+    ],
+    "answer": "没听见"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-bo-ngu-xu-huong",
+  "hsk_level": 2,
+  "sort_order": 6,
+  "title_hanzi": "趋向补语",
+  "title_pinyin": "qūxiàng bǔyǔ",
+  "title_vi": "Bổ ngữ xu hướng: 来/去, 上/下/进/出/回/过, 出来/进去…",
+  "summary_vi": "Bổ ngữ xu hướng cho biết hướng di chuyển của hành động. 来: về phía người nói; 去: rời xa người nói. Các từ 上, 下, 进, 出, 回, 过 chỉ hướng lên, xuống, vào, ra, về, qua. Ghép lại thành bổ ngữ kép: 走进来, 跑出去, 拿回来…",
+  "patterns": [
+   {
+    "formula": "Động từ + 来 / 去",
+    "explanation_vi": "Hướng về hoặc rời xa người nói. Tân ngữ chỉ nơi chốn đặt giữa động từ và 来/去.",
+    "examples": [
+     {
+      "hanzi": "你快下来吧！",
+      "pinyin": "Nǐ kuài xiàlái ba!",
+      "vi": "Bạn mau xuống đây đi!"
+     },
+     {
+      "hanzi": "爸爸回家来了。",
+      "pinyin": "Bàba huí jiā lái le.",
+      "vi": "Bố về nhà rồi."
+     },
+     {
+      "hanzi": "他上楼去了。",
+      "pinyin": "Tā shàng lóu qù le.",
+      "vi": "Anh ấy lên lầu rồi."
+     }
+    ]
+   },
+   {
+    "formula": "Động từ + 上 / 下 / 进 / 出 / 回 / 过 (+ Tân ngữ)",
+    "explanation_vi": "Chỉ hướng cụ thể: 走进教室 (đi vào lớp), 拿出手机 (lấy điện thoại ra), 跑回家 (chạy về nhà).",
+    "examples": [
+     {
+      "hanzi": "他走进了教室。",
+      "pinyin": "Tā zǒujìnle jiàoshì.",
+      "vi": "Anh ấy đi vào lớp học."
+     },
+     {
+      "hanzi": "她从书包里拿出一本书。",
+      "pinyin": "Tā cóng shūbāo li náchū yì běn shū.",
+      "vi": "Cô ấy lấy ra một quyển sách từ trong cặp."
+     },
+     {
+      "hanzi": "下课了，孩子们跑回家。",
+      "pinyin": "Xiàkè le, háizimen pǎo huí jiā.",
+      "vi": "Tan học rồi, bọn trẻ chạy về nhà."
+     }
+    ]
+   },
+   {
+    "formula": "Động từ + 上来 / 下去 / 进来 / 出去 / 回来 / 过去 / 起来…",
+    "explanation_vi": "Bổ ngữ kép: hướng cụ thể + 来/去. Nơi chốn đặt trước 来/去: 走进教室来.",
+    "examples": [
+     {
+      "hanzi": "老师走进来了。",
+      "pinyin": "Lǎoshī zǒu jìnlái le.",
+      "vi": "Thầy giáo đi vào rồi."
+     },
+     {
+      "hanzi": "他从楼上跑下来了。",
+      "pinyin": "Tā cóng lóu shang pǎo xiàlái le.",
+      "vi": "Anh ấy chạy từ trên lầu xuống."
+     },
+     {
+      "hanzi": "请站起来。",
+      "pinyin": "Qǐng zhàn qǐlái.",
+      "vi": "Xin hãy đứng dậy."
+     },
+     {
+      "hanzi": "他拿回来很多水果。",
+      "pinyin": "Tā ná huílái hěn duō shuǐguǒ.",
+      "vi": "Anh ấy mang về rất nhiều hoa quả."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "他回来家了。",
+    "right": "他回家来了。",
+    "note": "Tân ngữ nơi chốn đặt trước 来/去."
+   },
+   {
+    "wrong": "他进去教室了。",
+    "right": "他进教室去了。",
+    "note": "Nơi chốn đứng giữa 进 và 去."
+   },
+   {
+    "wrong": "你过去来吧！",
+    "right": "你过来吧！",
+    "note": "来 và 去 không dùng cùng nhau."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "来",
+    "b": "去",
+    "note": "Chọn theo vị trí người nói: người nói ở trong nhà gọi người ngoài thì dùng 进来; người nói ở ngoài thì dùng 进去."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "(Tôi ở trên lầu) 你快上___吧！(Bạn mau lên đây đi!)",
+    "options": [
+     "来",
+     "着",
+     "去",
+     "过"
+    ],
+    "answer": "来"
+   },
+   {
+    "kind": "choice",
+    "prompt": "(Tôi ở dưới lầu) 他上楼___了。(Anh ấy lên lầu rồi)",
+    "options": [
+     "过",
+     "去",
+     "完",
+     "来"
+    ],
+    "answer": "去"
+   },
+   {
+    "kind": "choice",
+    "prompt": "老师走___教室。(Thầy giáo đi vào lớp học)",
+    "options": [
+     "出",
+     "上",
+     "进",
+     "下"
+    ],
+    "answer": "进"
+   },
+   {
+    "kind": "choice",
+    "prompt": "她从书包里拿___一本书。(Cô ấy lấy ra một quyển sách từ trong cặp)",
+    "options": [
+     "进",
+     "回",
+     "上",
+     "出"
+    ],
+    "answer": "出"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "他回家来了。",
+     "他来回家了。",
+     "他回家了来。",
+     "他回来家了。"
+    ],
+    "answer": "他回家来了。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "请站___。(Xin hãy đứng dậy)",
+    "options": [
+     "出来",
+     "起来",
+     "进去",
+     "上去"
+    ],
+    "answer": "起来"
+   },
+   {
+    "kind": "choice",
+    "prompt": "(Tôi ở trong phòng) 外面冷，你快进___吧！(Ngoài trời lạnh, bạn mau vào đây đi!)",
+    "options": [
+     "出",
+     "回",
+     "来",
+     "去"
+    ],
+    "answer": "来"
+   },
+   {
+    "kind": "fill",
+    "prompt": "下课了，他们都跑出___了。(Tan học rồi, họ đều chạy ra ngoài — rời xa người nói)",
+    "answer": "去"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我的书你什么时候拿回___？(Sách của tôi bao giờ bạn mang về đây?)",
+    "answer": "来"
+   },
+   {
+    "kind": "fill",
+    "prompt": "他从楼上走___来了。(Anh ấy từ trên lầu đi xuống)",
+    "answer": "下"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bố về nhà rồi.",
+    "options": [
+     "家",
+     "来了",
+     "回",
+     "爸爸"
+    ],
+    "answer": "爸爸回家来了"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Thầy giáo đi vào rồi.",
+    "options": [
+     "进来了",
+     "走",
+     "老师"
+    ],
+    "answer": "老师走进来了"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy chạy về nhà.",
+    "options": [
+     "跑",
+     "回家",
+     "他"
+    ],
+    "answer": "他跑回家"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Mời bạn qua đây.",
+    "options": [
+     "过来",
+     "请",
+     "你"
+    ],
+    "answer": "请你过来"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Ai đang nói? 「你出来吧！」",
+    "options": [
+     "Người đang ở bên trong",
+     "Không xác định",
+     "Người đang ở trên lầu",
+     "Người đang ở bên ngoài"
+    ],
+    "answer": "Người đang ở bên ngoài"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-bo-ngu-thoi-luong-va-so-lan",
+  "hsk_level": 2,
+  "sort_order": 7,
+  "title_hanzi": "数量补语",
+  "title_pinyin": "shùliàng bǔyǔ",
+  "title_vi": "Bổ ngữ thời lượng, số lần (次) và tính từ + số lượng",
+  "summary_vi": "Thời gian kéo dài của hành động đặt SAU động từ: 我学了两年汉语 (tôi học tiếng Hán hai năm). Số lần dùng động lượng từ 次: 去过三次. Sau tính từ cũng có thể thêm số lượng để nói chênh lệch: 早半个小时, 大两岁.",
+  "patterns": [
+   {
+    "formula": "Động từ + (了) + Thời lượng (+ 的) + Tân ngữ",
+    "explanation_vi": "Thời lượng đứng sau động từ, trước tân ngữ: 看了两个小时(的)电视.",
+    "examples": [
+     {
+      "hanzi": "我每天睡八个小时。",
+      "pinyin": "Wǒ měi tiān shuì bā ge xiǎoshí.",
+      "vi": "Mỗi ngày tôi ngủ tám tiếng."
+     },
+     {
+      "hanzi": "他学了一年汉语。",
+      "pinyin": "Tā xuéle yì nián Hànyǔ.",
+      "vi": "Anh ấy đã học tiếng Hán một năm."
+     },
+     {
+      "hanzi": "我等了你二十分钟。",
+      "pinyin": "Wǒ děngle nǐ èrshí fēnzhōng.",
+      "vi": "Tôi đã đợi bạn hai mươi phút."
+     }
+    ]
+   },
+   {
+    "formula": "Động từ + Tân ngữ + Động từ + Thời lượng · Thời lượng + 了",
+    "explanation_vi": "Cách khác: lặp động từ. Thêm 了 cuối câu nghĩa là việc vẫn đang tiếp tục.",
+    "examples": [
+     {
+      "hanzi": "他游泳游了一个小时。",
+      "pinyin": "Tā yóuyǒng yóule yí ge xiǎoshí.",
+      "vi": "Anh ấy bơi một tiếng đồng hồ."
+     },
+     {
+      "hanzi": "我学汉语学了两年了。",
+      "pinyin": "Wǒ xué Hànyǔ xuéle liǎng nián le.",
+      "vi": "Tôi học tiếng Hán được hai năm rồi (vẫn đang học)."
+     }
+    ]
+   },
+   {
+    "formula": "Động từ + Số + 次 · Tính từ + Số lượng",
+    "explanation_vi": "次 đếm số lần. Tính từ + số lượng: 早十分钟 (sớm mười phút), 长一点儿 (dài hơn chút).",
+    "examples": [
+     {
+      "hanzi": "这个电影我看了两次。",
+      "pinyin": "Zhège diànyǐng wǒ kànle liǎng cì.",
+      "vi": "Bộ phim này tôi xem hai lần."
+     },
+     {
+      "hanzi": "我们明天早来半个小时。",
+      "pinyin": "Wǒmen míngtiān zǎo lái bàn ge xiǎoshí.",
+      "vi": "Ngày mai chúng ta đến sớm nửa tiếng."
+     },
+     {
+      "hanzi": "他比我大两岁。",
+      "pinyin": "Tā bǐ wǒ dà liǎng suì.",
+      "vi": "Anh ấy lớn hơn tôi hai tuổi."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "我两个小时看电视。",
+    "right": "我看了两个小时电视。",
+    "note": "Thời lượng đứng SAU động từ."
+   },
+   {
+    "wrong": "我等你了半个小时。",
+    "right": "我等了你半个小时。",
+    "note": "了 đứng ngay sau động từ."
+   },
+   {
+    "wrong": "我去了北京三个次。",
+    "right": "我去了三次北京。",
+    "note": "次 là lượng từ, không thêm 个."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "两个小时",
+    "b": "两点",
+    "note": "两个小时: khoảng thời gian (hai tiếng, đặt sau động từ). 两点: thời điểm (hai giờ, đặt trước động từ)."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "我每天___。(Mỗi ngày tôi ngủ tám tiếng)",
+    "options": [
+     "睡八个小时",
+     "八个小时睡",
+     "八点睡",
+     "睡八点"
+    ],
+    "answer": "睡八个小时"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这个电影我看了两___。(Phim này tôi xem hai lần)",
+    "options": [
+     "年",
+     "次",
+     "个",
+     "点"
+    ],
+    "answer": "次"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我等了你半个___。(Tôi đợi bạn nửa tiếng)",
+    "options": [
+     "次",
+     "分",
+     "小时",
+     "点"
+    ],
+    "answer": "小时"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "我学汉语了一年。",
+     "我一年学了汉语。",
+     "我学了汉语一年。",
+     "我学了一年汉语。"
+    ],
+    "answer": "我学了一年汉语。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他游泳___一个小时。(Anh ấy bơi một tiếng)",
+    "options": [
+     "游了",
+     "过",
+     "得",
+     "了"
+    ],
+    "answer": "游了"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我们明天早来___。(Ngày mai đến sớm mười phút)",
+    "options": [
+     "十天",
+     "十分钟",
+     "十点",
+     "十次"
+    ],
+    "answer": "十分钟"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___八点上课。(Sáng tôi vào học lúc tám giờ)",
+    "options": [
+     "八个小时",
+     "两次",
+     "早上",
+     "一年"
+    ],
+    "answer": "早上"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我来中国一年___。(Tôi đến Trung Quốc được một năm rồi)",
+    "answer": "了"
+   },
+   {
+    "kind": "fill",
+    "prompt": "他去过三___北京。(Anh ấy từng đến Bắc Kinh ba lần)",
+    "answer": "次"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我学汉语学了两___了。(Tôi học tiếng Hán được hai năm rồi)",
+    "answer": "年"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi đã đợi bạn hai mươi phút.",
+    "options": [
+     "等了你",
+     "我",
+     "二十分钟"
+    ],
+    "answer": "我等了你二十分钟"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Hôm qua anh ấy xem tivi ba tiếng.",
+    "options": [
+     "昨天",
+     "他",
+     "看了",
+     "三个小时电视"
+    ],
+    "answer": "他昨天看了三个小时电视|昨天他看了三个小时电视"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi đã đến Trung Quốc hai lần.",
+    "options": [
+     "去过",
+     "我",
+     "中国",
+     "两次"
+    ],
+    "answer": "我去过两次中国"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Chị gái lớn hơn tôi năm tuổi.",
+    "options": [
+     "比我",
+     "姐姐",
+     "大",
+     "五岁"
+    ],
+    "answer": "姐姐比我大五岁"
+   },
+   {
+    "kind": "choice",
+    "prompt": "“一个小时” chỉ gì?",
+    "options": [
+     "Một lần",
+     "Lúc một giờ",
+     "Một năm",
+     "Khoảng thời gian một tiếng"
+    ],
+    "answer": "Khoảng thời gian một tiếng"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-cau-shi-de",
+  "hsk_level": 2,
+  "sort_order": 8,
+  "title_hanzi": "“是……的”句与“的”字短语",
+  "title_pinyin": "“shì……de” jù yǔ “de” zì duǎnyǔ",
+  "title_vi": "Câu 是…的, cụm chữ 的 và 是 giải thích",
+  "summary_vi": "Câu 是……的 nhấn mạnh thời gian, nơi chốn, cách thức hoặc người làm của một việc ĐÃ xảy ra: 我是坐飞机来的. Cụm chữ 的 (的字短语) dùng thay cho danh từ đã biết: 红色的 (cái màu đỏ), 我买的 (cái tôi mua). 的 cuối câu còn khẳng định chắc chắn (他会来的).",
+  "patterns": [
+   {
+    "formula": "Chủ ngữ + 是 + Thời gian / Nơi chốn / Cách thức / Người làm + Động từ + 的",
+    "explanation_vi": "Việc đã xảy ra, người nghe đã biết; nhấn mạnh phần đứng sau 是. Phủ định: 不是……的. Có thể lược 是 trong câu khẳng định.",
+    "examples": [
+     {
+      "hanzi": "我是昨天来的。",
+      "pinyin": "Wǒ shì zuótiān lái de.",
+      "vi": "Tôi đến hôm qua."
+     },
+     {
+      "hanzi": "你是在哪儿买的？",
+      "pinyin": "Nǐ shì zài nǎr mǎi de?",
+      "vi": "Bạn mua ở đâu vậy?"
+     },
+     {
+      "hanzi": "我们是坐地铁来的。",
+      "pinyin": "Wǒmen shì zuò dìtiě lái de.",
+      "vi": "Chúng tôi đi tàu điện ngầm đến."
+     },
+     {
+      "hanzi": "这个菜是妈妈做的。",
+      "pinyin": "Zhège cài shì māma zuò de.",
+      "vi": "Món này là mẹ nấu."
+     }
+    ]
+   },
+   {
+    "formula": "Tính từ / Động từ / Đại từ + 的 (= cái/người…)",
+    "explanation_vi": "Cụm chữ 的 đứng một mình thay danh từ: 红色的 (cái màu đỏ), 我的 (của tôi), 卖水果的 (người bán hoa quả).",
+    "examples": [
+     {
+      "hanzi": "我不要红色的，要白色的。",
+      "pinyin": "Wǒ bú yào hóngsè de, yào báisè de.",
+      "vi": "Tôi không lấy cái màu đỏ, lấy cái màu trắng."
+     },
+     {
+      "hanzi": "这本书是我昨天买的。",
+      "pinyin": "Zhè běn shū shì wǒ zuótiān mǎi de.",
+      "vi": "Cuốn sách này là cái tôi mua hôm qua."
+     },
+     {
+      "hanzi": "那个手机是我的。",
+      "pinyin": "Nàge shǒujī shì wǒ de.",
+      "vi": "Chiếc điện thoại đó là của tôi."
+     }
+    ]
+   },
+   {
+    "formula": "是 + giải thích / đặc điểm · … 的 (khẳng định)",
+    "explanation_vi": "是 dùng để nói rõ đặc điểm (他是高个子). 的 cuối câu làm câu nói chắc chắn hơn.",
+    "examples": [
+     {
+      "hanzi": "今天是晴天。",
+      "pinyin": "Jīntiān shì qíngtiān.",
+      "vi": "Hôm nay là trời nắng."
+     },
+     {
+      "hanzi": "你等一下，他会来的。",
+      "pinyin": "Nǐ děng yíxià, tā huì lái de.",
+      "vi": "Bạn đợi chút, anh ấy sẽ đến mà."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "我是明天去的。",
+    "right": "我明天去。",
+    "note": "是……的 chỉ dùng cho việc ĐÃ xảy ra."
+   },
+   {
+    "wrong": "我是坐飞机来了。",
+    "right": "我是坐飞机来的。",
+    "note": "Câu 是……的 kết thúc bằng 的, không dùng 了."
+   },
+   {
+    "wrong": "我没是坐火车来的。",
+    "right": "我不是坐火车来的。",
+    "note": "Phủ định là 不是……的."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "了",
+    "b": "是……的",
+    "note": "我昨天来了 thông báo việc đã xảy ra. 我是昨天来的 nhấn mạnh thời điểm (người nghe đã biết bạn đến rồi)."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "你___什么时候来的？(Bạn đến khi nào?)",
+    "options": [
+     "是",
+     "在",
+     "要",
+     "有"
+    ],
+    "answer": "是"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我是坐飞机来___。(Tôi đến bằng máy bay)",
+    "options": [
+     "了",
+     "的",
+     "过",
+     "着"
+    ],
+    "answer": "的"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这个菜是谁做___？(Món này ai nấu?)",
+    "options": [
+     "得",
+     "地",
+     "的",
+     "了"
+    ],
+    "answer": "的"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "我是明天来的。",
+     "我是昨天来了。",
+     "我昨天是来了。",
+     "我是昨天来的。"
+    ],
+    "answer": "我是昨天来的。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我不要黑色的，我要红色___。(Tôi không lấy cái màu đen, tôi lấy cái màu đỏ)",
+    "options": [
+     "的",
+     "了",
+     "地",
+     "得"
+    ],
+    "answer": "的"
+   },
+   {
+    "kind": "choice",
+    "prompt": "A: 你是坐火车来的吗？ B: 不，我___坐火车来的。",
+    "options": [
+     "别",
+     "不是",
+     "没有",
+     "没"
+    ],
+    "answer": "不是"
+   },
+   {
+    "kind": "choice",
+    "prompt": "那个手机不是我___。(Chiếc điện thoại đó không phải của tôi)",
+    "options": [
+     "过",
+     "着",
+     "的",
+     "了"
+    ],
+    "answer": "的"
+   },
+   {
+    "kind": "fill",
+    "prompt": "你是在哪儿买___？(Bạn mua ở đâu?)",
+    "answer": "的"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我们___走路来的。(Chúng tôi đi bộ đến)",
+    "answer": "是"
+   },
+   {
+    "kind": "fill",
+    "prompt": "这本书是我妈妈送给我___。(Cuốn sách này là mẹ tặng tôi)",
+    "answer": "的"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi đến hôm qua.",
+    "options": [
+     "我",
+     "来的",
+     "是昨天"
+    ],
+    "answer": "我是昨天来的"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bạn đến bằng gì?",
+    "options": [
+     "怎么",
+     "来的",
+     "你是"
+    ],
+    "answer": "你是怎么来的"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Món này là mẹ nấu.",
+    "options": [
+     "这个菜",
+     "做的",
+     "是妈妈"
+    ],
+    "answer": "这个菜是妈妈做的"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi không lấy cái màu trắng.",
+    "options": [
+     "不要",
+     "我",
+     "白色的"
+    ],
+    "answer": "我不要白色的"
+   },
+   {
+    "kind": "choice",
+    "prompt": "你等一下，他会来___。(Bạn đợi chút, anh ấy sẽ đến mà)",
+    "options": [
+     "过",
+     "了",
+     "得",
+     "的"
+    ],
+    "answer": "的"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-cau-kiem-ngu-va-song-tan",
+  "hsk_level": 2,
+  "sort_order": 9,
+  "title_hanzi": "兼语句与双宾语句",
+  "title_pinyin": "jiānyǔjù yǔ shuāngbīnyǔjù",
+  "title_vi": "Câu kiêm ngữ (请/叫/让) và câu hai tân ngữ (给, 送, 教, 告诉)",
+  "summary_vi": "Câu kiêm ngữ: Chủ ngữ + 请/叫/让 + người + động từ: 妈妈让我去买东西 (mẹ bảo tôi đi mua đồ). Người ở giữa vừa là tân ngữ của 让 vừa là chủ ngữ của động từ sau. Câu hai tân ngữ: động từ + người + vật (送你一本书, 教我们汉语). Có thể dùng giới từ 给 + người.",
+  "patterns": [
+   {
+    "formula": "Chủ ngữ + 请 / 叫 / 让 + Người + Động từ (+ Tân ngữ)",
+    "explanation_vi": "请: mời (lịch sự). 叫 / 让: bảo, cho phép, khiến. Phủ định đặt 不/没 trước 请/叫/让.",
+    "examples": [
+     {
+      "hanzi": "我请你吃饭。",
+      "pinyin": "Wǒ qǐng nǐ chīfàn.",
+      "vi": "Tôi mời bạn ăn cơm."
+     },
+     {
+      "hanzi": "妈妈让我去买东西。",
+      "pinyin": "Māma ràng wǒ qù mǎi dōngxi.",
+      "vi": "Mẹ bảo tôi đi mua đồ."
+     },
+     {
+      "hanzi": "老师叫我们写汉字。",
+      "pinyin": "Lǎoshī jiào wǒmen xiě Hànzì.",
+      "vi": "Thầy giáo bảo chúng tôi viết chữ Hán."
+     },
+     {
+      "hanzi": "爸爸不让我上网。",
+      "pinyin": "Bàba bú ràng wǒ shàngwǎng.",
+      "vi": "Bố không cho tôi lên mạng."
+     }
+    ]
+   },
+   {
+    "formula": "Động từ + Người + Vật (送 / 教 / 告诉 / 给 / 问)",
+    "explanation_vi": "Hai tân ngữ: người đứng trước, vật đứng sau.",
+    "examples": [
+     {
+      "hanzi": "他送我一个手表。",
+      "pinyin": "Tā sòng wǒ yí ge shǒubiǎo.",
+      "vi": "Anh ấy tặng tôi một chiếc đồng hồ."
+     },
+     {
+      "hanzi": "这位老师教我们汉语。",
+      "pinyin": "Zhè wèi lǎoshī jiāo wǒmen Hànyǔ.",
+      "vi": "Thầy giáo này dạy chúng tôi tiếng Hán."
+     },
+     {
+      "hanzi": "请告诉我你的名字。",
+      "pinyin": "Qǐng gàosu wǒ nǐ de míngzi.",
+      "vi": "Xin cho tôi biết tên của bạn."
+     }
+    ]
+   },
+   {
+    "formula": "Chủ ngữ + Động từ + 给 + Người + Vật · 给 + Người + Động từ",
+    "explanation_vi": "送给, 拿给…: đưa vật cho ai. 给 + người + động từ: làm việc gì cho ai.",
+    "examples": [
+     {
+      "hanzi": "我送给妈妈一些花。",
+      "pinyin": "Wǒ sònggěi māma yìxiē huā.",
+      "vi": "Tôi tặng mẹ một ít hoa."
+     },
+     {
+      "hanzi": "晚上给我打电话吧。",
+      "pinyin": "Wǎnshang gěi wǒ dǎ diànhuà ba.",
+      "vi": "Buổi tối gọi điện cho tôi nhé."
+     },
+     {
+      "hanzi": "我给你介绍一下，这是我朋友。",
+      "pinyin": "Wǒ gěi nǐ jièshào yíxià, zhè shì wǒ péngyou.",
+      "vi": "Để tôi giới thiệu với bạn, đây là bạn tôi."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "妈妈让去我买东西。",
+    "right": "妈妈让我去买东西。",
+    "note": "Người được bảo đứng ngay sau 让."
+   },
+   {
+    "wrong": "我送一本书他。",
+    "right": "我送他一本书。",
+    "note": "Người đứng trước, vật đứng sau."
+   },
+   {
+    "wrong": "我打电话给你明天。",
+    "right": "我明天给你打电话。",
+    "note": "给 + người đứng trước động từ; thời gian đứng đầu câu hoặc sau chủ ngữ."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "叫",
+    "b": "让",
+    "note": "Đều có nghĩa “bảo / để”. 叫 thân mật, khẩu ngữ hơn; 让 còn mang nghĩa “cho phép, để ai làm gì”."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "妈妈___我去买水果。(Mẹ bảo tôi đi mua hoa quả)",
+    "options": [
+     "让",
+     "给",
+     "跟",
+     "比"
+    ],
+    "answer": "让"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___你吃饭，好吗？(Tôi mời bạn ăn cơm nhé?)",
+    "options": [
+     "从",
+     "请",
+     "往",
+     "给"
+    ],
+    "answer": "请"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他送___一个手表。(Anh ấy tặng tôi một chiếc đồng hồ)",
+    "options": [
+     "我给",
+     "让我",
+     "我",
+     "给"
+    ],
+    "answer": "我"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "老师教汉语我们。",
+     "老师我们教汉语。",
+     "老师汉语教我们。",
+     "老师教我们汉语。"
+    ],
+    "answer": "老师教我们汉语。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "爸爸___我晚上上网。(Bố không cho tôi lên mạng buổi tối)",
+    "options": [
+     "不让",
+     "别让",
+     "没让",
+     "不给"
+    ],
+    "answer": "不让"
+   },
+   {
+    "kind": "choice",
+    "prompt": "晚上___我打电话吧。(Tối gọi điện cho tôi nhé)",
+    "options": [
+     "请",
+     "给",
+     "让",
+     "叫"
+    ],
+    "answer": "给"
+   },
+   {
+    "kind": "choice",
+    "prompt": "请___我你的名字。(Xin cho tôi biết tên bạn)",
+    "options": [
+     "让",
+     "说",
+     "告诉",
+     "叫"
+    ],
+    "answer": "告诉"
+   },
+   {
+    "kind": "fill",
+    "prompt": "老师___我们写汉字。(Thầy giáo bảo chúng tôi viết chữ Hán — 1 chữ, pinyin bắt đầu bằng “j”)",
+    "answer": "叫"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我送___妈妈一些花。(Tôi tặng mẹ một ít hoa)",
+    "answer": "给"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我给你介绍一___，这是我同学。(Để tôi giới thiệu chút, đây là bạn học tôi)",
+    "answer": "下"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Mẹ bảo tôi đi mua đồ.",
+    "options": [
+     "去买东西",
+     "妈妈",
+     "让我"
+    ],
+    "answer": "妈妈让我去买东西"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi mời bạn uống cà phê.",
+    "options": [
+     "喝咖啡",
+     "请你",
+     "我"
+    ],
+    "answer": "我请你喝咖啡"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy tặng tôi một quyển sách.",
+    "options": [
+     "一本书",
+     "他",
+     "送我"
+    ],
+    "answer": "他送我一本书"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Ngày mai tôi gọi điện cho bạn.",
+    "options": [
+     "打电话",
+     "我",
+     "给你",
+     "明天"
+    ],
+    "answer": "我明天给你打电话|明天我给你打电话"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Trong câu “老师让我们看书”, ai đọc sách?",
+    "options": [
+     "老师",
+     "老师和我们",
+     "Không ai",
+     "我们"
+    ],
+    "answer": "我们"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-cau-ghep-nhan-qua-chuyen-ngoat",
+  "hsk_level": 2,
+  "sort_order": 10,
+  "title_hanzi": "因果、转折复句与“一……就……”",
+  "title_pinyin": "yīnguǒ, zhuǎnzhé fùjù yǔ “yī……jiù……”",
+  "title_vi": "Câu ghép: 因为…所以, 虽然…但是, 一…就…, 再, 就",
+  "summary_vi": "因为……所以…… nối nguyên nhân và kết quả. 虽然……但是/但…… nối hai ý trái ngược (“tuy… nhưng…”). 一……就…… nghĩa “hễ/vừa… là…”. 就 còn chỉ việc xảy ra sớm, nhanh hoặc liền ngay sau; 再 chỉ việc làm sau (“rồi mới”). 那 (那么) mở đầu câu nghĩa “vậy thì”.",
+  "patterns": [
+   {
+    "formula": "因为 A，所以 B · B，因为 A",
+    "explanation_vi": "Nguyên nhân – kết quả. Có thể dùng một trong hai từ. Hỏi nguyên nhân bằng 为什么.",
+    "examples": [
+     {
+      "hanzi": "因为下雨，所以我们没去踢足球。",
+      "pinyin": "Yīnwèi xiàyǔ, suǒyǐ wǒmen méi qù tī zúqiú.",
+      "vi": "Vì trời mưa nên chúng tôi không đi đá bóng."
+     },
+     {
+      "hanzi": "他今天没来，因为他生病了。",
+      "pinyin": "Tā jīntiān méi lái, yīnwèi tā shēngbìng le.",
+      "vi": "Hôm nay anh ấy không đến vì anh ấy bị ốm."
+     },
+     {
+      "hanzi": "我很累，所以想早一点儿睡觉。",
+      "pinyin": "Wǒ hěn lèi, suǒyǐ xiǎng zǎo yìdiǎnr shuìjiào.",
+      "vi": "Tôi rất mệt nên muốn đi ngủ sớm một chút."
+     }
+    ]
+   },
+   {
+    "formula": "虽然 A，但是 / 但 B",
+    "explanation_vi": "Tuy A nhưng B. 但是 (但) bắt buộc ở vế sau; 虽然 có thể lược.",
+    "examples": [
+     {
+      "hanzi": "虽然汉语很有意思，但是汉字不太好写。",
+      "pinyin": "Suīrán Hànyǔ hěn yǒu yìsi, dànshì Hànzì bú tài hǎo xiě.",
+      "vi": "Tuy tiếng Hán rất thú vị nhưng chữ Hán không dễ viết lắm."
+     },
+     {
+      "hanzi": "这件衣服很漂亮，但太贵了。",
+      "pinyin": "Zhè jiàn yīfu hěn piàoliang, dàn tài guì le.",
+      "vi": "Bộ quần áo này rất đẹp nhưng đắt quá."
+     }
+    ]
+   },
+   {
+    "formula": "一 A 就 B · A 了就 B · A 了再 B · 那…",
+    "explanation_vi": "一…就…: hễ A là B / vừa A thì B. 就: sớm, nhanh, ngay. 再: làm việc này xong rồi mới làm việc kia. 那: “vậy thì” (đáp lại lời người khác).",
+    "examples": [
+     {
+      "hanzi": "我一到家就给你打电话。",
+      "pinyin": "Wǒ yí dào jiā jiù gěi nǐ dǎ diànhuà.",
+      "vi": "Tôi vừa về đến nhà là gọi điện cho bạn ngay."
+     },
+     {
+      "hanzi": "他早上六点就起床了。",
+      "pinyin": "Tā zǎoshang liù diǎn jiù qǐchuáng le.",
+      "vi": "Anh ấy sáu giờ sáng đã dậy rồi."
+     },
+     {
+      "hanzi": "吃了饭再去吧。",
+      "pinyin": "Chīle fàn zài qù ba.",
+      "vi": "Ăn cơm xong rồi hẵng đi."
+     },
+     {
+      "hanzi": "A: 我不想坐地铁。 B: 那我们打车吧。",
+      "pinyin": "A: Wǒ bù xiǎng zuò dìtiě. B: Nà wǒmen dǎchē ba.",
+      "vi": "A: Tôi không muốn đi tàu điện ngầm. B: Vậy chúng ta bắt taxi nhé."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "虽然很贵，所以我买了。",
+    "right": "虽然很贵，但是我买了。",
+    "note": "虽然 đi với 但是/但, không đi với 所以."
+   },
+   {
+    "wrong": "因为下雨，但是我没去。",
+    "right": "因为下雨，所以我没去。",
+    "note": "因为 đi với 所以."
+   },
+   {
+    "wrong": "我一到家，我就给你打电话。",
+    "right": "我一到家就给你打电话。",
+    "note": "Cùng chủ ngữ thì 一 và 就 đều đứng sau chủ ngữ, không lặp chủ ngữ."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "就",
+    "b": "再",
+    "note": "吃了饭就走: ăn xong đi ngay (nhấn mạnh nhanh). 吃了饭再走: ăn xong rồi hẵng đi (đừng đi trước khi ăn). 再 còn chỉ sự lặp lại trong tương lai."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "___下雨，所以我们没出去。(Vì trời mưa nên chúng tôi không ra ngoài)",
+    "options": [
+     "因为",
+     "虽然",
+     "所以",
+     "但是"
+    ],
+    "answer": "因为"
+   },
+   {
+    "kind": "choice",
+    "prompt": "虽然很累，___他还在工作。(Tuy mệt nhưng anh ấy vẫn đang làm việc)",
+    "options": [
+     "因为",
+     "但是",
+     "所以",
+     "就"
+    ],
+    "answer": "但是"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我一到机场___给你打电话。(Tôi vừa đến sân bay là gọi cho bạn)",
+    "options": [
+     "还",
+     "也",
+     "就",
+     "再"
+    ],
+    "answer": "就"
+   },
+   {
+    "kind": "choice",
+    "prompt": "吃了饭___看电视吧。(Ăn cơm xong rồi hẵng xem tivi)",
+    "options": [
+     "就",
+     "都",
+     "所以",
+     "再"
+    ],
+    "answer": "再"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他早上五点___起床了。(Anh ấy năm giờ sáng đã dậy rồi)",
+    "options": [
+     "就",
+     "还",
+     "都",
+     "再"
+    ],
+    "answer": "就"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "因为下雨，但是他没来。",
+     "虽然下雨，但是他来了。",
+     "因为下雨，虽然他没来。",
+     "虽然下雨，所以他来了。"
+    ],
+    "answer": "虽然下雨，但是他来了。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "A: 今天太冷了，我不想出去。 B: ___我们在家看电影吧。",
+    "options": [
+     "但",
+     "所以",
+     "那",
+     "因为"
+    ],
+    "answer": "那"
+   },
+   {
+    "kind": "fill",
+    "prompt": "___为他病了，所以没来上课。(Vì anh ấy ốm nên không đến lớp)",
+    "answer": "因"
+   },
+   {
+    "kind": "fill",
+    "prompt": "这个菜虽然好吃，___是太贵了。(Món này tuy ngon nhưng đắt quá)",
+    "answer": "但"
+   },
+   {
+    "kind": "fill",
+    "prompt": "他一下课___去打篮球。(Anh ấy vừa tan học là đi chơi bóng rổ)",
+    "answer": "就"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Vì tôi rất mệt nên muốn ngủ.",
+    "options": [
+     "所以想睡觉",
+     "因为",
+     "我很累"
+    ],
+    "answer": "因为我很累所以想睡觉"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tuy bộ quần áo này đẹp nhưng đắt quá.",
+    "options": [
+     "这件衣服",
+     "但是太贵了",
+     "很漂亮",
+     "虽然"
+    ],
+    "answer": "这件衣服虽然很漂亮但是太贵了|虽然这件衣服很漂亮但是太贵了"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi vừa về đến nhà là ăn cơm.",
+    "options": [
+     "就吃饭",
+     "一到家",
+     "我"
+    ],
+    "answer": "我一到家就吃饭"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Làm xong rồi hẵng nghỉ.",
+    "options": [
+     "休息",
+     "做完了",
+     "再"
+    ],
+    "answer": "做完了再休息"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu “他一看书就想睡觉” nghĩa là?",
+    "options": [
+     "Anh ấy không thích đọc sách",
+     "Anh ấy đọc một quyển sách",
+     "Anh ấy đọc sách xong rồi đi ngủ",
+     "Hễ đọc sách là anh ấy buồn ngủ"
+    ],
+    "answer": "Hễ đọc sách là anh ấy buồn ngủ"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-cau-hoi-lua-chon-haishi",
+  "hsk_level": 2,
+  "sort_order": 11,
+  "title_hanzi": "“还是”的用法",
+  "title_pinyin": "“háishi” de yòngfǎ",
+  "title_vi": "还是: câu hỏi lựa chọn, “tốt hơn là…” và “vẫn”",
+  "summary_vi": "还是 có ba cách dùng ở HSK 2: (1) câu hỏi lựa chọn “A hay B?” — (是) A 还是 B; (2) 还是……吧 đưa ra lời khuyên “tốt hơn là…”; (3) phó từ “vẫn, vẫn còn” (他还是不懂). Trong câu trần thuật (không hỏi) thì “hoặc” dùng 或者 (HSK 3), không dùng 还是.",
+  "patterns": [
+   {
+    "formula": "(是) A 还是 B?",
+    "explanation_vi": "Câu hỏi lựa chọn: không thêm 吗 ở cuối. Có thể thêm 呢.",
+    "examples": [
+     {
+      "hanzi": "你喝咖啡还是喝茶？",
+      "pinyin": "Nǐ hē kāfēi háishi hē chá?",
+      "vi": "Bạn uống cà phê hay uống trà?"
+     },
+     {
+      "hanzi": "你是今天去还是明天去？",
+      "pinyin": "Nǐ shì jīntiān qù háishi míngtiān qù?",
+      "vi": "Bạn đi hôm nay hay ngày mai?"
+     },
+     {
+      "hanzi": "这件衣服是你的还是你妹妹的？",
+      "pinyin": "Zhè jiàn yīfu shì nǐ de háishi nǐ mèimei de?",
+      "vi": "Bộ quần áo này là của bạn hay của em gái bạn?"
+     }
+    ]
+   },
+   {
+    "formula": "还是 + Động từ … 吧",
+    "explanation_vi": "Sau khi cân nhắc, đề nghị lựa chọn tốt hơn: “thôi thì… / tốt hơn là…”.",
+    "examples": [
+     {
+      "hanzi": "太晚了，我们还是打车吧。",
+      "pinyin": "Tài wǎn le, wǒmen háishi dǎchē ba.",
+      "vi": "Muộn quá rồi, tốt hơn là chúng ta bắt taxi đi."
+     },
+     {
+      "hanzi": "外面很冷，你还是别出去了吧。",
+      "pinyin": "Wàimiàn hěn lěng, nǐ háishi bié chūqù le ba.",
+      "vi": "Ngoài trời lạnh lắm, bạn đừng ra ngoài thì hơn."
+     }
+    ]
+   },
+   {
+    "formula": "还是 (phó từ) = vẫn",
+    "explanation_vi": "Sự việc không thay đổi dù có điều kiện khác.",
+    "examples": [
+     {
+      "hanzi": "我说了很多次，他还是不懂。",
+      "pinyin": "Wǒ shuōle hěn duō cì, tā háishi bù dǒng.",
+      "vi": "Tôi nói nhiều lần rồi, anh ấy vẫn không hiểu."
+     },
+     {
+      "hanzi": "十年了，他还是那么高兴。",
+      "pinyin": "Shí nián le, tā háishi nàme gāoxìng.",
+      "vi": "Mười năm rồi, anh ấy vẫn vui vẻ như vậy."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "你喝咖啡还是喝茶吗？",
+    "right": "你喝咖啡还是喝茶？",
+    "note": "Câu hỏi lựa chọn với 还是 không thêm 吗."
+   },
+   {
+    "wrong": "我们还是打车了。",
+    "right": "我们还是打车吧。",
+    "note": "Lời khuyên 还是…… kết thúc bằng 吧."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "还是",
+    "b": "还",
+    "note": "还: còn, vẫn, thêm nữa (他还在睡觉). 还是: hay là (câu hỏi), tốt hơn là (…吧), vẫn (như cũ)."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "你喝咖啡___喝茶？(Bạn uống cà phê hay trà?)",
+    "options": [
+     "还是",
+     "和",
+     "跟",
+     "也"
+    ],
+    "answer": "还是"
+   },
+   {
+    "kind": "choice",
+    "prompt": "你是今天走还是明天走___？",
+    "options": [
+     "过",
+     "呢",
+     "了",
+     "吗"
+    ],
+    "answer": "呢"
+   },
+   {
+    "kind": "choice",
+    "prompt": "太远了，我们___打车吧。(Xa quá, tốt hơn chúng ta bắt taxi)",
+    "options": [
+     "但是",
+     "所以",
+     "还是",
+     "因为"
+    ],
+    "answer": "还是"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "你还是去不去吗？",
+     "你去还是不去吗？",
+     "你去还是不去了？",
+     "你去还是不去？"
+    ],
+    "answer": "你去还是不去？"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我说了很多次，他___不懂。(Tôi nói nhiều lần, anh ấy vẫn không hiểu)",
+    "options": [
+     "还是",
+     "再",
+     "就",
+     "所以"
+    ],
+    "answer": "还是"
+   },
+   {
+    "kind": "choice",
+    "prompt": "天气很冷，你还是多穿一点儿衣服___。(Trời lạnh, bạn nên mặc thêm áo)",
+    "options": [
+     "呢",
+     "吧",
+     "吗",
+     "了"
+    ],
+    "answer": "吧"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这本书是你的___他的？(Cuốn sách này của bạn hay của anh ấy?)",
+    "options": [
+     "也",
+     "都",
+     "还是",
+     "和"
+    ],
+    "answer": "还是"
+   },
+   {
+    "kind": "fill",
+    "prompt": "你想吃米饭___是面条儿？(Bạn muốn ăn cơm hay mì?)",
+    "answer": "还"
+   },
+   {
+    "kind": "fill",
+    "prompt": "太晚了，你还是明天再来___。(Muộn quá, mai bạn hẵng đến nhé)",
+    "answer": "吧"
+   },
+   {
+    "kind": "fill",
+    "prompt": "A: 坐地铁还是坐公交车？ B: ___地铁吧，地铁快。",
+    "answer": "坐"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bạn đi hôm nay hay ngày mai?",
+    "options": [
+     "今天去",
+     "你",
+     "还是明天去"
+    ],
+    "answer": "你今天去还是明天去"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tốt hơn là chúng ta về nhà thôi.",
+    "options": [
+     "我们",
+     "回家吧",
+     "还是"
+    ],
+    "answer": "我们还是回家吧"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy vẫn không biết.",
+    "options": [
+     "不知道",
+     "他",
+     "还是"
+    ],
+    "answer": "他还是不知道"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bạn thích màu đỏ hay màu trắng?",
+    "options": [
+     "红色",
+     "还是白色",
+     "喜欢",
+     "你"
+    ],
+    "answer": "你喜欢红色还是白色"
+   },
+   {
+    "kind": "choice",
+    "prompt": "“我们还是走路去吧” nghĩa là?",
+    "options": [
+     "Chúng ta vẫn đang đi bộ",
+     "Chúng ta đi bộ hay đi xe?",
+     "Chúng ta không đi bộ",
+     "Tốt hơn là chúng ta đi bộ"
+    ],
+    "answer": "Tốt hơn là chúng ta đi bộ"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-thoi-gian-sap-xay-ra",
+  "hsk_level": 2,
+  "sort_order": 12,
+  "title_hanzi": "时间副词与“要……了”",
+  "title_pinyin": "shíjiān fùcí yǔ “yào……le”",
+  "title_vi": "Sắp xảy ra (要/快要/就要…了), 已经, 正, 有时候, 经常, 都…了",
+  "summary_vi": "要……了, 快(要)……了, 就要……了 diễn tả việc sắp xảy ra. 已经……了: đã… rồi. 正 / 正在: đang. 还 (vẫn còn). 有时候: đôi khi; 经常 (常): thường xuyên. 都……了: đã… rồi (nhấn mạnh muộn, nhiều).",
+  "patterns": [
+   {
+    "formula": "要 / 快要 / 快 / 就要 + Động từ/Tính từ + 了",
+    "explanation_vi": "Sắp xảy ra. Có thời gian cụ thể đứng trước thì chỉ dùng 就要, không dùng 快要.",
+    "examples": [
+     {
+      "hanzi": "快下雨了，我们回家吧。",
+      "pinyin": "Kuài xiàyǔ le, wǒmen huí jiā ba.",
+      "vi": "Sắp mưa rồi, chúng ta về nhà thôi."
+     },
+     {
+      "hanzi": "火车快要开了。",
+      "pinyin": "Huǒchē kuàiyào kāi le.",
+      "vi": "Tàu sắp chạy rồi."
+     },
+     {
+      "hanzi": "明天就要考试了。",
+      "pinyin": "Míngtiān jiùyào kǎoshì le.",
+      "vi": "Ngày mai là thi rồi."
+     },
+     {
+      "hanzi": "我妹妹要上大学了。",
+      "pinyin": "Wǒ mèimei yào shàng dàxué le.",
+      "vi": "Em gái tôi sắp vào đại học rồi."
+     }
+    ]
+   },
+   {
+    "formula": "已经 … 了 · 都 … 了 · 还 …",
+    "explanation_vi": "已经…了: đã… rồi. 都…了: đã… rồi (cảm thấy muộn/nhiều). 还: vẫn còn.",
+    "examples": [
+     {
+      "hanzi": "我已经吃完饭了。",
+      "pinyin": "Wǒ yǐjīng chīwán fàn le.",
+      "vi": "Tôi đã ăn cơm xong rồi."
+     },
+     {
+      "hanzi": "都十二点了，快睡觉吧！",
+      "pinyin": "Dōu shí'èr diǎn le, kuài shuìjiào ba!",
+      "vi": "Đã mười hai giờ rồi, mau đi ngủ đi!"
+     },
+     {
+      "hanzi": "他还在睡觉呢。",
+      "pinyin": "Tā hái zài shuìjiào ne.",
+      "vi": "Anh ấy vẫn còn đang ngủ."
+     }
+    ]
+   },
+   {
+    "formula": "正 (在) … 呢 · 有时候 · 经常",
+    "explanation_vi": "正: đúng lúc đang. 有时候: đôi khi. 经常: thường xuyên. Phó từ đặt trước động từ.",
+    "examples": [
+     {
+      "hanzi": "我去找他的时候，他正吃饭呢。",
+      "pinyin": "Wǒ qù zhǎo tā de shíhou, tā zhèng chīfàn ne.",
+      "vi": "Lúc tôi đi tìm anh ấy, anh ấy đang ăn cơm."
+     },
+     {
+      "hanzi": "我有时候坐地铁，有时候走路。",
+      "pinyin": "Wǒ yǒu shíhou zuò dìtiě, yǒu shíhou zǒulù.",
+      "vi": "Tôi có khi đi tàu điện ngầm, có khi đi bộ."
+     },
+     {
+      "hanzi": "他经常去运动。",
+      "pinyin": "Tā jīngcháng qù yùndòng.",
+      "vi": "Anh ấy thường xuyên đi tập thể thao."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "明天快要考试了。",
+    "right": "明天就要考试了。",
+    "note": "Có thời gian cụ thể thì dùng 就要, không dùng 快要."
+   },
+   {
+    "wrong": "我已经吃饭。",
+    "right": "我已经吃饭了。",
+    "note": "已经 thường đi với 了 cuối câu."
+   },
+   {
+    "wrong": "他去经常运动。",
+    "right": "他经常去运动。",
+    "note": "Phó từ 经常 đứng trước động từ."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "快要……了",
+    "b": "就要……了",
+    "note": "Cả hai đều là “sắp”. 就要 có thể đi với thời gian cụ thể (下个星期就要…了) và cảm giác gấp hơn; 快要 thì không."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "快___雨了，我们回家吧。(Sắp mưa rồi, về nhà thôi)",
+    "options": [
+     "下",
+     "过",
+     "在下",
+     "下了"
+    ],
+    "answer": "下"
+   },
+   {
+    "kind": "choice",
+    "prompt": "明天___考试了。(Ngày mai là thi rồi)",
+    "options": [
+     "快要",
+     "就要",
+     "已经",
+     "快"
+    ],
+    "answer": "就要"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___吃完饭了。(Tôi đã ăn cơm xong rồi)",
+    "options": [
+     "还",
+     "正",
+     "已经",
+     "快要"
+    ],
+    "answer": "已经"
+   },
+   {
+    "kind": "choice",
+    "prompt": "___十二点了，你怎么还不睡？(Đã 12 giờ rồi, sao bạn còn chưa ngủ?)",
+    "options": [
+     "还",
+     "就",
+     "快",
+     "都"
+    ],
+    "answer": "都"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他___在睡觉呢。(Anh ấy vẫn đang ngủ)",
+    "options": [
+     "还",
+     "快要",
+     "已经",
+     "都"
+    ],
+    "answer": "还"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "他去经常跑步。",
+     "他经常去跑步。",
+     "经常他去跑步。",
+     "他去跑步经常。"
+    ],
+    "answer": "他经常去跑步。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我去找他的时候，他___吃饭呢。(Lúc tôi tới, anh ấy đang ăn)",
+    "options": [
+     "已经",
+     "就要",
+     "正",
+     "都"
+    ],
+    "answer": "正"
+   },
+   {
+    "kind": "fill",
+    "prompt": "火车快要开___，快上车吧！(Tàu sắp chạy rồi, mau lên xe đi!)",
+    "answer": "了"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我___时候坐地铁，有时候走路。(Tôi có khi đi tàu điện ngầm, có khi đi bộ)",
+    "answer": "有"
+   },
+   {
+    "kind": "fill",
+    "prompt": "他已经走___。(Anh ấy đã đi rồi)",
+    "answer": "了"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Sắp mưa rồi.",
+    "options": [
+     "下雨了",
+     "要",
+     "快"
+    ],
+    "answer": "快要下雨了"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi đã chuẩn bị xong rồi.",
+    "options": [
+     "已经",
+     "准备好了",
+     "我"
+    ],
+    "answer": "我已经准备好了"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy thường xuyên đi bơi.",
+    "options": [
+     "经常",
+     "去游泳",
+     "他"
+    ],
+    "answer": "他经常去游泳"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Đã tám giờ rồi, mau dậy đi!",
+    "options": [
+     "快起床吧",
+     "都八点了"
+    ],
+    "answer": "都八点了快起床吧"
+   },
+   {
+    "kind": "choice",
+    "prompt": "“我妹妹要上大学了” nghĩa là?",
+    "options": [
+     "Em gái tôi muốn học đại học",
+     "Em gái tôi đã vào đại học",
+     "Em gái tôi không học đại học",
+     "Em gái tôi sắp vào đại học"
+    ],
+    "answer": "Em gái tôi sắp vào đại học"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-cau-cau-khien-bie-va-tro-tu-ngu-khi",
+  "hsk_level": 2,
+  "sort_order": 13,
+  "title_hanzi": "“别”字祈使句与语气助词",
+  "title_pinyin": "“bié” zì qíshǐjù yǔ yǔqì zhùcí",
+  "title_vi": "Câu cầu khiến với 别 và trợ từ ngữ khí 呢, 吧, 的, 啊",
+  "summary_vi": "别 + động từ = “đừng”, ngắn gọn hơn 不要; 别……了 nghĩa “đừng… nữa”. Trợ từ ngữ khí cuối câu thêm sắc thái: 呢 (đang tiếp diễn, nhấn mạnh), 吧 (phỏng đoán “chắc là… nhỉ”), 的 (khẳng định chắc chắn), 啊 (cảm thán, nhắc nhở, làm nhẹ giọng).",
+  "patterns": [
+   {
+    "formula": "别 + Động từ (+ 了)",
+    "explanation_vi": "Khuyên hoặc cấm “đừng”. 别……了: đừng làm việc đang làm nữa.",
+    "examples": [
+     {
+      "hanzi": "别说话，老师来了。",
+      "pinyin": "Bié shuōhuà, lǎoshī lái le.",
+      "vi": "Đừng nói chuyện, thầy giáo đến rồi."
+     },
+     {
+      "hanzi": "别看手机了，快睡觉吧。",
+      "pinyin": "Bié kàn shǒujī le, kuài shuìjiào ba.",
+      "vi": "Đừng xem điện thoại nữa, mau đi ngủ đi."
+     },
+     {
+      "hanzi": "外面很冷，别出去了。",
+      "pinyin": "Wàimiàn hěn lěng, bié chūqù le.",
+      "vi": "Ngoài trời lạnh, đừng ra ngoài nữa."
+     }
+    ]
+   },
+   {
+    "formula": "… 呢 (đang tiếp diễn) · … 吧 (phỏng đoán)",
+    "explanation_vi": "呢 nhấn mạnh trạng thái đang diễn ra (他睡觉呢). 吧 trong câu hỏi biểu thị phỏng đoán: “chắc là… phải không?”.",
+    "examples": [
+     {
+      "hanzi": "别叫他，他睡觉呢。",
+      "pinyin": "Bié jiào tā, tā shuìjiào ne.",
+      "vi": "Đừng gọi anh ấy, anh ấy đang ngủ."
+     },
+     {
+      "hanzi": "你是越南人吧？",
+      "pinyin": "Nǐ shì Yuènán rén ba?",
+      "vi": "Bạn là người Việt Nam phải không?"
+     },
+     {
+      "hanzi": "他已经回家了吧？",
+      "pinyin": "Tā yǐjīng huí jiā le ba?",
+      "vi": "Chắc anh ấy về nhà rồi nhỉ?"
+     }
+    ]
+   },
+   {
+    "formula": "… 的 (khẳng định) · … 啊 (cảm thán, nhắc nhở)",
+    "explanation_vi": "的 cuối câu: khẳng định chắc chắn. 啊: cảm thán (多好啊), nhắc nhở thân mật (快来啊).",
+    "examples": [
+     {
+      "hanzi": "我会告诉他的。",
+      "pinyin": "Wǒ huì gàosu tā de.",
+      "vi": "Tôi sẽ nói với anh ấy mà."
+     },
+     {
+      "hanzi": "今天天气多好啊！",
+      "pinyin": "Jīntiān tiānqì duō hǎo a!",
+      "vi": "Hôm nay trời đẹp quá!"
+     },
+     {
+      "hanzi": "你快来啊！",
+      "pinyin": "Nǐ kuài lái a!",
+      "vi": "Bạn mau đến đi!"
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "你别不说话。",
+    "right": "你别说话。",
+    "note": "别 đã mang nghĩa phủ định, không thêm 不."
+   },
+   {
+    "wrong": "你是中国人吗吧？",
+    "right": "你是中国人吧？",
+    "note": "吧 thay cho 吗, không dùng cả hai."
+   },
+   {
+    "wrong": "他睡觉了呢。",
+    "right": "他睡觉呢。",
+    "note": "Muốn nói đang ngủ thì dùng 呢, không dùng 了."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "吗",
+    "b": "吧",
+    "note": "吗: hỏi bình thường, không biết câu trả lời. 吧: người hỏi đã đoán được, chỉ muốn xác nhận."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "___说话，老师来了！(Đừng nói chuyện, thầy đến rồi!)",
+    "options": [
+     "别",
+     "没有",
+     "不是",
+     "没"
+    ],
+    "answer": "别"
+   },
+   {
+    "kind": "choice",
+    "prompt": "别看电视___，快去睡觉。(Đừng xem tivi nữa, mau đi ngủ)",
+    "options": [
+     "着",
+     "了",
+     "过",
+     "的"
+    ],
+    "answer": "了"
+   },
+   {
+    "kind": "choice",
+    "prompt": "你是越南人___？(Bạn là người Việt Nam phải không? — đã đoán được)",
+    "options": [
+     "啊",
+     "的",
+     "吧",
+     "呢"
+    ],
+    "answer": "吧"
+   },
+   {
+    "kind": "choice",
+    "prompt": "别叫他，他睡觉___。(Đừng gọi, anh ấy đang ngủ)",
+    "options": [
+     "吧",
+     "吗",
+     "过",
+     "呢"
+    ],
+    "answer": "呢"
+   },
+   {
+    "kind": "choice",
+    "prompt": "今天天气多好___！(Hôm nay trời đẹp quá!)",
+    "options": [
+     "啊",
+     "着",
+     "吗",
+     "过"
+    ],
+    "answer": "啊"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "你别不走。",
+     "你别走。",
+     "你不别走。",
+     "你别走吗？"
+    ],
+    "answer": "你别走。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "A: 你明天会来吗？ B: 会，我会来___。",
+    "options": [
+     "吗",
+     "着",
+     "的",
+     "过"
+    ],
+    "answer": "的"
+   },
+   {
+    "kind": "fill",
+    "prompt": "___走了，再坐一会儿吧。(Đừng đi vội, ngồi thêm một lát nữa — 1 chữ)",
+    "answer": "别"
+   },
+   {
+    "kind": "fill",
+    "prompt": "他已经走了___？(Chắc anh ấy đi rồi nhỉ?)",
+    "answer": "吧"
+   },
+   {
+    "kind": "fill",
+    "prompt": "你快来___！(Bạn mau đến đi! — trợ từ thân mật)",
+    "answer": "啊"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Đừng xem điện thoại nữa.",
+    "options": [
+     "看手机了",
+     "别"
+    ],
+    "answer": "别看手机了"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bạn là học sinh phải không?",
+    "options": [
+     "吧",
+     "是学生",
+     "你"
+    ],
+    "answer": "你是学生吧"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy đang ăn cơm.",
+    "options": [
+     "他",
+     "呢",
+     "吃饭"
+    ],
+    "answer": "他吃饭呢"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Ngoài trời lạnh, đừng ra ngoài.",
+    "options": [
+     "别出去了",
+     "外面很冷"
+    ],
+    "answer": "外面很冷别出去了"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu “别跑了” nghĩa là?",
+    "options": [
+     "Hãy chạy đi",
+     "Chưa chạy",
+     "Chạy xong rồi",
+     "Đừng chạy nữa"
+    ],
+    "answer": "Đừng chạy nữa"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-gioi-tu-cong-wang-gen",
+  "hsk_level": 2,
+  "sort_order": 14,
+  "title_hanzi": "介词“从、往、跟、给”与副词“一起”",
+  "title_pinyin": "jiècí “cóng, wǎng, gēn, gěi” yǔ fùcí “yìqǐ”",
+  "title_vi": "Giới từ 从, 往, 跟, 给 và phó từ 一起",
+  "summary_vi": "Giới từ đứng trước động từ: 从 (từ — điểm xuất phát của thời gian/nơi chốn, hoặc đi qua đâu), 往 (về phía), 跟 (với, cùng; còn là liên từ “và”), 给 (cho, đối với ai). 一起 (cùng nhau) đứng trước động từ, thường đi với 跟/和: 跟 + người + 一起 + động từ.",
+  "patterns": [
+   {
+    "formula": "从 + Thời gian / Nơi chốn (+ 到 …) + Động từ",
+    "explanation_vi": "从…到…: từ… đến…. 从 + nơi chốn + 走/来: đi từ đâu, hoặc đi qua đâu.",
+    "examples": [
+     {
+      "hanzi": "我从八点到十二点上课。",
+      "pinyin": "Wǒ cóng bā diǎn dào shí'èr diǎn shàngkè.",
+      "vi": "Tôi học từ tám giờ đến mười hai giờ."
+     },
+     {
+      "hanzi": "他是从越南来的。",
+      "pinyin": "Tā shì cóng Yuènán lái de.",
+      "vi": "Anh ấy đến từ Việt Nam."
+     },
+     {
+      "hanzi": "我们从这条路走吧。",
+      "pinyin": "Wǒmen cóng zhè tiáo lù zǒu ba.",
+      "vi": "Chúng ta đi theo con đường này nhé."
+     }
+    ]
+   },
+   {
+    "formula": "往 + Phương hướng + Động từ",
+    "explanation_vi": "Chỉ hướng di chuyển: 往前走 (đi thẳng về phía trước), 往右边走 (đi về bên phải).",
+    "examples": [
+     {
+      "hanzi": "往前走，再往左走。",
+      "pinyin": "Wǎng qián zǒu, zài wǎng zuǒ zǒu.",
+      "vi": "Đi thẳng về phía trước, rồi rẽ trái."
+     },
+     {
+      "hanzi": "洗手间往右边走就是。",
+      "pinyin": "Xǐshǒujiān wǎng yòubian zǒu jiù shì.",
+      "vi": "Nhà vệ sinh đi về bên phải là tới."
+     }
+    ]
+   },
+   {
+    "formula": "跟 + Người (+ 一起) + Động từ · A 跟 B · 给 + Người + Động từ",
+    "explanation_vi": "跟: cùng với ai; A 跟 B: A và B. 给: làm gì cho ai. 一起 đứng trước động từ.",
+    "examples": [
+     {
+      "hanzi": "我跟朋友一起去旅游。",
+      "pinyin": "Wǒ gēn péngyou yìqǐ qù lǚyóu.",
+      "vi": "Tôi đi du lịch cùng bạn bè."
+     },
+     {
+      "hanzi": "我跟他都是学生。",
+      "pinyin": "Wǒ gēn tā dōu shì xuésheng.",
+      "vi": "Tôi và anh ấy đều là học sinh."
+     },
+     {
+      "hanzi": "你跟老师说一下吧。",
+      "pinyin": "Nǐ gēn lǎoshī shuō yíxià ba.",
+      "vi": "Bạn nói với thầy giáo một tiếng đi."
+     },
+     {
+      "hanzi": "我给你买了一杯奶茶。",
+      "pinyin": "Wǒ gěi nǐ mǎile yì bēi nǎichá.",
+      "vi": "Tôi mua cho bạn một cốc trà sữa."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "我去旅游跟朋友。",
+    "right": "我跟朋友去旅游。",
+    "note": "Cụm giới từ đứng TRƯỚC động từ."
+   },
+   {
+    "wrong": "我们去一起吃饭吧。",
+    "right": "我们一起去吃饭吧。",
+    "note": "一起 đứng trước động từ."
+   },
+   {
+    "wrong": "你走往前。",
+    "right": "你往前走。",
+    "note": "往 + hướng đứng trước động từ."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "从",
+    "b": "离",
+    "note": "从: điểm bắt đầu của chuyển động (从家走到学校). 离: khoảng cách giữa hai nơi (我家离学校很近)."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "我___八点到十二点上课。(Tôi học từ 8 giờ đến 12 giờ)",
+    "options": [
+     "从",
+     "给",
+     "离",
+     "往"
+    ],
+    "answer": "从"
+   },
+   {
+    "kind": "choice",
+    "prompt": "你___前走，就到了。(Bạn đi thẳng về phía trước là tới)",
+    "options": [
+     "跟",
+     "往",
+     "给",
+     "从"
+    ],
+    "answer": "往"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___朋友一起去看电影。(Tôi cùng bạn đi xem phim)",
+    "options": [
+     "往",
+     "从",
+     "跟",
+     "离"
+    ],
+    "answer": "跟"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___你买了一个面包。(Tôi mua cho bạn một cái bánh mì)",
+    "options": [
+     "从",
+     "离",
+     "往",
+     "给"
+    ],
+    "answer": "给"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我家___学校很近。(Nhà tôi gần trường)",
+    "options": [
+     "离",
+     "跟",
+     "往",
+     "从"
+    ],
+    "answer": "离"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "我们去一起吃饭吧。",
+     "我们一起去吃饭吧。",
+     "一起我们去吃饭吧。",
+     "我们去吃饭一起吧。"
+    ],
+    "answer": "我们一起去吃饭吧。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他是___越南来的。(Anh ấy đến từ Việt Nam)",
+    "options": [
+     "给",
+     "跟",
+     "从",
+     "往"
+    ],
+    "answer": "从"
+   },
+   {
+    "kind": "fill",
+    "prompt": "洗手间往右___走。(Nhà vệ sinh đi về bên phải)",
+    "answer": "边"
+   },
+   {
+    "kind": "fill",
+    "prompt": "你___老师说一下吧。(Bạn nói với thầy một tiếng đi — không dùng 和)",
+    "answer": "跟"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我们一___去吧！(Chúng ta cùng đi nhé!)",
+    "answer": "起"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Đi thẳng về phía trước.",
+    "options": [
+     "走",
+     "往",
+     "前"
+    ],
+    "answer": "往前走"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi đi du lịch cùng gia đình.",
+    "options": [
+     "去旅游",
+     "一起",
+     "我",
+     "跟家人"
+    ],
+    "answer": "我跟家人一起去旅游"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Từ nhà tôi đến trường mất hai mươi phút.",
+    "options": [
+     "二十分钟",
+     "到学校",
+     "要",
+     "从我家"
+    ],
+    "answer": "从我家到学校要二十分钟"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Mẹ mua cho tôi một bộ quần áo.",
+    "options": [
+     "妈妈",
+     "给我",
+     "一件衣服",
+     "买了"
+    ],
+    "answer": "妈妈给我买了一件衣服"
+   },
+   {
+    "kind": "choice",
+    "prompt": "“我跟他都是老师” — 跟 ở đây nghĩa là?",
+    "options": [
+     "cùng đi",
+     "cho",
+     "đi theo",
+     "và"
+    ],
+    "answer": "và"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-lap-lai-dong-tu-tinh-tu-va-dong-tu-ly-hop",
+  "hsk_level": 2,
+  "sort_order": 15,
+  "title_hanzi": "动词重叠、形容词重叠与离合词",
+  "title_pinyin": "dòngcí chóngdié, xíngróngcí chóngdié yǔ líhécí",
+  "title_vi": "Lặp động từ, lặp tính từ và động từ ly hợp (帮忙, 游泳, 跳舞, 跑步)",
+  "summary_vi": "Lặp động từ (看看, 看一看, 看了看, 介绍介绍) làm hành động nhẹ nhàng, thời gian ngắn, giọng thử, mời. Lặp tính từ (慢慢, 高高兴兴) tăng mức độ, sinh động, thường làm trạng ngữ với 地. Động từ ly hợp (帮忙, 游泳, 跳舞, 跑步) gồm động từ + tân ngữ: 了, 过, thời lượng, người… chen vào giữa.",
+  "patterns": [
+   {
+    "formula": "AA · A一A · A了A · ABAB",
+    "explanation_vi": "Động từ một âm tiết: 看看 / 看一看 / 看了看 (đã). Hai âm tiết: 休息休息, 介绍介绍 (không chen 一).",
+    "examples": [
+     {
+      "hanzi": "你看看这本书吧。",
+      "pinyin": "Nǐ kànkan zhè běn shū ba.",
+      "vi": "Bạn xem thử quyển sách này đi."
+     },
+     {
+      "hanzi": "我想一想再告诉你。",
+      "pinyin": "Wǒ xiǎng yi xiǎng zài gàosu nǐ.",
+      "vi": "Tôi nghĩ một chút rồi nói với bạn."
+     },
+     {
+      "hanzi": "他看了看手表，就走了。",
+      "pinyin": "Tā kànle kàn shǒubiǎo, jiù zǒu le.",
+      "vi": "Anh ấy liếc nhìn đồng hồ rồi đi luôn."
+     },
+     {
+      "hanzi": "累了吧？我们休息休息。",
+      "pinyin": "Lèi le ba? Wǒmen xiūxi xiūxi.",
+      "vi": "Mệt rồi nhỉ? Chúng ta nghỉ ngơi một chút."
+     }
+    ]
+   },
+   {
+    "formula": "AA (地) · AABB",
+    "explanation_vi": "Tính từ một âm tiết: 慢慢, 高高. Hai âm tiết: 高高兴兴, 舒舒服服. Không dùng 很 trước tính từ lặp.",
+    "examples": [
+     {
+      "hanzi": "请慢慢说。",
+      "pinyin": "Qǐng mànmàn shuō.",
+      "vi": "Xin hãy nói từ từ."
+     },
+     {
+      "hanzi": "她的眼睛大大的。",
+      "pinyin": "Tā de yǎnjing dàdà de.",
+      "vi": "Mắt cô ấy to to."
+     },
+     {
+      "hanzi": "孩子们高高兴兴地去上学了。",
+      "pinyin": "Háizimen gāogāo xìngxìng de qù shàngxué le.",
+      "vi": "Bọn trẻ vui vui vẻ vẻ đi học."
+     }
+    ]
+   },
+   {
+    "formula": "帮忙 / 游泳 / 跳舞 / 跑步: Động từ + (了/过/thời lượng/của ai) + Tân ngữ",
+    "explanation_vi": "Động từ ly hợp không mang thêm tân ngữ phía sau: nói 帮他的忙 / 帮助他, không nói 帮忙他.",
+    "examples": [
+     {
+      "hanzi": "你能帮我一个忙吗？",
+      "pinyin": "Nǐ néng bāng wǒ yí ge máng ma?",
+      "vi": "Bạn có thể giúp tôi một việc không?"
+     },
+     {
+      "hanzi": "我每天跑半个小时步。",
+      "pinyin": "Wǒ měi tiān pǎo bàn ge xiǎoshí bù.",
+      "vi": "Mỗi ngày tôi chạy bộ nửa tiếng."
+     },
+     {
+      "hanzi": "昨天我们游了一个小时泳。",
+      "pinyin": "Zuótiān wǒmen yóule yí ge xiǎoshí yǒng.",
+      "vi": "Hôm qua chúng tôi bơi một tiếng."
+     },
+     {
+      "hanzi": "你跳过舞吗？",
+      "pinyin": "Nǐ tiàoguo wǔ ma?",
+      "vi": "Bạn đã từng nhảy chưa?"
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "你帮忙我吧。",
+    "right": "你帮帮我吧。",
+    "note": "帮忙 không mang tân ngữ chỉ người; dùng 帮 + người hoặc 帮我一个忙."
+   },
+   {
+    "wrong": "我游泳了一个小时。",
+    "right": "我游了一个小时泳。",
+    "note": "Thời lượng chen vào giữa động từ ly hợp (hoặc nói 我游泳游了一个小时)."
+   },
+   {
+    "wrong": "他很慢慢地走。",
+    "right": "他慢慢地走。",
+    "note": "Tính từ lặp không đi với 很."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "看看",
+    "b": "看一看",
+    "note": "Nghĩa gần như nhau (xem thử, xem một chút). 看了看 dùng cho việc đã xảy ra. Động từ hai âm tiết không chen 一: nói 休息休息, không nói 休息一休息."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "你___这件衣服吧。(Bạn thử xem bộ quần áo này đi)",
+    "options": [
+     "看看",
+     "看得",
+     "看过",
+     "看着"
+    ],
+    "answer": "看看"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我们休息___吧。(Chúng ta nghỉ một chút nhé)",
+    "options": [
+     "了休息",
+     "休息",
+     "一休息",
+     "得"
+    ],
+    "answer": "休息"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他看了___手表。(Anh ấy liếc nhìn đồng hồ)",
+    "options": [
+     "过",
+     "着",
+     "看",
+     "一看"
+    ],
+    "answer": "看"
+   },
+   {
+    "kind": "choice",
+    "prompt": "请___地说。(Xin hãy nói từ từ)",
+    "options": [
+     "慢的",
+     "很慢",
+     "慢了",
+     "慢慢"
+    ],
+    "answer": "慢慢"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "你能帮我一个忙吗？",
+     "你忙帮我吧。",
+     "你帮忙我吧。",
+     "你帮忙了我吧。"
+    ],
+    "answer": "你能帮我一个忙吗？"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我每天___。(Mỗi ngày tôi chạy bộ một tiếng)",
+    "options": [
+     "跑了步一个小时",
+     "跑一个小时步",
+     "跑步了一个小时",
+     "一个跑小时步"
+    ],
+    "answer": "跑一个小时步"
+   },
+   {
+    "kind": "choice",
+    "prompt": "孩子们___地回家了。(Bọn trẻ vui vui vẻ vẻ về nhà)",
+    "options": [
+     "高高兴",
+     "高兴高兴",
+     "高高兴兴",
+     "很很高兴"
+    ],
+    "answer": "高高兴兴"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我想一___再告诉你。(Tôi nghĩ một chút rồi nói với bạn)",
+    "answer": "想"
+   },
+   {
+    "kind": "fill",
+    "prompt": "你跳___舞吗？(Bạn từng nhảy chưa?)",
+    "answer": "过"
+   },
+   {
+    "kind": "fill",
+    "prompt": "昨天我游了两个小时___。(Hôm qua tôi bơi hai tiếng)",
+    "answer": "泳"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bạn xem thử quyển sách này đi.",
+    "options": [
+     "你",
+     "这本书吧",
+     "看看"
+    ],
+    "answer": "你看看这本书吧"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi giúp anh ấy một việc.",
+    "options": [
+     "一个忙",
+     "帮了他",
+     "我"
+    ],
+    "answer": "我帮了他一个忙"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bạn có thể giới thiệu một chút không?",
+    "options": [
+     "能",
+     "你",
+     "吗",
+     "介绍介绍"
+    ],
+    "answer": "你能介绍介绍吗"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Mắt cô ấy to to.",
+    "options": [
+     "大大的",
+     "她的眼睛"
+    ],
+    "answer": "她的眼睛大大的"
+   },
+   {
+    "kind": "choice",
+    "prompt": "“介绍介绍” và “介绍一介绍” — cách nào đúng?",
+    "options": [
+     "介绍一介绍",
+     "Không cách nào",
+     "Cả hai",
+     "介绍介绍"
+    ],
+    "answer": "介绍介绍"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-dai-tu-va-kha-nang",
+  "hsk_level": 2,
+  "sort_order": 16,
+  "title_hanzi": "代词“为什么、自己、这么、那么、这样、那样、每”与“可能”",
+  "title_pinyin": "dàicí yǔ “kěnéng”",
+  "title_vi": "Đại từ 为什么, 自己, 这么/那么, 这样/那样, 每 và 可能",
+  "summary_vi": "为什么 hỏi lý do, trả lời bằng 因为. 自己: tự mình, bản thân. 这么/那么 + tính từ/động từ: như thế này/như thế kia (mức độ). 这样/那样: kiểu này/kiểu kia, làm như thế này. 每 + lượng từ + danh từ: mỗi (thường đi với 都). 可能: có thể, có lẽ (phỏng đoán).",
+  "patterns": [
+   {
+    "formula": "为什么 … ? · 自己",
+    "explanation_vi": "为什么 đứng sau chủ ngữ hoặc đầu câu. 自己 đứng sau đại từ/danh từ (我自己) hoặc trước động từ (自己做).",
+    "examples": [
+     {
+      "hanzi": "你为什么不去？",
+      "pinyin": "Nǐ wèi shénme bú qù?",
+      "vi": "Tại sao bạn không đi?"
+     },
+     {
+      "hanzi": "这是我自己做的菜。",
+      "pinyin": "Zhè shì wǒ zìjǐ zuò de cài.",
+      "vi": "Đây là món tôi tự nấu."
+     },
+     {
+      "hanzi": "孩子已经会自己穿衣服了。",
+      "pinyin": "Háizi yǐjīng huì zìjǐ chuān yīfu le.",
+      "vi": "Đứa trẻ đã biết tự mặc quần áo rồi."
+     }
+    ]
+   },
+   {
+    "formula": "这么 / 那么 + Tính từ · 这样 / 那样 (+ Động từ)",
+    "explanation_vi": "这么/那么: mức độ (sao mà… thế). 这样/那样: cách thức hoặc loại (như thế này).",
+    "examples": [
+     {
+      "hanzi": "今天怎么这么热？",
+      "pinyin": "Jīntiān zěnme zhème rè?",
+      "vi": "Sao hôm nay nóng thế?"
+     },
+     {
+      "hanzi": "他的房间没有你的那么大。",
+      "pinyin": "Tā de fángjiān méiyǒu nǐ de nàme dà.",
+      "vi": "Phòng anh ấy không to bằng phòng bạn."
+     },
+     {
+      "hanzi": "这个字要这样写。",
+      "pinyin": "Zhège zì yào zhèyàng xiě.",
+      "vi": "Chữ này phải viết như thế này."
+     }
+    ]
+   },
+   {
+    "formula": "每 + Lượng từ + Danh từ (+ 都) · 可能 + Động từ",
+    "explanation_vi": "每天, 每个人, 每次 thường đi với 都. 可能: có lẽ, có thể sẽ; phủ định 不可能.",
+    "examples": [
+     {
+      "hanzi": "我每天都跑步。",
+      "pinyin": "Wǒ měi tiān dōu pǎobù.",
+      "vi": "Ngày nào tôi cũng chạy bộ."
+     },
+     {
+      "hanzi": "每个人都有自己的爱好。",
+      "pinyin": "Měi ge rén dōu yǒu zìjǐ de àihào.",
+      "vi": "Mỗi người đều có sở thích riêng."
+     },
+     {
+      "hanzi": "明天可能会下雨。",
+      "pinyin": "Míngtiān kěnéng huì xiàyǔ.",
+      "vi": "Ngày mai có thể sẽ mưa."
+     },
+     {
+      "hanzi": "他可能不知道。",
+      "pinyin": "Tā kěnéng bù zhīdào.",
+      "vi": "Có lẽ anh ấy không biết."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "每天我跑步。",
+    "right": "我每天都跑步。",
+    "note": "每 thường đi với 都."
+   },
+   {
+    "wrong": "你为什么去不？",
+    "right": "你为什么不去？",
+    "note": "不 đứng trước động từ."
+   },
+   {
+    "wrong": "他可能是不知道吗。",
+    "right": "他可能不知道。",
+    "note": "可能 đã mang ý phỏng đoán, không cần 吗."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "这么",
+    "b": "这样",
+    "note": "这么 + tính từ (这么热: nóng thế). 这样 + động từ hoặc làm vị ngữ (这样写: viết như thế này; 是这样: là như vậy)."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "你___不吃饭？(Tại sao bạn không ăn cơm?)",
+    "options": [
+     "为什么",
+     "怎么样",
+     "什么",
+     "哪儿"
+    ],
+    "answer": "为什么"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这是我___做的。(Đây là tôi tự làm)",
+    "options": [
+     "这样",
+     "自己",
+     "每",
+     "那么"
+    ],
+    "answer": "自己"
+   },
+   {
+    "kind": "choice",
+    "prompt": "今天怎么___冷？(Sao hôm nay lạnh thế?)",
+    "options": [
+     "这样",
+     "这儿",
+     "这么",
+     "这个"
+    ],
+    "answer": "这么"
+   },
+   {
+    "kind": "choice",
+    "prompt": "___天我都七点起床。(Ngày nào tôi cũng dậy lúc bảy giờ)",
+    "options": [
+     "几",
+     "都",
+     "多",
+     "每"
+    ],
+    "answer": "每"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这个字要___写。(Chữ này phải viết như thế này)",
+    "options": [
+     "这样",
+     "这个",
+     "这么",
+     "这些"
+    ],
+    "answer": "这样"
+   },
+   {
+    "kind": "choice",
+    "prompt": "明天___会下雨。(Ngày mai có thể sẽ mưa)",
+    "options": [
+     "会",
+     "可能",
+     "可以",
+     "能"
+    ],
+    "answer": "可能"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "每个人有手机都。",
+     "每个人有都手机。",
+     "每个人都有手机。",
+     "都每个人有手机。"
+    ],
+    "answer": "每个人都有手机。"
+   },
+   {
+    "kind": "fill",
+    "prompt": "A: 你为什么没来？ B: ___为我生病了。",
+    "answer": "因"
+   },
+   {
+    "kind": "fill",
+    "prompt": "每个学生___有一本书。(Mỗi học sinh đều có một quyển sách)",
+    "answer": "都"
+   },
+   {
+    "kind": "fill",
+    "prompt": "他___能不知道这件事。(Có lẽ anh ấy không biết việc này)",
+    "answer": "可"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tại sao bạn không đi?",
+    "options": [
+     "不去",
+     "你",
+     "为什么"
+    ],
+    "answer": "你为什么不去"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Ngày nào tôi cũng chạy bộ.",
+    "options": [
+     "每天",
+     "我",
+     "跑步",
+     "都"
+    ],
+    "answer": "我每天都跑步"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Phòng anh ấy không to bằng phòng bạn.",
+    "options": [
+     "那么大",
+     "没有你的",
+     "他的房间"
+    ],
+    "answer": "他的房间没有你的那么大"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Có lẽ anh ấy không đến.",
+    "options": [
+     "不来",
+     "可能",
+     "他"
+    ],
+    "answer": "他可能不来"
+   },
+   {
+    "kind": "choice",
+    "prompt": "“可能” và “可以” — câu nào dùng 可能 đúng?",
+    "options": [
+     "我可能进来吗？",
+     "你可能坐这儿。",
+     "我可能看看吗？",
+     "他可能在家。"
+    ],
+    "answer": "他可能在家。"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-so-tu-va-luong-tu",
+  "hsk_level": 2,
+  "sort_order": 17,
+  "title_hanzi": "数词、量词与概数",
+  "title_pinyin": "shùcí, liàngcí yǔ gàishù",
+  "title_vi": "Số 万, lượng từ 条/位/间/名/包, số thứ tự và số ước lượng (几, 多)",
+  "summary_vi": "万 = mười nghìn: 一万 (10.000), 三万五千 (35.000). Lượng từ mới: 条 (vật dài: đường, cá, quần), 位 (người, lịch sự), 间 (phòng), 名 (người, trang trọng), 包 (gói). Số thứ tự: 第 + số + lượng từ (第一次) hoặc số + lượng từ chỉ thứ tự (三楼, 五号). Số ước lượng: 几 (vài), số + 多 + lượng từ (二十多个), số + lượng từ + 多 (一个多小时). 好多: rất nhiều. 多/好/最 làm phó từ mức độ.",
+  "patterns": [
+   {
+    "formula": "万 · 好多 · 多 / 好 / 最 + Tính từ",
+    "explanation_vi": "万 đứng sau số: 两万. 好多 = rất nhiều. 多 + tính từ: biết bao (cảm thán). 好 + tính từ: rất. 最: nhất.",
+    "examples": [
+     {
+      "hanzi": "这个手机两万块。",
+      "pinyin": "Zhège shǒujī liǎngwàn kuài.",
+      "vi": "Chiếc điện thoại này hai vạn tệ."
+     },
+     {
+      "hanzi": "商场里有好多人。",
+      "pinyin": "Shāngchǎng li yǒu hǎo duō rén.",
+      "vi": "Trong trung tâm thương mại có rất nhiều người."
+     },
+     {
+      "hanzi": "这里的花多漂亮啊！",
+      "pinyin": "Zhèlǐ de huā duō piàoliang a!",
+      "vi": "Hoa ở đây đẹp biết bao!"
+     },
+     {
+      "hanzi": "我最喜欢踢足球。",
+      "pinyin": "Wǒ zuì xǐhuan tī zúqiú.",
+      "vi": "Tôi thích đá bóng nhất."
+     }
+    ]
+   },
+   {
+    "formula": "Số + 条 / 位 / 间 / 名 / 包 + Danh từ",
+    "explanation_vi": "条: 一条鱼, 一条路, 一条裤子. 位: 一位老师 (lịch sự). 间: 一间教室. 名: 一名学生. 包: 一包茶.",
+    "examples": [
+     {
+      "hanzi": "这里有一条很长的路。",
+      "pinyin": "Zhèlǐ yǒu yì tiáo hěn cháng de lù.",
+      "vi": "Ở đây có một con đường rất dài."
+     },
+     {
+      "hanzi": "这位是我们的新老师。",
+      "pinyin": "Zhè wèi shì wǒmen de xīn lǎoshī.",
+      "vi": "Vị này là thầy giáo mới của chúng tôi."
+     },
+     {
+      "hanzi": "我们学校有五十名老师。",
+      "pinyin": "Wǒmen xuéxiào yǒu wǔshí míng lǎoshī.",
+      "vi": "Trường chúng tôi có năm mươi giáo viên."
+     }
+    ]
+   },
+   {
+    "formula": "第 + Số + Lượng từ · 几 / Số + 多 + Lượng từ / Số + Lượng từ + 多",
+    "explanation_vi": "Số thứ tự: 第一次. Ước lượng: 几个人 (vài người), 十几个 (mười mấy), 二十多岁 (hơn hai mươi tuổi), 一个多月 (hơn một tháng).",
+    "examples": [
+     {
+      "hanzi": "这是我第一次来中国。",
+      "pinyin": "Zhè shì wǒ dìyī cì lái Zhōngguó.",
+      "vi": "Đây là lần đầu tiên tôi đến Trung Quốc."
+     },
+     {
+      "hanzi": "教室里有十几个学生。",
+      "pinyin": "Jiàoshì li yǒu shí jǐ ge xuésheng.",
+      "vi": "Trong lớp có mười mấy học sinh."
+     },
+     {
+      "hanzi": "他二十多岁。",
+      "pinyin": "Tā èrshí duō suì.",
+      "vi": "Anh ấy hơn hai mươi tuổi."
+     },
+     {
+      "hanzi": "我等了一个多小时。",
+      "pinyin": "Wǒ děngle yí ge duō xiǎoshí.",
+      "vi": "Tôi đã đợi hơn một tiếng."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "一十万",
+    "right": "十万",
+    "note": "Đọc 100.000 là 十万."
+   },
+   {
+    "wrong": "一个鱼",
+    "right": "一条鱼",
+    "note": "Con cá dùng lượng từ 条."
+   },
+   {
+    "wrong": "一个小时多",
+    "right": "一个多小时",
+    "note": "Với số 1–9, 多 đứng sau lượng từ: 一个多小时; với số tròn chục: 二十多个."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "二十多个",
+    "b": "二十几个",
+    "note": "二十多个: hơn hai mươi. 二十几个: hai mươi mấy (21–29). Nghĩa gần nhau."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "一___鱼 (một con cá)",
+    "options": [
+     "条",
+     "间",
+     "包",
+     "位"
+    ],
+    "answer": "条"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这___是我们的老师。(Vị này là thầy giáo của chúng tôi)",
+    "options": [
+     "条",
+     "位",
+     "包",
+     "个"
+    ],
+    "answer": "位"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我们学校有二十___教室。(Trường tôi có hai mươi phòng học)",
+    "options": [
+     "名",
+     "条",
+     "间",
+     "包"
+    ],
+    "answer": "间"
+   },
+   {
+    "kind": "choice",
+    "prompt": "10.000 đọc là?",
+    "options": [
+     "一百万",
+     "一千",
+     "十千",
+     "一万"
+    ],
+    "answer": "一万"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我等了一个___小时。(Tôi đợi hơn một tiếng)",
+    "options": [
+     "多",
+     "些",
+     "几",
+     "点"
+    ],
+    "answer": "多"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "这是我一次来北京。",
+     "这是我第一次来北京。",
+     "这是我次一来北京。",
+     "这是第我一次来北京。"
+    ],
+    "answer": "这是我第一次来北京。"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我___喜欢的颜色是红色。(Màu tôi thích nhất là màu đỏ)",
+    "options": [
+     "太",
+     "多",
+     "最",
+     "好多"
+    ],
+    "answer": "最"
+   },
+   {
+    "kind": "fill",
+    "prompt": "他三十___岁了。(Anh ấy hơn ba mươi tuổi rồi)",
+    "answer": "多"
+   },
+   {
+    "kind": "fill",
+    "prompt": "教室里有十___个学生。(Trong lớp có mười mấy học sinh)",
+    "answer": "几"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我买了一___茶。(Tôi mua một gói trà)",
+    "answer": "包"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Đây là lần đầu tôi đến Trung Quốc.",
+    "options": [
+     "来中国",
+     "这是",
+     "第一次",
+     "我"
+    ],
+    "answer": "这是我第一次来中国"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Trong cửa hàng có rất nhiều người.",
+    "options": [
+     "有好多人",
+     "商店里"
+    ],
+    "answer": "商店里有好多人"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Tôi mua một chiếc quần màu đen.",
+    "options": [
+     "买了",
+     "一条",
+     "黑色的裤子",
+     "我"
+    ],
+    "answer": "我买了一条黑色的裤子"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Anh ấy học tiếng Hán hơn một năm rồi.",
+    "options": [
+     "一年多了",
+     "他",
+     "学汉语"
+    ],
+    "answer": "他学汉语一年多了"
+   },
+   {
+    "kind": "choice",
+    "prompt": "“三万五千” là số nào?",
+    "options": [
+     "305.000",
+     "3.500",
+     "350.000",
+     "35.000"
+    ],
+    "answer": "35.000"
+   }
+  ]
+ },
+ {
+  "slug": "hsk2-phuong-vi-va-cau-truc-cau",
+  "hsk_level": 2,
+  "sort_order": 18,
+  "title_hanzi": "方位词、主谓谓语句与其他句子结构",
+  "title_pinyin": "fāngwèicí, zhǔwèi wèiyǔjù yǔ qítā jùzi jiégòu",
+  "title_vi": "Phương vị (左右, -面), câu chủ-vị vị ngữ, chủ ngữ bị động và 什么的",
+  "summary_vi": "Hậu tố 面 tạo phương vị từ: 前面, 后面, 上面, 下面, 里面, 外面, 左边/右边. Câu chủ-vị vị ngữ: 他个子很高 (anh ấy dáng cao) — vị ngữ là một cụm chủ-vị. Chủ ngữ có thể là vật chịu tác động (饭做好了: cơm nấu xong rồi). 有 + số lượng: đạt đến (他有一米八). Định ngữ là động từ hoặc cụm chủ-vị: 我买的书. Liệt kê rồi kết bằng 什么的: …vân vân.",
+  "patterns": [
+   {
+    "formula": "Danh từ + 前面 / 后面 / 上面 / 里面 / 左边 / 右边 …",
+    "explanation_vi": "Phương vị từ chỉ vị trí. 左/右 dùng một mình trong 往左, 往右.",
+    "examples": [
+     {
+      "hanzi": "书包在椅子上面。",
+      "pinyin": "Shūbāo zài yǐzi shàngmiàn.",
+      "vi": "Cặp sách ở trên ghế."
+     },
+     {
+      "hanzi": "医院的左边是一个药店。",
+      "pinyin": "Yīyuàn de zuǒbian shì yí ge yàodiàn.",
+      "vi": "Bên trái bệnh viện là một hiệu thuốc."
+     },
+     {
+      "hanzi": "学校后面有一个饭馆。",
+      "pinyin": "Xuéxiào hòumiàn yǒu yí ge fànguǎn.",
+      "vi": "Phía sau trường có một quán cơm."
+     }
+    ]
+   },
+   {
+    "formula": "Chủ ngữ + [Chủ ngữ nhỏ + Vị ngữ] · Vật + Động từ + Bổ ngữ",
+    "explanation_vi": "Câu chủ-vị vị ngữ mô tả một bộ phận/đặc điểm của chủ ngữ. Chủ ngữ là vật chịu tác động: không cần 被.",
+    "examples": [
+     {
+      "hanzi": "他个子很高。",
+      "pinyin": "Tā gèzi hěn gāo.",
+      "vi": "Anh ấy dáng người cao."
+     },
+     {
+      "hanzi": "我今天头很疼。",
+      "pinyin": "Wǒ jīntiān tóu hěn téng.",
+      "vi": "Hôm nay tôi rất đau đầu."
+     },
+     {
+      "hanzi": "饭做好了，快来吃吧。",
+      "pinyin": "Fàn zuòhǎo le, kuài lái chī ba.",
+      "vi": "Cơm nấu xong rồi, mau đến ăn đi."
+     },
+     {
+      "hanzi": "衣服洗好了吗？",
+      "pinyin": "Yīfu xǐhǎo le ma?",
+      "vi": "Quần áo giặt xong chưa?"
+     }
+    ]
+   },
+   {
+    "formula": "Câu vị ngữ danh từ · 有 + Số lượng · Định ngữ động từ · …什么的",
+    "explanation_vi": "Vị ngữ danh từ: 今天星期六, 他二十岁. 有 + số lượng: đạt tới. Cụm động từ/chủ-vị + 的 + danh từ. 什么的: vân vân.",
+    "examples": [
+     {
+      "hanzi": "我弟弟今年十八岁。",
+      "pinyin": "Wǒ dìdi jīnnián shíbā suì.",
+      "vi": "Em trai tôi năm nay mười tám tuổi."
+     },
+     {
+      "hanzi": "从这儿到机场有二十分钟。",
+      "pinyin": "Cóng zhèr dào jīchǎng yǒu èrshí fēnzhōng.",
+      "vi": "Từ đây đến sân bay mất tới hai mươi phút."
+     },
+     {
+      "hanzi": "这是我昨天买的书。",
+      "pinyin": "Zhè shì wǒ zuótiān mǎi de shū.",
+      "vi": "Đây là cuốn sách tôi mua hôm qua."
+     },
+     {
+      "hanzi": "我喜欢打篮球、游泳什么的。",
+      "pinyin": "Wǒ xǐhuan dǎ lánqiú, yóuyǒng shénme de.",
+      "vi": "Tôi thích chơi bóng rổ, bơi lội, vân vân."
+     }
+    ]
+   }
+  ],
+  "common_mistakes": [
+   {
+    "wrong": "椅子上面在书包。",
+    "right": "书包在椅子上面。",
+    "note": "Vật + 在 + nơi chốn + phương vị."
+   },
+   {
+    "wrong": "他是个子很高。",
+    "right": "他个子很高。",
+    "note": "Câu chủ-vị vị ngữ không dùng 是."
+   },
+   {
+    "wrong": "我买书的很好看。",
+    "right": "我买的书很好看。",
+    "note": "Định ngữ (我买) + 的 đứng trước danh từ."
+   }
+  ],
+  "confused_words": [
+   {
+    "a": "在 + nơi chốn",
+    "b": "nơi chốn + 有",
+    "note": "书包在椅子上: nói vị trí của vật đã biết. 椅子上有一个书包: nói ở chỗ đó có vật gì (chưa biết)."
+   }
+  ],
+  "questions": [
+   {
+    "kind": "choice",
+    "prompt": "书包在椅子___。(Cặp sách ở trên ghế)",
+    "options": [
+     "上面",
+     "里",
+     "前",
+     "外"
+    ],
+    "answer": "上面"
+   },
+   {
+    "kind": "choice",
+    "prompt": "医院的___是一个药店。(Bên trái bệnh viện là hiệu thuốc)",
+    "options": [
+     "左",
+     "左边",
+     "上",
+     "里"
+    ],
+    "answer": "左边"
+   },
+   {
+    "kind": "choice",
+    "prompt": "他___很高。(Anh ấy dáng người cao)",
+    "options": [
+     "的个子是",
+     "个子是",
+     "个子",
+     "是个子"
+    ],
+    "answer": "个子"
+   },
+   {
+    "kind": "choice",
+    "prompt": "饭做___了，快来吃吧。(Cơm nấu xong rồi)",
+    "options": [
+     "过",
+     "着",
+     "得",
+     "好"
+    ],
+    "answer": "好"
+   },
+   {
+    "kind": "choice",
+    "prompt": "这是我昨天买___书。(Đây là sách tôi mua hôm qua)",
+    "options": [
+     "的",
+     "了",
+     "得",
+     "地"
+    ],
+    "answer": "的"
+   },
+   {
+    "kind": "choice",
+    "prompt": "我喜欢唱歌、跳舞___。(Tôi thích hát, nhảy, vân vân)",
+    "options": [
+     "的",
+     "什么的",
+     "怎么",
+     "什么"
+    ],
+    "answer": "什么的"
+   },
+   {
+    "kind": "choice",
+    "prompt": "Câu nào đúng?",
+    "options": [
+     "他很头疼的。",
+     "他是头很疼。",
+     "他头很疼。",
+     "头他很疼。"
+    ],
+    "answer": "他头很疼。"
+   },
+   {
+    "kind": "fill",
+    "prompt": "学校后___有一个饭馆。(Phía sau trường có một quán cơm)",
+    "answer": "面"
+   },
+   {
+    "kind": "fill",
+    "prompt": "我弟弟今年十八___。(Em trai tôi năm nay 18 tuổi)",
+    "answer": "岁"
+   },
+   {
+    "kind": "fill",
+    "prompt": "从这儿到机场___二十分钟。(Từ đây đến sân bay mất tới hai mươi phút — động từ chỉ “đạt tới”)",
+    "answer": "有"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Cặp sách ở trong phòng.",
+    "options": [
+     "书包",
+     "房间里面",
+     "在"
+    ],
+    "answer": "书包在房间里面"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Hôm nay tôi đau đầu.",
+    "options": [
+     "很疼",
+     "头",
+     "我今天"
+    ],
+    "answer": "我今天头很疼"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Đây là món mẹ tôi nấu.",
+    "options": [
+     "这是",
+     "做的菜",
+     "我妈妈"
+    ],
+    "answer": "这是我妈妈做的菜"
+   },
+   {
+    "kind": "order",
+    "prompt": "Sắp xếp: Bài này làm xong rồi.",
+    "options": [
+     "做完了",
+     "这个题"
+    ],
+    "answer": "这个题做完了"
+   },
+   {
+    "kind": "choice",
+    "prompt": "“今天星期六” thuộc loại câu nào?",
+    "options": [
+     "Câu chữ 是",
+     "Câu so sánh",
+     "Câu chữ 有",
+     "Câu vị ngữ danh từ"
+    ],
+    "answer": "Câu vị ngữ danh từ"
+   }
+  ]
+ }
+]

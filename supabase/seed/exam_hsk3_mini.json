@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "hsk3-de-thi-thu-mini",
+    "hsk_level": 3,
+    "title_vi": "Đề thi thử mini HSK 3",
+    "time_limit_min": 25,
+    "pass_score": 60,
+    "questions": [
+      {"section": "listening", "prompt": "Nghe và chọn: Vì sao người nói không đi làm?", "tts_text": "我感冒了，今天想请一天假。", "options": ["Vì bị cảm", "Vì trời mưa", "Vì đi du lịch", "Vì chuyển nhà"], "answer": "Vì bị cảm", "points": 6, "explanation_vi": "感冒了，想请一天假 — bị cảm, muốn xin nghỉ một ngày."},
+      {"section": "listening", "prompt": "Nghe và chọn: Ví của người nói đâu rồi?", "tts_text": "不好了，我的钱包被人拿走了。", "options": ["Để ở nhà", "Bị người khác lấy mất", "Đưa cho bạn", "Rơi trên xe"], "answer": "Bị người khác lấy mất", "points": 6, "explanation_vi": "被人拿走了 — bị người khác lấy mất."},
+      {"section": "listening", "prompt": "Nghe và chọn: Bây giờ thời tiết thế nào?", "tts_text": "天气越来越冷了，你多穿一点儿衣服。", "options": ["Ngày càng nóng", "Rất mát mẻ", "Đang mưa to", "Ngày càng lạnh"], "answer": "Ngày càng lạnh", "points": 6, "explanation_vi": "越来越冷 — ngày càng lạnh."},
+      {"section": "listening", "prompt": "Nghe và chọn: Người nói có hiểu không?", "tts_text": "老师说得太快了，我听不懂。", "options": ["Hiểu hết", "Hiểu một nửa", "Không hiểu", "Không nghe thấy"], "answer": "Không hiểu", "points": 6, "explanation_vi": "听不懂 — nghe không hiểu."},
+      {"section": "listening", "prompt": "Nghe và chọn: Người nói làm gì trước?", "tts_text": "我们先去银行，然后去超市买东西。", "options": ["Đi siêu thị", "Đi ngân hàng", "Về nhà", "Đi ăn"], "answer": "Đi ngân hàng", "points": 6, "explanation_vi": "先……然后…… — trước… sau đó…."},
+      {"section": "listening", "prompt": "Nghe và chọn: So với anh trai, người nói thế nào?", "tts_text": "我跟哥哥一样高，可是比他瘦。", "options": ["Cao hơn anh", "Thấp hơn anh", "Béo hơn anh", "Cao bằng anh và gầy hơn"], "answer": "Cao bằng anh và gầy hơn", "points": 6, "explanation_vi": "跟哥哥一样高，比他瘦 — cao bằng anh, gầy hơn anh."},
+      {"section": "reading", "prompt": "“习惯” nghĩa là:", "options": ["kinh nghiệm", "thói quen", "lịch sử", "văn hóa"], "answer": "thói quen", "points": 7},
+      {"section": "reading", "prompt": "Chọn từ điền vào chỗ trống: 请___门关上。", "options": ["被", "给", "把", "让"], "answer": "把", "points": 7, "explanation_vi": "Câu 把: 把 + vật + động từ + bổ ngữ."},
+      {"section": "reading", "prompt": "Chọn từ điền vào chỗ trống: 只要你努力，___能学好汉语。", "options": ["才", "又", "还", "就"], "answer": "就", "points": 7, "explanation_vi": "只要……就……"},
+      {"section": "reading", "prompt": "Chọn từ điền vào chỗ trống: 他不但会说汉语，___说得很好。", "options": ["而且", "但是", "所以", "或者"], "answer": "而且", "points": 7, "explanation_vi": "不但……而且……"},
+      {"section": "reading", "prompt": "“Ngoài anh ấy ra, chúng tôi đều đi.” là câu nào?", "options": ["除了他，我们还去了。", "除了他，我们都去了。", "他除了，我们都去了。", "除了我们，他都去了。"], "answer": "除了他，我们都去了。", "points": 7, "explanation_vi": "除了……，都…… — loại trừ."},
+      {"section": "reading", "prompt": "Đọc: 我以前住的地方离公司很远，后来我搬家了，现在走路十分钟就到。Câu nào đúng?", "options": ["Nhà hiện tại xa công ty", "Người nói vẫn ở chỗ cũ", "Người nói đi tàu điện ngầm mỗi ngày", "Bây giờ đi bộ mười phút là tới công ty"], "answer": "Bây giờ đi bộ mười phút là tới công ty", "points": 7},
+      {"section": "writing", "prompt": "Viết chữ Hán cho “yīnggāi” (nên):", "options": [], "answer": "应该", "points": 11},
+      {"section": "writing", "prompt": "Sắp xếp và viết lại thành câu: 被 / 蛋糕 / 吃完了 / 弟弟", "options": [], "answer": "蛋糕被弟弟吃完了", "points": 11, "explanation_vi": "Vật + 被 + người làm + động từ + bổ ngữ."}
+    ]
+  }
+]

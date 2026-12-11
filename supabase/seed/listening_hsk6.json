@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "hsk6-nghe-thao-luan-lam-viec-tu-xa",
+    "hsk_level": 6,
+    "sort_order": 1,
+    "title_vi": "Thảo luận về làm việc từ xa",
+    "title_hanzi": "远程工作",
+    "audio_url": null,
+    "lines": [
+      {"speaker": "A", "hanzi": "听说你们公司现在允许员工远程工作了？", "pinyin": "Tīngshuō nǐmen gōngsī xiànzài yǔnxǔ yuángōng yuǎnchéng gōngzuò le?", "vi": "Nghe nói công ty các bạn bây giờ cho phép nhân viên làm việc từ xa à?"},
+      {"speaker": "B", "hanzi": "是啊，每周可以在家工作两天，省了不少路上的时间。", "pinyin": "Shì a, měi zhōu kěyǐ zài jiā gōngzuò liǎng tiān, shěngle bù shǎo lùshang de shíjiān.", "vi": "Đúng vậy, mỗi tuần có thể làm ở nhà hai ngày, tiết kiệm được khá nhiều thời gian đi đường."},
+      {"speaker": "A", "hanzi": "那效率会不会受到影响？在家很容易分散注意力吧。", "pinyin": "Nà xiàolǜ huì bu huì shòudào yǐngxiǎng? Zài jiā hěn róngyì fēnsàn zhùyìlì ba.", "vi": "Vậy hiệu suất có bị ảnh hưởng không? Ở nhà rất dễ bị phân tán sự chú ý nhỉ."},
+      {"speaker": "B", "hanzi": "刚开始确实是这样，后来我给自己定了规矩，到点就工作，到点就休息。", "pinyin": "Gāng kāishǐ quèshí shì zhèyàng, hòulái wǒ gěi zìjǐ dìngle guīju, dào diǎn jiù gōngzuò, dào diǎn jiù xiūxi.", "vi": "Lúc đầu đúng là như vậy, sau đó tôi tự đặt quy tắc, đến giờ là làm, đến giờ là nghỉ."},
+      {"speaker": "A", "hanzi": "看来关键在于自律。不过跟同事沟通方便吗？", "pinyin": "Kànlái guānjiàn zàiyú zìlǜ. Búguò gēn tóngshì gōutōng fāngbiàn ma?", "vi": "Xem ra mấu chốt nằm ở sự tự giác. Có điều trao đổi với đồng nghiệp có tiện không?"},
+      {"speaker": "B", "hanzi": "有了网上会议和聊天软件，沟通倒是不成问题，就是少了一些面对面的交流。", "pinyin": "Yǒule wǎngshang huìyì hé liáotiān ruǎnjiàn, gōutōng dàoshì bù chéng wèntí, jiùshì shǎole yìxiē miànduìmiàn de jiāoliú.", "vi": "Có họp trực tuyến và phần mềm nhắn tin, trao đổi thì không thành vấn đề, chỉ là thiếu đi phần nào giao lưu trực tiếp."},
+      {"speaker": "A", "hanzi": "要是我们公司也能这样就好了。", "pinyin": "Yàoshi wǒmen gōngsī yě néng zhèyàng jiù hǎo le.", "vi": "Giá mà công ty chúng tôi cũng được như vậy thì tốt."},
+      {"speaker": "B", "hanzi": "其实远程工作未必适合每个人，还得看工作的性质。", "pinyin": "Qíshí yuǎnchéng gōngzuò wèibì shìhé měi ge rén, hái děi kàn gōngzuò de xìngzhì.", "vi": "Thật ra làm việc từ xa chưa chắc phù hợp với tất cả mọi người, còn phải xem tính chất công việc."}
+    ]
+  },
+  {
+    "slug": "hsk6-nghe-bao-ve-di-san",
+    "hsk_level": 6,
+    "sort_order": 2,
+    "title_vi": "Bảo tồn di sản văn hóa",
+    "title_hanzi": "保护文化遗产",
+    "audio_url": null,
+    "lines": [
+      {"speaker": null, "hanzi": "随着旅游业的发展，越来越多的游客来到古城参观。", "pinyin": "Suízhe lǚyóuyè de fāzhǎn, yuèláiyuè duō de yóukè láidào gǔ chéng cānguān.", "vi": "Cùng với sự phát triển của ngành du lịch, ngày càng nhiều du khách đến tham quan cổ thành."},
+      {"speaker": null, "hanzi": "游客的到来给当地带来了收入，同时也带来了不少问题。", "pinyin": "Yóukè de dàolái gěi dāngdì dàiláile shōurù, tóngshí yě dàiláile bù shǎo wèntí.", "vi": "Du khách đến mang lại thu nhập cho địa phương, đồng thời cũng mang đến không ít vấn đề."},
+      {"speaker": null, "hanzi": "有的游客随手乱扔垃圾，甚至在古建筑上写字。", "pinyin": "Yǒu de yóukè suíshǒu luàn rēng lājī, shènzhì zài gǔ jiànzhù shang xiě zì.", "vi": "Có du khách tiện tay vứt rác bừa bãi, thậm chí viết chữ lên công trình cổ."},
+      {"speaker": null, "hanzi": "为此，当地政府采取了一系列措施，比如限制每天的游客人数。", "pinyin": "Wèicǐ, dāngdì zhèngfǔ cǎiqǔle yíxìliè cuòshī, bǐrú xiànzhì měi tiān de yóukè rénshù.", "vi": "Vì vậy, chính quyền địa phương đã áp dụng một loạt biện pháp, ví dụ hạn chế số du khách mỗi ngày."},
+      {"speaker": null, "hanzi": "凡是破坏文物的人，都要受到处罚。", "pinyin": "Fánshì pòhuài wénwù de rén, dōu yào shòudào chǔfá.", "vi": "Phàm ai phá hoại di vật đều phải chịu xử phạt."},
+      {"speaker": null, "hanzi": "专家认为，保护文化遗产不仅是政府的责任，也是每个人的义务。", "pinyin": "Zhuānjiā rènwéi, bǎohù wénhuà yíchǎn bùjǐn shì zhèngfǔ de zérèn, yě shì měi ge rén de yìwù.", "vi": "Các chuyên gia cho rằng bảo vệ di sản văn hóa không chỉ là trách nhiệm của chính phủ mà còn là nghĩa vụ của mỗi người."},
+      {"speaker": null, "hanzi": "只有大家共同努力，这些宝贵的遗产才能一代一代传承下去。", "pinyin": "Zhǐyǒu dàjiā gòngtóng nǔlì, zhèxiē bǎoguì de yíchǎn cái néng yí dài yí dài chuánchéng xiàqù.", "vi": "Chỉ khi mọi người cùng nỗ lực, những di sản quý báu này mới có thể truyền lại qua các thế hệ."}
+    ]
+  }
+]

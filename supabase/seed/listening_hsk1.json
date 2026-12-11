@@ -1,0 +1,35 @@
+[
+  {
+    "slug": "hsk1-nghe-chao-hoi",
+    "hsk_level": 1,
+    "sort_order": 1,
+    "title_vi": "Chào hỏi và làm quen",
+    "title_hanzi": "认识你很高兴",
+    "audio_url": null,
+    "lines": [
+      {"speaker": "A", "hanzi": "你好！", "pinyin": "Nǐ hǎo!", "vi": "Xin chào!"},
+      {"speaker": "B", "hanzi": "你好！你叫什么名字？", "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?", "vi": "Xin chào! Bạn tên là gì?"},
+      {"speaker": "A", "hanzi": "我叫王小明。你呢？", "pinyin": "Wǒ jiào Wáng Xiǎomíng. Nǐ ne?", "vi": "Mình tên là Vương Tiểu Minh. Còn bạn?"},
+      {"speaker": "B", "hanzi": "我叫阮安。我是越南人。", "pinyin": "Wǒ jiào Ruǎn Ān. Wǒ shì Yuènán rén.", "vi": "Mình tên là Nguyễn An. Mình là người Việt Nam."},
+      {"speaker": "A", "hanzi": "你是学生吗？", "pinyin": "Nǐ shì xuésheng ma?", "vi": "Bạn là sinh viên à?"},
+      {"speaker": "B", "hanzi": "是，我是北京大学的学生。", "pinyin": "Shì, wǒ shì Běijīng Dàxué de xuésheng.", "vi": "Ừ, mình là sinh viên Đại học Bắc Kinh."},
+      {"speaker": "A", "hanzi": "认识你很高兴！", "pinyin": "Rènshi nǐ hěn gāoxìng!", "vi": "Rất vui được làm quen với bạn!"}
+    ]
+  },
+  {
+    "slug": "hsk1-nghe-gia-dinh",
+    "hsk_level": 1,
+    "sort_order": 2,
+    "title_vi": "Gia đình tôi",
+    "title_hanzi": "我的家",
+    "audio_url": null,
+    "lines": [
+      {"speaker": null, "hanzi": "我家有四口人。", "pinyin": "Wǒ jiā yǒu sì kǒu rén.", "vi": "Nhà tôi có bốn người."},
+      {"speaker": null, "hanzi": "爸爸、妈妈、弟弟和我。", "pinyin": "Bàba, māma, dìdi hé wǒ.", "vi": "Bố, mẹ, em trai và tôi."},
+      {"speaker": null, "hanzi": "我爸爸是老师。", "pinyin": "Wǒ bàba shì lǎoshī.", "vi": "Bố tôi là giáo viên."},
+      {"speaker": null, "hanzi": "我妈妈是医生。", "pinyin": "Wǒ māma shì yīshēng.", "vi": "Mẹ tôi là bác sĩ."},
+      {"speaker": null, "hanzi": "我弟弟八岁，他是学生。", "pinyin": "Wǒ dìdi bā suì, tā shì xuésheng.", "vi": "Em trai tôi tám tuổi, em ấy là học sinh."},
+      {"speaker": null, "hanzi": "我很爱我的家。", "pinyin": "Wǒ hěn ài wǒ de jiā.", "vi": "Tôi rất yêu gia đình mình."}
+    ]
+  }
+]

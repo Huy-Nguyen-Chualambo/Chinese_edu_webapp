@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "hsk2-nghe-hoi-duong",
+    "hsk_level": 2,
+    "sort_order": 1,
+    "title_vi": "Hỏi đường đến ga tàu điện ngầm",
+    "title_hanzi": "地铁站怎么走",
+    "audio_url": null,
+    "lines": [
+      {"speaker": "A", "hanzi": "请问，地铁站离这儿远吗？", "pinyin": "Qǐngwèn, dìtiě zhàn lí zhèr yuǎn ma?", "vi": "Xin hỏi, ga tàu điện ngầm có xa đây không?"},
+      {"speaker": "B", "hanzi": "不远，走路十分钟就到了。", "pinyin": "Bù yuǎn, zǒulù shí fēnzhōng jiù dào le.", "vi": "Không xa, đi bộ mười phút là tới."},
+      {"speaker": "A", "hanzi": "怎么走？", "pinyin": "Zěnme zǒu?", "vi": "Đi thế nào ạ?"},
+      {"speaker": "B", "hanzi": "你往前走，到了饭馆再往右走。", "pinyin": "Nǐ wǎng qián zǒu, dàole fànguǎn zài wǎng yòu zǒu.", "vi": "Bạn đi thẳng, đến quán cơm thì rẽ phải."},
+      {"speaker": "B", "hanzi": "地铁站就在商场旁边。", "pinyin": "Dìtiě zhàn jiù zài shāngchǎng pángbiān.", "vi": "Ga tàu điện ngầm ở ngay cạnh trung tâm thương mại."},
+      {"speaker": "A", "hanzi": "坐地铁去机场要多长时间？", "pinyin": "Zuò dìtiě qù jīchǎng yào duō cháng shíjiān?", "vi": "Đi tàu điện ngầm đến sân bay mất bao lâu?"},
+      {"speaker": "B", "hanzi": "一个多小时。比打车慢一点儿，但是便宜多了。", "pinyin": "Yí ge duō xiǎoshí. Bǐ dǎchē màn yìdiǎnr, dànshì piányi duō le.", "vi": "Hơn một tiếng. Chậm hơn đi taxi một chút nhưng rẻ hơn nhiều."},
+      {"speaker": "A", "hanzi": "好的，谢谢你！", "pinyin": "Hǎo de, xièxie nǐ!", "vi": "Vâng, cảm ơn bạn!"},
+      {"speaker": "B", "hanzi": "不客气。", "pinyin": "Bú kèqi.", "vi": "Không có gì."}
+    ]
+  },
+  {
+    "slug": "hsk2-nghe-cuoi-tuan",
+    "hsk_level": 2,
+    "sort_order": 2,
+    "title_vi": "Kể về ngày chủ nhật",
+    "title_hanzi": "我的星期天",
+    "audio_url": null,
+    "lines": [
+      {"speaker": null, "hanzi": "上个星期天天气很好，是晴天。", "pinyin": "Shàng ge xīngqītiān tiānqì hěn hǎo, shì qíngtiān.", "vi": "Chủ nhật tuần trước thời tiết rất đẹp, trời nắng."},
+      {"speaker": null, "hanzi": "早上我七点就起床了，跟朋友一起去跑步。", "pinyin": "Zǎoshang wǒ qī diǎn jiù qǐchuáng le, gēn péngyou yìqǐ qù pǎobù.", "vi": "Buổi sáng bảy giờ tôi đã dậy, cùng bạn đi chạy bộ."},
+      {"speaker": null, "hanzi": "我们跑了一个小时，虽然很累，但是很舒服。", "pinyin": "Wǒmen pǎole yí ge xiǎoshí, suīrán hěn lèi, dànshì hěn shūfu.", "vi": "Chúng tôi chạy một tiếng, tuy mệt nhưng rất dễ chịu."},
+      {"speaker": null, "hanzi": "中午我们在学校旁边的饭馆吃了饺子。", "pinyin": "Zhōngwǔ wǒmen zài xuéxiào pángbiān de fànguǎn chīle jiǎozi.", "vi": "Buổi trưa chúng tôi ăn sủi cảo ở quán cơm cạnh trường."},
+      {"speaker": null, "hanzi": "下午我去商场给妈妈买了一件红色的衣服。", "pinyin": "Xiàwǔ wǒ qù shāngchǎng gěi māma mǎile yí jiàn hóngsè de yīfu.", "vi": "Buổi chiều tôi đi trung tâm thương mại mua cho mẹ một bộ quần áo màu đỏ."},
+      {"speaker": null, "hanzi": "因为下个星期是妈妈的生日。", "pinyin": "Yīnwèi xià ge xīngqī shì māma de shēngrì.", "vi": "Vì tuần sau là sinh nhật mẹ."},
+      {"speaker": null, "hanzi": "晚上我在家看了一个电影，很有意思。", "pinyin": "Wǎnshang wǒ zài jiā kànle yí ge diànyǐng, hěn yǒu yìsi.", "vi": "Buổi tối tôi ở nhà xem một bộ phim, rất hay."}
+    ]
+  }
+]

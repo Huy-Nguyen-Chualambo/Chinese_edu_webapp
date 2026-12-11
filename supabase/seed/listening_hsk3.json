@@ -1,0 +1,39 @@
+[
+  {
+    "slug": "hsk3-nghe-xin-nghi-om",
+    "hsk_level": 3,
+    "sort_order": 1,
+    "title_vi": "Gọi điện xin nghỉ ốm",
+    "title_hanzi": "请假",
+    "audio_url": null,
+    "lines": [
+      {"speaker": "A", "hanzi": "喂，张经理，您好！我是小明。", "pinyin": "Wèi, Zhāng jīnglǐ, nín hǎo! Wǒ shì Xiǎomíng.", "vi": "Alô, chào giám đốc Trương! Em là Tiểu Minh."},
+      {"speaker": "B", "hanzi": "小明啊，你怎么还没来上班？会议马上就要开始了。", "pinyin": "Xiǎomíng a, nǐ zěnme hái méi lái shàngbān? Huìyì mǎshàng jiù yào kāishǐ le.", "vi": "Tiểu Minh à, sao em chưa đến làm? Cuộc họp sắp bắt đầu rồi."},
+      {"speaker": "A", "hanzi": "对不起，我昨天晚上感冒了，今天早上又发烧了。", "pinyin": "Duìbuqǐ, wǒ zuótiān wǎnshang gǎnmào le, jīntiān zǎoshang yòu fāshāo le.", "vi": "Xin lỗi anh, tối qua em bị cảm, sáng nay lại sốt."},
+      {"speaker": "A", "hanzi": "我想请两天假，去医院检查一下。", "pinyin": "Wǒ xiǎng qǐng liǎng tiān jià, qù yīyuàn jiǎnchá yíxià.", "vi": "Em muốn xin nghỉ hai ngày để đi bệnh viện khám."},
+      {"speaker": "B", "hanzi": "没关系，身体最重要。你先好好休息吧。", "pinyin": "Méi guānxi, shēntǐ zuì zhòngyào. Nǐ xiān hǎohāo xiūxi ba.", "vi": "Không sao, sức khỏe là quan trọng nhất. Em cứ nghỉ ngơi cho khỏe."},
+      {"speaker": "A", "hanzi": "谢谢经理！会议的笔记我能看一下吗？", "pinyin": "Xièxie jīnglǐ! Huìyì de bǐjì wǒ néng kàn yíxià ma?", "vi": "Cảm ơn anh! Em có thể xem ghi chép cuộc họp không ạ?"},
+      {"speaker": "B", "hanzi": "当然可以，开完会我让同事把笔记发到你的邮箱。", "pinyin": "Dāngrán kěyǐ, kāiwán huì wǒ ràng tóngshì bǎ bǐjì fā dào nǐ de yóuxiāng.", "vi": "Tất nhiên rồi, họp xong anh sẽ bảo đồng nghiệp gửi ghi chép vào email của em."},
+      {"speaker": "B", "hanzi": "如果还不舒服的话，就多休息几天。", "pinyin": "Rúguǒ hái bù shūfu de huà, jiù duō xiūxi jǐ tiān.", "vi": "Nếu vẫn chưa khỏe thì nghỉ thêm mấy ngày."},
+      {"speaker": "A", "hanzi": "好的，谢谢您的关心！", "pinyin": "Hǎo de, xièxie nín de guānxīn!", "vi": "Vâng, cảm ơn anh đã quan tâm!"}
+    ]
+  },
+  {
+    "slug": "hsk3-nghe-chuyen-nha",
+    "hsk_level": 3,
+    "sort_order": 2,
+    "title_vi": "Chuyển đến nhà mới",
+    "title_hanzi": "搬家",
+    "audio_url": null,
+    "lines": [
+      {"speaker": null, "hanzi": "上个月我搬家了，新家在城市的东南边。", "pinyin": "Shàng ge yuè wǒ bānjiā le, xīn jiā zài chéngshì de dōngnán biān.", "vi": "Tháng trước tôi chuyển nhà, nhà mới ở phía đông nam thành phố."},
+      {"speaker": null, "hanzi": "以前我住的地方离公司很远，每天坐地铁要一个多小时。", "pinyin": "Yǐqián wǒ zhù de dìfang lí gōngsī hěn yuǎn, měi tiān zuò dìtiě yào yí ge duō xiǎoshí.", "vi": "Chỗ tôi ở trước đây cách công ty rất xa, mỗi ngày đi tàu điện ngầm mất hơn một tiếng."},
+      {"speaker": null, "hanzi": "现在走路十分钟就到了，方便多了。", "pinyin": "Xiànzài zǒulù shí fēnzhōng jiù dào le, fāngbiàn duō le.", "vi": "Bây giờ đi bộ mười phút là tới, tiện hơn nhiều."},
+      {"speaker": null, "hanzi": "新房子不太大，但是又干净又安静。", "pinyin": "Xīn fángzi bú tài dà, dànshì yòu gānjìng yòu ānjìng.", "vi": "Nhà mới không rộng lắm nhưng vừa sạch sẽ vừa yên tĩnh."},
+      {"speaker": null, "hanzi": "小区里有一个小花园，附近还有超市和银行。", "pinyin": "Xiǎoqū li yǒu yí ge xiǎo huāyuán, fùjìn hái yǒu chāoshì hé yínháng.", "vi": "Trong khu dân cư có một vườn hoa nhỏ, gần đó còn có siêu thị và ngân hàng."},
+      {"speaker": null, "hanzi": "我的邻居是一对年轻的夫妻，他们非常热情。", "pinyin": "Wǒ de línjū shì yí duì niánqīng de fūqī, tāmen fēicháng rèqíng.", "vi": "Hàng xóm của tôi là một cặp vợ chồng trẻ, họ rất nhiệt tình."},
+      {"speaker": null, "hanzi": "搬家那天，他们还帮我把行李搬到了楼上。", "pinyin": "Bānjiā nà tiān, tāmen hái bāng wǒ bǎ xíngli bān dàole lóu shang.", "vi": "Hôm chuyển nhà, họ còn giúp tôi chuyển hành lý lên lầu."},
+      {"speaker": null, "hanzi": "我越来越喜欢这个新家了。", "pinyin": "Wǒ yuèláiyuè xǐhuan zhège xīn jiā le.", "vi": "Tôi ngày càng thích ngôi nhà mới này."}
+    ]
+  }
+]

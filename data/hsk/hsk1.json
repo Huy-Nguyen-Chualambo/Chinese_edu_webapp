@@ -1,0 +1,6716 @@
+[
+ {
+  "hanzi": "爱",
+  "pinyin": "ài",
+  "meaning_vi": "yêu, thích",
+  "han_viet": "ái",
+  "part_of_speech": "động từ",
+  "radical": "爫",
+  "stroke_count": 10,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我爱妈妈。",
+    "pinyin": "Wǒ ài māma.",
+    "vi": "Tôi yêu mẹ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "吧",
+  "pinyin": "ba",
+  "meaning_vi": "(trợ từ ngữ khí chỉ gợi ý hoặc phỏng đoán); ...phải không?; ...được chứ?",
+  "han_viet": "ba",
+  "part_of_speech": "trợ từ ngữ khí",
+  "radical": "口",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "学吧！",
+    "pinyin": "Xué ba!",
+    "vi": "Học đi!",
+    "source": "Tatoeba #628103 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "这首歌也还可以吧？",
+    "pinyin": "Zhè shǒu gē yě hái kěyǐ ba?",
+    "vi": "Bài hát ấy cũng hay đấy chứ?",
+    "source": "Tatoeba #3526263 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "八",
+  "pinyin": "bā",
+  "meaning_vi": "số tám",
+  "han_viet": "bát",
+  "part_of_speech": "số từ",
+  "radical": "八",
+  "stroke_count": 2,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我八点上课。",
+    "pinyin": "Wǒ bā diǎn shàngkè.",
+    "vi": "Tôi vào học lúc tám giờ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "爸爸",
+  "pinyin": "bàba",
+  "meaning_vi": "bố, ba",
+  "han_viet": "bá bá",
+  "part_of_speech": "danh từ",
+  "radical": "父",
+  "stroke_count": null,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我爸爸是老师。",
+    "pinyin": "Wǒ bàba shì lǎoshī.",
+    "vi": "Bố tôi là giáo viên.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "百",
+  "pinyin": "bǎi",
+  "meaning_vi": "một trăm; nhiều; tất cả các loại",
+  "han_viet": "bách",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "白",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这件衣服一百块钱。",
+    "pinyin": "Zhè jiàn yīfu yìbǎi kuài qián.",
+    "vi": "Chiếc áo này 100 tệ.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "学校有五百个学生。",
+    "pinyin": "Xuéxiào yǒu wǔbǎi ge xuésheng.",
+    "vi": "Trường học có 500 học sinh.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "白天",
+  "pinyin": "báitiān",
+  "meaning_vi": "ban ngày; trong ngày; ngày",
+  "han_viet": "bạch thiên",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "白",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我白天上班，晚上学习汉语。",
+    "pinyin": "Wǒ báitiān shàngbān, wǎnshang xuéxí Hànyǔ.",
+    "vi": "Ban ngày tôi đi làm, buổi tối học tiếng Trung.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "今天白天很热。",
+    "pinyin": "Jīntiān báitiān hěn rè.",
+    "vi": "Ban ngày hôm nay rất nóng.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "半",
+  "pinyin": "bàn",
+  "meaning_vi": "một nửa; bán-; chưa hoàn chỉnh",
+  "han_viet": "bán",
+  "part_of_speech": "số từ",
+  "radical": "十",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我进大学已经两年半了。",
+    "pinyin": "Wǒ jìn dàxué yǐjīng liǎng nián bàn le.",
+    "vi": "Tôi vào đại học đã được hai năm rưỡi.",
+    "source": "Tatoeba #3538018 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "包子",
+  "pinyin": "bāozi",
+  "meaning_vi": "bánh bao (bánh hấp có nhân)",
+  "han_viet": "bao tử",
+  "part_of_speech": "danh từ",
+  "radical": "勹",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我早饭吃了两个包子。",
+    "pinyin": "Wǒ zǎofàn chī le liǎng ge bāozi.",
+    "vi": "Bữa sáng tôi đã ăn hai cái bánh bao.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这家店的包子很好吃。",
+    "pinyin": "Zhè jiā diàn de bāozi hěn hǎochī.",
+    "vi": "Bánh bao của quán này rất ngon.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "杯子",
+  "pinyin": "bēizi",
+  "meaning_vi": "cái cốc, cái ly",
+  "han_viet": "bôi tử",
+  "part_of_speech": "danh từ",
+  "radical": "木",
+  "stroke_count": null,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个杯子很大。",
+    "pinyin": "Zhège bēizi hěn dà.",
+    "vi": "Cái cốc này rất to.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "本",
+  "pinyin": "běn",
+  "meaning_vi": "nguyên gốc; ban đầu; vốn; chính",
+  "han_viet": "bản",
+  "part_of_speech": "đại từ, lượng từ",
+  "radical": "木",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "把那两本书拿出来！",
+    "pinyin": "Bǎ nà liǎng běn shū náchū lái!",
+    "vi": "Lấy hai quyển sách ấy ra!",
+    "source": "Tatoeba #3537947 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "本次列车开往中山公园。",
+    "pinyin": "Běn cì lièchē kāiwǎng zhōngshāngōngyuán.",
+    "vi": "Chuyến xe lửa này sẽ đi đến công viên ZhongShan.",
+    "source": "Tatoeba #3537669 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "边",
+  "pinyin": "biān",
+  "meaning_vi": "bên; rìa; lề",
+  "han_viet": "biên",
+  "part_of_speech": "phó từ, danh từ",
+  "radical": "辶",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "外边正在下雨。",
+    "pinyin": "Wàibian zhèngzài xiàyǔ.",
+    "vi": "Bên ngoài trời đang mưa.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "请坐这边。",
+    "pinyin": "Qǐng zuò zhèbiān.",
+    "vi": "Mời ngồi bên này.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "病",
+  "pinyin": "bìng",
+  "meaning_vi": "bệnh; bệnh tật; ngã bệnh",
+  "han_viet": "bệnh",
+  "part_of_speech": "danh từ, động từ",
+  "radical": "疒",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你病了，该休息了。",
+    "pinyin": "Nǐ bìng le, gāi xiūxi le.",
+    "vi": "Bạn bị ốm rồi, nghỉ ngơi cho nhiều đi.",
+    "source": "Tatoeba #366889 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "不",
+  "pinyin": "bù",
+  "meaning_vi": "không (phủ định)",
+  "han_viet": "bất",
+  "part_of_speech": "phó từ",
+  "radical": "一",
+  "stroke_count": 4,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我不喝茶。",
+    "pinyin": "Wǒ bù hē chá.",
+    "vi": "Tôi không uống trà.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "不客气",
+  "pinyin": "búkèqi",
+  "meaning_vi": "không có chi; đừng nhắc đến; không lịch sự",
+  "han_viet": "bất khách khí",
+  "part_of_speech": null,
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你要是再给我们公司出洋相，我可就不客气了。",
+    "pinyin": "Nǐ yàoshi zài gěi wǒmen gōngsī chūyángxiàng, wǒ kějiù búkèqi le.",
+    "vi": "Nếu cậu lại làm mất mặt công ty chúng ta, tôi không khách khí nữa đâu.",
+    "source": "Tatoeba #3709292 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "不要",
+  "pinyin": "búyào",
+  "meaning_vi": "đừng!; không được",
+  "han_viet": "bất yếu",
+  "part_of_speech": "phó từ",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我不要钱。",
+    "pinyin": "Wǒ búyào qián.",
+    "vi": "Tôi không cần tiền.",
+    "source": "Tatoeba #784401 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "不要虐待动物。",
+    "pinyin": "Búyào nüèdài dòngwù.",
+    "vi": "Đừng ngược đãi động vật.",
+    "source": "Tatoeba #336977 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "菜",
+  "pinyin": "cài",
+  "meaning_vi": "rau; món ăn; (kỹ năng, v.v.) yếu; kém",
+  "han_viet": "thái",
+  "part_of_speech": "danh từ",
+  "radical": "艹",
+  "stroke_count": 12,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "妈妈做的菜很好吃。",
+    "pinyin": "Māma zuò de cài hěn hǎochī.",
+    "vi": "Món ăn mẹ nấu rất ngon.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你喜欢吃中国菜吗？",
+    "pinyin": "Nǐ xǐhuan chī Zhōngguó cài ma?",
+    "vi": "Bạn có thích ăn món Trung Quốc không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "茶",
+  "pinyin": "chá",
+  "meaning_vi": "trà; cây trà",
+  "han_viet": "trà",
+  "part_of_speech": "danh từ",
+  "radical": "艹",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "请问，你喝茶吗？",
+    "pinyin": "Qǐngwèn, nǐ hē chá ma?",
+    "vi": "Xin hỏi, bạn có uống trà không?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "爸爸很喜欢喝中国茶。",
+    "pinyin": "Bàba hěn xǐhuan hē Zhōngguó chá.",
+    "vi": "Bố rất thích uống trà Trung Quốc.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "唱",
+  "pinyin": "chàng",
+  "meaning_vi": "hát; gọi to; xướng",
+  "han_viet": "xướng",
+  "part_of_speech": "động từ",
+  "radical": "口",
+  "stroke_count": 11,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "妹妹很喜欢唱歌。",
+    "pinyin": "Mèimei hěn xǐhuan chànggē.",
+    "vi": "Em gái rất thích hát.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你会唱中国歌吗？",
+    "pinyin": "Nǐ huì chàng Zhōngguó gē ma?",
+    "vi": "Bạn có biết hát bài hát Trung Quốc không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "超市",
+  "pinyin": "chāoshì",
+  "meaning_vi": "siêu thị (viết tắt của 超级市场)",
+  "han_viet": "siêu thị",
+  "part_of_speech": "danh từ",
+  "radical": "走",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我去超市买水果和牛奶。",
+    "pinyin": "Wǒ qù chāoshì mǎi shuǐguǒ hé niúnǎi.",
+    "vi": "Tôi đi siêu thị mua trái cây và sữa bò.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "学校前边有一家超市。",
+    "pinyin": "Xuéxiào qiánbian yǒu yì jiā chāoshì.",
+    "vi": "Phía trước trường có một siêu thị.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "车",
+  "pinyin": "chē",
+  "meaning_vi": "xe; phương tiện giao thông; máy",
+  "han_viet": "xa",
+  "part_of_speech": "danh từ, lượng từ",
+  "radical": "车",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你的车很快，但是我的更快。",
+    "pinyin": "Nǐ de chē hěn kuài, dànshì wǒ de gèng kuài.",
+    "vi": "Xe của mày rất nhanh, nhưng xe của tao nhanh hơn.",
+    "source": "Tatoeba #707676 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "吃",
+  "pinyin": "chī",
+  "meaning_vi": "ăn",
+  "han_viet": "ngật",
+  "part_of_speech": "động từ",
+  "radical": "口",
+  "stroke_count": 6,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你吃饭了吗？",
+    "pinyin": "Nǐ chī fàn le ma?",
+    "vi": "Bạn ăn cơm chưa?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "穿",
+  "pinyin": "chuān",
+  "meaning_vi": "mặc; mang; mặc vào",
+  "han_viet": "xuyên",
+  "part_of_speech": "động từ",
+  "radical": "穴",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天很冷，请多穿衣服。",
+    "pinyin": "Jīntiān hěn lěng, qǐng duō chuān yīfu.",
+    "vi": "Hôm nay rất lạnh, hãy mặc nhiều áo vào.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "她穿了一件新衣服。",
+    "pinyin": "Tā chuān le yí jiàn xīn yīfu.",
+    "vi": "Cô ấy mặc một chiếc áo mới.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "出租车",
+  "pinyin": "chūzūchē",
+  "meaning_vi": "taxi; xe thuê (Đài Loan)",
+  "han_viet": "xuất tô xa",
+  "part_of_speech": "danh từ",
+  "radical": "凵",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们坐出租车去医院吧。",
+    "pinyin": "Wǒmen zuò chūzūchē qù yīyuàn ba.",
+    "vi": "Chúng ta đi taxi đến bệnh viện nhé.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "外边有很多出租车。",
+    "pinyin": "Wàibian yǒu hěn duō chūzūchē.",
+    "vi": "Bên ngoài có rất nhiều xe taxi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "大",
+  "pinyin": "dà",
+  "meaning_vi": "to, lớn",
+  "han_viet": "đại",
+  "part_of_speech": "tính từ",
+  "radical": "大",
+  "stroke_count": 3,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他的家很大。",
+    "pinyin": "Tā de jiā hěn dà.",
+    "vi": "Nhà của anh ấy rất lớn.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "打电话",
+  "pinyin": "dǎdiànhuà",
+  "meaning_vi": "gọi điện thoại",
+  "han_viet": "đả điện thoại",
+  "part_of_speech": "động từ",
+  "radical": "扌",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "“等他回来，我要让他给你打电话吗？”“是的，谢谢。”",
+    "pinyin": "\" děng tā huílai, wǒ yào ràng tā gěi nǐ dǎdiànhuà ma? \" \" shìde, xièxie. \"",
+    "vi": "\"Đợi anh ấy quay về, tôi sẽ bảo anh ấy gọi điện thoại cho bạn nhé?\" \"Vâng, cảm ơn.\"",
+    "source": "Tatoeba #333207 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "大家",
+  "pinyin": "dàjiā",
+  "meaning_vi": "mọi người; gia đình có ảnh hưởng; đại gia",
+  "han_viet": "đại gia",
+  "part_of_speech": "đại từ, danh từ",
+  "radical": "大",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "大家都喜欢她。",
+    "pinyin": "Dàjiā dōu xǐhuan tā.",
+    "vi": "Tất cả mọi người đều thích cô ấy.",
+    "source": "Tatoeba #9419130 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我要养一大家子。",
+    "pinyin": "Wǒ yào yǎng yí dàjiā zǐ.",
+    "vi": "Tôi phải nuôi sống một gia đình đông người.",
+    "source": "Tatoeba #363886 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "到",
+  "pinyin": "dào",
+  "meaning_vi": "đến; tới; rời đi đến; đi đến",
+  "han_viet": "đáo",
+  "part_of_speech": "động từ, giới từ",
+  "radical": "刂",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "时辰到。",
+    "pinyin": "Shíchén dào.",
+    "vi": "Thời cơ đến.",
+    "source": "Tatoeba #1426438 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我从早考到晚。",
+    "pinyin": "Wǒ cóng zǎo kǎo dào wǎn.",
+    "vi": "Tôi đã làm bài thi từ sáng tới tối.",
+    "source": "Tatoeba #767731 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "大学",
+  "pinyin": "dàxué",
+  "meaning_vi": "trường đại học; trường cao đẳng",
+  "han_viet": "đại học",
+  "part_of_speech": "danh từ",
+  "radical": "大",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我进大学已经两年半了。",
+    "pinyin": "Wǒ jìn dàxué yǐjīng liǎng nián bàn le.",
+    "vi": "Tôi vào đại học đã được hai năm rưỡi.",
+    "source": "Tatoeba #3538018 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "大学生",
+  "pinyin": "dàxuéshēng",
+  "meaning_vi": "sinh viên đại học; sinh viên cao đẳng",
+  "han_viet": "đại học sinh",
+  "part_of_speech": "danh từ",
+  "radical": "大",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我姐姐是大学生。",
+    "pinyin": "Wǒ jiějie shì dàxuéshēng.",
+    "vi": "Chị gái tôi là sinh viên đại học.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "他们都是中国大学生。",
+    "pinyin": "Tāmen dōu shì Zhōngguó dàxuéshēng.",
+    "vi": "Họ đều là sinh viên đại học Trung Quốc.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "的",
+  "pinyin": "de",
+  "meaning_vi": "của (trợ từ kết cấu)",
+  "han_viet": "đích",
+  "part_of_speech": "trợ từ",
+  "radical": "白",
+  "stroke_count": 8,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这是我的书。",
+    "pinyin": "Zhè shì wǒ de shū.",
+    "vi": "Đây là sách của tôi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "第",
+  "pinyin": "dì",
+  "meaning_vi": "(tiền tố chỉ số thứ tự, như trong 第六 \"thứ sáu\")",
+  "han_viet": "đệ",
+  "part_of_speech": "số từ",
+  "radical": "⺮",
+  "stroke_count": 11,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他是来问这件事的第几个人？",
+    "pinyin": "Tā shì lái wèn zhè jiàn shì de dì jǐgè rén?",
+    "vi": "Anh ta là người thứ bao nhiêu đến đây hỏi việc này?",
+    "source": "Tatoeba #3526235 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "店",
+  "pinyin": "diàn",
+  "meaning_vi": "quán trọ; khách sạn kiểu cũ",
+  "han_viet": "điếm",
+  "part_of_speech": "danh từ",
+  "radical": "广",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这家店的东西很便宜。",
+    "pinyin": "Zhè jiā diàn de dōngxi hěn piányi.",
+    "vi": "Đồ của cửa tiệm này rất rẻ.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "前边那家店卖水果。",
+    "pinyin": "Qiánbian nà jiā diàn mài shuǐguǒ.",
+    "vi": "Cửa tiệm phía trước bán trái cây.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "点",
+  "pinyin": "diǎn",
+  "meaning_vi": "điểm; chấm; giọt",
+  "han_viet": "điểm",
+  "part_of_speech": "danh từ, từ chỉ thời gian",
+  "radical": "灬",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他六点回来了。",
+    "pinyin": "Tā liù diǎn huílai le.",
+    "vi": "Anh ta quay trở lại vào lúc 6 giờ.",
+    "source": "Tatoeba #429099 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我每天6点起床。",
+    "pinyin": "Wǒ měitiān 6 diǎn qǐchuáng.",
+    "vi": "Hàng ngày sáu giờ tôi dậy.",
+    "source": "Tatoeba #3538000 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "电话",
+  "pinyin": "diànhuà",
+  "meaning_vi": "điện thoại; cuộc gọi điện thoại; số điện thoại",
+  "han_viet": "điện thoại",
+  "part_of_speech": "danh từ",
+  "radical": "曰",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他半夜打了个电话给我。",
+    "pinyin": "Tā bànyè dǎ le gè diànhuà gěi wǒ.",
+    "vi": "Anh ấy đã gọi cho tôi một cuộc vào lúc nửa đêm.",
+    "source": "Tatoeba #333194 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "电脑",
+  "pinyin": "diànnǎo",
+  "meaning_vi": "máy tính",
+  "han_viet": "điện não",
+  "part_of_speech": "danh từ",
+  "radical": "曰",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我有一台电脑。",
+    "pinyin": "Wǒ yǒu yì tái diànnǎo.",
+    "vi": "Tôi có một chiếc máy vi tính.",
+    "source": "Tatoeba #343844 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我的电脑好诡异。",
+    "pinyin": "Wǒ de diànnǎo hǎo guǐyì.",
+    "vi": "Máy tính của tôi khá dị.",
+    "source": "Tatoeba #6197258 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "电视",
+  "pinyin": "diànshì",
+  "meaning_vi": "truyền hình; TV",
+  "han_viet": "điện thị",
+  "part_of_speech": "danh từ",
+  "radical": "曰",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "不要再调大电视的声音了。",
+    "pinyin": "Búyào zài tiáo dà diànshì de shēngyīn le.",
+    "vi": "Đừng bật to tiếng TV nữa.",
+    "source": "Tatoeba #1411623 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "电影",
+  "pinyin": "diànyǐng",
+  "meaning_vi": "phim; điện ảnh",
+  "han_viet": "điện ảnh",
+  "part_of_speech": "danh từ",
+  "radical": "曰",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你看过那部电影吗？",
+    "pinyin": "Nǐ kàn guò nà bù diànyǐng ma?",
+    "vi": "Anh đã xem phim ấy chưa ?",
+    "source": "Tatoeba #3537954 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我每次看这部电影都会哭。",
+    "pinyin": "Wǒ měicì kàn zhè bù diànyǐng dōuhuì kū.",
+    "vi": "Mỗi lần xem bộ phim này tôi đều khóc.",
+    "source": "Tatoeba #4952851 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "电影院",
+  "pinyin": "diànyǐngyuàn",
+  "meaning_vi": "rạp chiếu phim; rạp phim",
+  "han_viet": "điện ảnh viện",
+  "part_of_speech": "danh từ",
+  "radical": "曰",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "星期天我们去电影院看电影。",
+    "pinyin": "Xīngqītiān wǒmen qù diànyǐngyuàn kàn diànyǐng.",
+    "vi": "Chủ nhật chúng ta đi rạp chiếu phim xem phim.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "电影院在超市后边。",
+    "pinyin": "Diànyǐngyuàn zài chāoshì hòubian.",
+    "vi": "Rạp chiếu phim ở phía sau siêu thị.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "弟弟",
+  "pinyin": "dìdi",
+  "meaning_vi": "em trai",
+  "han_viet": "đệ đệ",
+  "part_of_speech": "danh từ",
+  "radical": "弓",
+  "stroke_count": null,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我弟弟八岁。",
+    "pinyin": "Wǒ dìdi bā suì.",
+    "vi": "Em trai tôi tám tuổi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "东西",
+  "pinyin": "dōngxi",
+  "meaning_vi": "đồ vật; thứ; người",
+  "han_viet": "đông tây",
+  "part_of_speech": "danh từ, từ chỉ phương vị",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "清理的时候，我们看到了些他的东西。",
+    "pinyin": "Qīnglǐ de shíhou, wǒmen kàndào le xiē tā de dōngxi.",
+    "vi": "Trong lúc dọn dẹp, chúng tôi đã tình cờ tìm được một số thứ của ông nhà.",
+    "source": "Tatoeba #3710654 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "另外，这间房里面没有冷气设备之类的东西，有的只是一把团扇。",
+    "pinyin": "Lìngwài, zhè jiān fáng lǐmiàn méiyǒu lěngqì shèbèi zhīlèi de dōngxi, yǒude zhǐshì yì bǎ tuánshàn.",
+    "vi": "Ngoài ra, phòng này không có thiết bị làm lạnh hay gì hết, mà chỉ có một cái quạt giấy.",
+    "source": "Tatoeba #1941168 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "都",
+  "pinyin": "dōu",
+  "meaning_vi": "tất cả; cả hai; hoàn toàn",
+  "han_viet": "đô",
+  "part_of_speech": "phó từ",
+  "radical": "阝",
+  "stroke_count": 12,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你家里都有谁？",
+    "pinyin": "Nǐ jiālǐ dōu yǒu shéi?",
+    "vi": "Nhà anh có những ai?",
+    "source": "Tatoeba #3537983 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "大家都喜欢她。",
+    "pinyin": "Dàjiā dōu xǐhuan tā.",
+    "vi": "Tất cả mọi người đều thích cô ấy.",
+    "source": "Tatoeba #9419130 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "读",
+  "pinyin": "dú",
+  "meaning_vi": "đọc ra; đọc to; đọc",
+  "han_viet": "độc",
+  "part_of_speech": "động từ",
+  "radical": "讠",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "每人读一段。",
+    "pinyin": "Měirén dú yí duàn.",
+    "vi": "Mỗi người đọc một đoạn.",
+    "source": "Tatoeba #3537973 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "父亲常常在空闲时间读侦探小说。",
+    "pinyin": "Fùqīn chángcháng zài kòngxián shíjiān dú zhēntàn xiǎoshuō.",
+    "vi": "Bố thường đọc tiểu thuyết trinh thám vào lúc rảnh.",
+    "source": "Tatoeba #332836 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "对",
+  "pinyin": "duì",
+  "meaning_vi": "đúng; chính xác; hướng đến; tại; vì",
+  "han_viet": "đối",
+  "part_of_speech": "giới từ, động từ",
+  "radical": "寸",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "她对我们很亲切。",
+    "pinyin": "Tā duì wǒmen hěn qīnqiè.",
+    "vi": "Nó rất thân thiết với chúng tôi.",
+    "source": "Tatoeba #432901 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他说的不见得对。",
+    "pinyin": "Tā shuō de bújiàndé duì.",
+    "vi": "Anh ấy nói chưa chắc đã đúng.",
+    "source": "Tatoeba #3709346 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "对不起",
+  "pinyin": "duìbuqǐ",
+  "meaning_vi": "Tôi xin lỗi; xin thứ lỗi; tôi xin tha thứ",
+  "han_viet": "đối bất khởi",
+  "part_of_speech": "động từ",
+  "radical": "寸",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "对不起，我今天不能去了。",
+    "pinyin": "Duìbuqǐ, wǒ jīntiān bù néng qù le.",
+    "vi": "Xin lỗi, hôm nay tôi không thể đi được rồi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "对不起，请问现在几点？",
+    "pinyin": "Duìbuqǐ, qǐngwèn xiànzài jǐ diǎn?",
+    "vi": "Xin lỗi, cho hỏi bây giờ là mấy giờ?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "多",
+  "pinyin": "duō",
+  "meaning_vi": "nhiều",
+  "han_viet": "đa",
+  "part_of_speech": "tính từ",
+  "radical": "夕",
+  "stroke_count": 6,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这里人很多。",
+    "pinyin": "Zhèlǐ rén hěn duō.",
+    "vi": "Ở đây rất đông người.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "多少",
+  "pinyin": "duōshao",
+  "meaning_vi": "bao nhiêu?; mấy?; (số điện thoại, mã sinh viên, v.v.) số bao nhiêu?",
+  "han_viet": "đa thiểu",
+  "part_of_speech": "đại từ",
+  "radical": "夕",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我的房间号是多少？",
+    "pinyin": "Wǒ de fángjiān hào shì duōshao?",
+    "vi": "Số phòng của tôi là số nào?",
+    "source": "Tatoeba #332881 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "读书",
+  "pinyin": "dúshū",
+  "meaning_vi": "đọc sách; học; học ở trường",
+  "han_viet": "độc thư",
+  "part_of_speech": "động từ",
+  "radical": "讠",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "弟弟在房间里读书呢。",
+    "pinyin": "Dìdi zài fángjiān lǐ dúshū ne.",
+    "vi": "Em trai đang đọc sách trong phòng.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我哥哥在中国读书。",
+    "pinyin": "Wǒ gēge zài Zhōngguó dúshū.",
+    "vi": "Anh trai tôi đang học ở Trung Quốc.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "二",
+  "pinyin": "èr",
+  "meaning_vi": "số hai",
+  "han_viet": "nhị",
+  "part_of_speech": "số từ",
+  "radical": "二",
+  "stroke_count": 2,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天是二号。",
+    "pinyin": "Jīntiān shì èr hào.",
+    "vi": "Hôm nay là ngày mùng hai.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "儿子",
+  "pinyin": "érzi",
+  "meaning_vi": "con trai",
+  "han_viet": "nhi tử",
+  "part_of_speech": "danh từ",
+  "radical": "儿",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他儿子今年六岁。",
+    "pinyin": "Tā érzi jīnnián liù suì.",
+    "vi": "Con trai anh ấy năm nay 6 tuổi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我的儿子是小学生。",
+    "pinyin": "Wǒ de érzi shì xiǎoxuéshēng.",
+    "vi": "Con trai tôi là học sinh tiểu học.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "饭",
+  "pinyin": "fàn",
+  "meaning_vi": "cơm, bữa ăn",
+  "han_viet": "phạn",
+  "part_of_speech": "danh từ",
+  "radical": "饣",
+  "stroke_count": 7,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们一起吃饭吧。",
+    "pinyin": "Wǒmen yìqǐ chī fàn ba.",
+    "vi": "Chúng ta cùng ăn cơm nhé.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "饭店",
+  "pinyin": "fàndiàn",
+  "meaning_vi": "nhà hàng; khách sạn",
+  "han_viet": "phạn điếm",
+  "part_of_speech": "danh từ",
+  "radical": "饣",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们去那家饭店吃晚饭吧。",
+    "pinyin": "Wǒmen qù nà jiā fàndiàn chī wǎnfàn ba.",
+    "vi": "Chúng ta đến nhà hàng kia ăn tối nhé.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这家饭店的米饭和菜都很好吃。",
+    "pinyin": "Zhè jiā fàndiàn de mǐfàn hé cài dōu hěn hǎochī.",
+    "vi": "Cơm và thức ăn của nhà hàng này đều rất ngon.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "房间",
+  "pinyin": "fángjiān",
+  "meaning_vi": "phòng",
+  "han_viet": "phòng gian",
+  "part_of_speech": "danh từ",
+  "radical": "户",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你的房间真干净。",
+    "pinyin": "Nǐ de fángjiān zhēn gānjìng.",
+    "vi": "Phòng của bạn thật sạch sẽ.",
+    "source": "Tatoeba #3537636 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我的房间号是多少？",
+    "pinyin": "Wǒ de fángjiān hào shì duōshao?",
+    "vi": "Số phòng của tôi là số nào?",
+    "source": "Tatoeba #332881 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "非常",
+  "pinyin": "fēicháng",
+  "meaning_vi": "rất; thực sự; khác thường; phi thường",
+  "han_viet": "phi thường",
+  "part_of_speech": "phó từ, tính từ",
+  "radical": "非",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你非常勇敢。",
+    "pinyin": "Nǐ fēicháng yǒnggǎn.",
+    "vi": "Bạn rất dũng cảm.",
+    "source": "Tatoeba #471292 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "她非常周到和耐心。",
+    "pinyin": "Tā fēicháng zhōudào hé nàixīn.",
+    "vi": "Cô ấy rất kiên nhẫn và suy nghĩ vô cùng thấu đáo.",
+    "source": "Tatoeba #333172 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "飞机",
+  "pinyin": "fēijī",
+  "meaning_vi": "máy bay",
+  "han_viet": "phi cơ",
+  "part_of_speech": "danh từ",
+  "radical": "飞",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "飞机消失在丛林中。",
+    "pinyin": "Fēijī xiāoshī zài cónglín zhōng.",
+    "vi": "Máy bay biến mất vào trong rừng.",
+    "source": "Tatoeba #3537851 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "飞机降落在新山一机场。",
+    "pinyin": "Fēijī jiàngluò zài xīnshān yì jīchǎng.",
+    "vi": "Máy bay xuống sân bay Tân Sơn Nhất.",
+    "source": "Tatoeba #3537951 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "分",
+  "pinyin": "fēn",
+  "meaning_vi": "chia; tách; phân phối; phân bổ",
+  "han_viet": "phân",
+  "part_of_speech": "từ chỉ thời gian, động từ",
+  "radical": "刀",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "现在八点二十分。",
+    "pinyin": "Xiànzài bā diǎn èrshí fēn.",
+    "vi": "Bây giờ là 8 giờ 20 phút.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "上午九点十分上课。",
+    "pinyin": "Shàngwǔ jiǔ diǎn shí fēn shàngkè.",
+    "vi": "9 giờ 10 sáng vào học.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "分钟",
+  "pinyin": "fēnzhōng",
+  "meaning_vi": "phút",
+  "han_viet": "phân chung",
+  "part_of_speech": null,
+  "radical": "刀",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我休息十分钟。",
+    "pinyin": "Wǒ xiūxi shí fēnzhōng.",
+    "vi": "Tôi nghỉ ngơi 10 phút.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "坐车去学校要二十分钟。",
+    "pinyin": "Zuòchē qù xuéxiào yào èrshí fēnzhōng.",
+    "vi": "Đi xe đến trường mất 20 phút.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "高兴",
+  "pinyin": "gāoxìng",
+  "meaning_vi": "vui; vui vẻ; sẵn lòng (làm gì đó)",
+  "han_viet": "cao hứng",
+  "part_of_speech": "tính từ",
+  "radical": "高",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "认识你我很高兴。",
+    "pinyin": "Rènshi nǐ wǒ hěn gāoxìng.",
+    "vi": "Rất vui được làm quen với bạn.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "小朋友们今天非常高兴。",
+    "pinyin": "Xiǎopéngyǒumen jīntiān fēicháng gāoxìng.",
+    "vi": "Các em nhỏ hôm nay vô cùng vui vẻ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "个",
+  "pinyin": "gè",
+  "meaning_vi": "(lượng từ dùng trước danh từ không có lượng từ cụ thể); (dạng kết hợp) cá nhân",
+  "han_viet": "cá",
+  "part_of_speech": "lượng từ",
+  "radical": "丨",
+  "stroke_count": 3,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我睡了个好觉。",
+    "pinyin": "Wǒ shuì le gè hǎo jué.",
+    "vi": "Tôi đã có một giấc ngủ ngon.",
+    "source": "Tatoeba #5613626 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "那是一个好意见。",
+    "pinyin": "Nàshì yí gè hǎoyì jiàn.",
+    "vi": "Đấy là một ý kiến hay.",
+    "source": "Tatoeba #3526208 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "歌",
+  "pinyin": "gē",
+  "meaning_vi": "bài hát; hát",
+  "han_viet": "ca",
+  "part_of_speech": "danh từ",
+  "radical": "欠",
+  "stroke_count": 14,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这首歌也还可以吧？",
+    "pinyin": "Zhè shǒu gē yě hái kěyǐ ba?",
+    "vi": "Bài hát ấy cũng hay đấy chứ?",
+    "source": "Tatoeba #3526263 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "哥哥",
+  "pinyin": "gēge",
+  "meaning_vi": "anh trai",
+  "han_viet": "ca ca",
+  "part_of_speech": "danh từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "她哥哥很认真学习。",
+    "pinyin": "Tā gēge hěn rènzhēn xuéxí.",
+    "vi": "Anh trai của cô ấy học rất nghiêm túc.",
+    "source": "Tatoeba #3488737 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "给",
+  "pinyin": "gěi",
+  "meaning_vi": "cho; để; cho lợi ích của",
+  "han_viet": "cấp",
+  "part_of_speech": "giới từ, động từ",
+  "radical": "纟",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "请你给我一杯水。",
+    "pinyin": "Qǐng nǐ gěi wǒ yì bēi shuǐ.",
+    "vi": "Làm ơn cho tôi một cốc nước.",
+    "source": "Tatoeba #334646 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "她给了她父亲一条领带。",
+    "pinyin": "Tā gěi le tā fùqīn yì tiáo lǐngdài.",
+    "vi": "Cô ấy đã đưa cho bố cô một chiếc cà vạt.",
+    "source": "Tatoeba #4267390 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "公司",
+  "pinyin": "gōngsī",
+  "meaning_vi": "công ty; hãng; tập đoàn",
+  "han_viet": "công ti",
+  "part_of_speech": "danh từ",
+  "radical": "八",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你要是再给我们公司出洋相，我可就不客气了。",
+    "pinyin": "Nǐ yàoshi zài gěi wǒmen gōngsī chūyángxiàng, wǒ kějiù búkèqi le.",
+    "vi": "Nếu cậu lại làm mất mặt công ty chúng ta, tôi không khách khí nữa đâu.",
+    "source": "Tatoeba #3709292 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "工作",
+  "pinyin": "gōngzuò",
+  "meaning_vi": "làm việc; (máy móc) vận hành; công việc",
+  "han_viet": "công tác",
+  "part_of_speech": "động từ, danh từ",
+  "radical": "工",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你有工作经验吗?",
+    "pinyin": "Nǐ yǒu gōngzuò jīngyàn ma?",
+    "vi": "Anh có kinh nghiệm chuyên môn không?",
+    "source": "Tatoeba #414038 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他曾在河内工作过。",
+    "pinyin": "Tā céng zài hénèi gōngzuò guò.",
+    "vi": "Anh ấy từng làm việc ở Hà Nội.",
+    "source": "Tatoeba #3538060 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "狗",
+  "pinyin": "gǒu",
+  "meaning_vi": "chó",
+  "han_viet": "cẩu",
+  "part_of_speech": "danh từ",
+  "radical": "犭",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "别让狗进来。",
+    "pinyin": "Bié ràng gǒu jìnlái.",
+    "vi": "Không được cho chó vào bên trong.",
+    "source": "Tatoeba #1411550 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "这几条狗，它们灵着呢。",
+    "pinyin": "Zhè jǐ tiáo gǒu, tāmen líng zhene.",
+    "vi": "Mấy con chó này chúng nó khôn lắm.",
+    "source": "Tatoeba #3526175 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "贵",
+  "pinyin": "guì",
+  "meaning_vi": "đắt; (tiền tố) (kính ngữ) của bạn",
+  "han_viet": "quý",
+  "part_of_speech": "tính từ, đại từ",
+  "radical": "贝",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "可是太贵了！",
+    "pinyin": "Kěshì tài guì le!",
+    "vi": "Nhưng mà nó đắt quá!",
+    "source": "Tatoeba #4761402 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "一点也不便宜，贵得不得了。",
+    "pinyin": "Yìdiǎn yě búbiàn yí, guì de bùdéliǎo.",
+    "vi": "Không rẻ 1 tí nào, đắt khủng khiếp.",
+    "source": "Tatoeba #420262 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "国",
+  "pinyin": "guó",
+  "meaning_vi": "quốc gia; dân tộc; nhà nước",
+  "han_viet": "quốc",
+  "part_of_speech": "danh từ",
+  "radical": "囗",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "据说他爸爸在外国去世了。",
+    "pinyin": "Jùshuō tā bàba zàiwài guó qùshì le.",
+    "vi": "Người ta nói cha ông ấy mất ở nước ngoài.",
+    "source": "Tatoeba #332895 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "历览前贤国与家，成由勤俭破由奢。",
+    "pinyin": "Lì lǎn qián xián guó yǔ jiā, chéng yóu qínjiǎn pò yóu shē.",
+    "vi": "Xem xét các bậc tiền bối trong nước và gia đình, thành công là nhờ chăm chỉ và tiết kiệm, còn thất bại là do xa hoa và lãng phí.",
+    "source": "Tatoeba #12705155 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "还",
+  "pinyin": "hái",
+  "meaning_vi": "vẫn; còn đang; càng thêm",
+  "han_viet": "hoàn",
+  "part_of_speech": "phó từ, động từ",
+  "radical": "辶",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我还没有洗头。",
+    "pinyin": "Wǒ hái méiyǒu xǐtóu.",
+    "vi": "Tôi chưa gội đầu.",
+    "source": "Tatoeba #1516097 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "明天，我们还来。",
+    "pinyin": "Míngtiān, wǒmen hái lái.",
+    "vi": "Ngày mai, chúng tôi còn đến đây.",
+    "source": "Tatoeba #3538035 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "孩子",
+  "pinyin": "háizi",
+  "meaning_vi": "trẻ em",
+  "han_viet": "hài tử",
+  "part_of_speech": "danh từ",
+  "radical": "子",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他还是个孩子，犯不上跟他生气。",
+    "pinyin": "Tā háishi gè háizi, fànbúshàng gēn tā shēngqì.",
+    "vi": "Nó vẫn còn là đứa trẻ con, không đáng tức giận với nó.",
+    "source": "Tatoeba #3709250 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "汉语",
+  "pinyin": "Hànyǔ",
+  "meaning_vi": "Ngôn ngữ tiếng Trung",
+  "han_viet": "hán ngữ",
+  "part_of_speech": "danh từ riêng",
+  "radical": "氵",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我在学校学习汉语。",
+    "pinyin": "Wǒ zài xuéxiào xuéxí Hànyǔ.",
+    "vi": "Tôi học tiếng Trung ở trường.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "她会说汉语。",
+    "pinyin": "Tā huì shuō Hànyǔ.",
+    "vi": "Cô ấy biết nói tiếng Trung.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "汉字",
+  "pinyin": "hànzì",
+  "meaning_vi": "chữ Hán; Nhật: kanji; Hàn: hanja",
+  "han_viet": "hán tự",
+  "part_of_speech": "danh từ riêng, danh từ",
+  "radical": "氵",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个汉字怎么写？",
+    "pinyin": "Zhège hànzì zěnme xiě?",
+    "vi": "Chữ Hán này viết thế nào?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我喜欢写汉字。",
+    "pinyin": "Wǒ xǐhuan xiě hànzì.",
+    "vi": "Tôi thích viết chữ Hán.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "号",
+  "pinyin": "hào",
+  "meaning_vi": "số thứ tự; ngày trong tháng; dấu",
+  "han_viet": "hiệu",
+  "part_of_speech": "lượng từ, danh từ",
+  "radical": "口",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我的房间号是多少？",
+    "pinyin": "Wǒ de fángjiān hào shì duōshao?",
+    "vi": "Số phòng của tôi là số nào?",
+    "source": "Tatoeba #332881 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "今天是６月１８号，也是Muiriel的生日！",
+    "pinyin": "Jīntiān shì ６ yuè １ ８ hào, yě shì M u i r i e l de shēngrì!",
+    "vi": "Hôm nay là ngày 18 tháng sáu, và cũng là ngày sinh nhật của Muiriel!",
+    "source": "Tatoeba #5 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "好",
+  "pinyin": "hǎo",
+  "meaning_vi": "tốt, hay, khỏe",
+  "han_viet": "hảo",
+  "part_of_speech": "tính từ",
+  "radical": "女",
+  "stroke_count": 6,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天天气很好。",
+    "pinyin": "Jīntiān tiānqì hěn hǎo.",
+    "vi": "Hôm nay thời tiết rất đẹp.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "好吃",
+  "pinyin": "hǎochī",
+  "meaning_vi": "ngon; ngon miệng",
+  "han_viet": "hảo ngật",
+  "part_of_speech": "tính từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "中国饺子真好吃！",
+    "pinyin": "Zhōngguó jiǎozi zhēn hǎochī!",
+    "vi": "Sủi cảo Trung Quốc thật ngon!",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这个苹果非常好吃。",
+    "pinyin": "Zhège píngguǒ fēicháng hǎochī.",
+    "vi": "Quả táo này vô cùng ngon.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "好看",
+  "pinyin": "hǎokàn",
+  "meaning_vi": "ưa nhìn; xinh đẹp; hay (phim, sách, chương trình TV, v.v.)",
+  "han_viet": "hảo khán",
+  "part_of_speech": "tính từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个电影很好看。",
+    "pinyin": "Zhège diànyǐng hěn hǎokàn.",
+    "vi": "Bộ phim này rất hay.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你穿这件新衣服真好看！",
+    "pinyin": "Nǐ chuān zhè jiàn xīn yīfu zhēn hǎokàn!",
+    "vi": "Bạn mặc chiếc áo mới này thật đẹp!",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "好听",
+  "pinyin": "hǎotīng",
+  "meaning_vi": "nghe hay",
+  "han_viet": "hảo thính",
+  "part_of_speech": "tính từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个歌非常好听。",
+    "pinyin": "Zhège gē fēicháng hǎotīng.",
+    "vi": "Bài hát này nghe vô cùng hay.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你的名字很好听。",
+    "pinyin": "Nǐ de míngzi hěn hǎotīng.",
+    "vi": "Tên của bạn nghe rất hay.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "好玩儿",
+  "pinyin": "hǎowánr",
+  "meaning_vi": "vui vẻ; thú vị; hay ho",
+  "han_viet": "hảo ngoạn",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个小猫真好玩儿！",
+    "pinyin": "Zhège xiǎo māo zhēn hǎowánr!",
+    "vi": "Con mèo nhỏ này thật vui nhộn!",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "那儿好玩儿吗？",
+    "pinyin": "Nàr hǎowánr ma?",
+    "vi": "Ở kia có vui không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "和",
+  "pinyin": "hé",
+  "meaning_vi": "(nối hai danh từ) và; cùng với; với (cách đọc ở Đài Loan )",
+  "han_viet": "hòa",
+  "part_of_speech": "giới từ, động từ",
+  "radical": "口",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你和我一样高。",
+    "pinyin": "Nǐ hé wǒ yíyàng gāo.",
+    "vi": "Bạn cao bằng tôi.",
+    "source": "Tatoeba #1778304 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "和我约会好吗？",
+    "pinyin": "Hé wǒ yuēhuì hǎo ma?",
+    "vi": "Em có thể đi hẹn hò với tôi không?",
+    "source": "Tatoeba #8696221 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "喝",
+  "pinyin": "hē",
+  "meaning_vi": "uống",
+  "han_viet": "hát",
+  "part_of_speech": "động từ",
+  "radical": "口",
+  "stroke_count": 12,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你想喝水吗？",
+    "pinyin": "Nǐ xiǎng hē shuǐ ma?",
+    "vi": "Bạn muốn uống nước không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "很",
+  "pinyin": "hěn",
+  "meaning_vi": "(phó từ mức độ); khá; rất",
+  "han_viet": "ngận",
+  "part_of_speech": "phó từ",
+  "radical": "彳",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vi": "Hôm nay cực nóng.",
+    "source": "Tatoeba #343752 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "美洲很大。",
+    "pinyin": "Měizhōu hěn dà.",
+    "vi": "Nước Mỹ rất rộng lớn.",
+    "source": "Tatoeba #4262233 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "后",
+  "pinyin": "hòu",
+  "meaning_vi": "hoàng hậu; nữ hoàng; (cổ đại) quân vương",
+  "han_viet": "hậu",
+  "part_of_speech": "từ chỉ phương vị, từ chỉ thời gian",
+  "radical": "口",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "饭店在医院后边。",
+    "pinyin": "Fàndiàn zài yīyuàn hòubian.",
+    "vi": "Nhà hàng ở phía sau bệnh viện.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "下课后我们去吃饭吧。",
+    "pinyin": "Xiàkè hòu wǒmen qù chīfàn ba.",
+    "vi": "Sau khi tan học chúng ta đi ăn cơm nhé.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "回",
+  "pinyin": "huí",
+  "meaning_vi": "xoay vòng; quay lại; quay quanh",
+  "han_viet": "hồi",
+  "part_of_speech": "động từ",
+  "radical": "囗",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我下午五点回家。",
+    "pinyin": "Wǒ xiàwǔ wǔ diǎn huíjiā.",
+    "vi": "5 giờ chiều tôi về nhà.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你明天什么时候回学校？",
+    "pinyin": "Nǐ míngtiān shénme shíhou huí xuéxiào?",
+    "vi": "Ngày mai mấy giờ bạn về trường?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "会",
+  "pinyin": "huì",
+  "meaning_vi": "có thể; có kỹ năng; biết cách",
+  "han_viet": "hội",
+  "part_of_speech": "động từ, danh từ",
+  "radical": "人",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我会说法语。",
+    "pinyin": "Wǒ huì shuōfa yǔ.",
+    "vi": "Tôi biết nói tiếng Pháp.",
+    "source": "Tatoeba #136236 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你会说法语吗？",
+    "pinyin": "Nǐ huì shuōfa yǔ ma?",
+    "vi": "Cậu có biết nói tiếng Pháp không?",
+    "source": "Tatoeba #340476 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "火车",
+  "pinyin": "huǒchē",
+  "meaning_vi": "tàu hỏa",
+  "han_viet": "hỏa xa",
+  "part_of_speech": "danh từ",
+  "radical": "火",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我正好赶上了最后一班火车。",
+    "pinyin": "Wǒ zhènghǎo gǎnshàng le zuìhòu yì bān huǒchē.",
+    "vi": "Tôi vừa kịp lúc bắt chuyến xe lửa cuối cùng.",
+    "source": "Tatoeba #335240 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "几",
+  "pinyin": "jǐ",
+  "meaning_vi": "bao nhiêu; mấy; một vài",
+  "han_viet": "kỷ",
+  "part_of_speech": "số từ, phó từ",
+  "radical": "几",
+  "stroke_count": 2,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这几条狗，它们灵着呢。",
+    "pinyin": "Zhè jǐ tiáo gǒu, tāmen líng zhene.",
+    "vi": "Mấy con chó này chúng nó khôn lắm.",
+    "source": "Tatoeba #3526175 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "家",
+  "pinyin": "jiā",
+  "meaning_vi": "nhà, gia đình",
+  "han_viet": "gia",
+  "part_of_speech": "danh từ",
+  "radical": "宀",
+  "stroke_count": 10,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我家有四口人。",
+    "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+    "vi": "Nhà tôi có bốn người.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "见",
+  "pinyin": "jiàn",
+  "meaning_vi": "thấy; gặp; dường như",
+  "han_viet": "kiến",
+  "part_of_speech": "động từ",
+  "radical": "见",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "那是一个好意见。",
+    "pinyin": "Nàshì yí gè hǎoyì jiàn.",
+    "vi": "Đấy là một ý kiến hay.",
+    "source": "Tatoeba #3526208 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我来，我见，我征服。",
+    "pinyin": "Wǒ lái, wǒ jiàn, wǒ zhēngfú.",
+    "vi": "Ta đến, ta thấy, ta chinh phục.",
+    "source": "Tatoeba #1877695 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "件",
+  "pinyin": "jiàn",
+  "meaning_vi": "món; thành phần; lượng từ cho sự kiện, đồ vật, quần áo, v.v.",
+  "han_viet": "kiện",
+  "part_of_speech": "lượng từ",
+  "radical": "亻",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这件衣服真漂亮。",
+    "pinyin": "Zhè jiàn yīfu zhēn piàoliang.",
+    "vi": "Bộ đồ này rất đẹp.",
+    "source": "Tatoeba #3537655 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我永远记得那件事。",
+    "pinyin": "Wǒ yǒngyuǎn jìde nà jiàn shì.",
+    "vi": "Tôi nhớ mãi việc ấy.",
+    "source": "Tatoeba #3538047 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "叫",
+  "pinyin": "jiào",
+  "meaning_vi": "kêu; gọi; đặt hàng",
+  "han_viet": "khiếu",
+  "part_of_speech": "động từ, giới từ",
+  "radical": "口",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "叫救护车。",
+    "pinyin": "Jiào jiùhùchē.",
+    "vi": "Gọi cấp cứu đi.",
+    "source": "Tatoeba #333843 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我叫山田。",
+    "pinyin": "Wǒ jiào shāntián.",
+    "vi": "Tôi tên là Yamada.",
+    "source": "Tatoeba #3365894 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "饺子",
+  "pinyin": "jiǎozi",
+  "meaning_vi": "bánh sủi cảo; bánh hấp",
+  "han_viet": "giảo tử",
+  "part_of_speech": "danh từ",
+  "radical": "饣",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "妈妈正在做饺子呢。",
+    "pinyin": "Māma zhèngzài zuò jiǎozi ne.",
+    "vi": "Mẹ đang làm bánh sủi cảo.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我非常喜欢吃饺子。",
+    "pinyin": "Wǒ fēicháng xǐhuan chī jiǎozi.",
+    "vi": "Tôi vô cùng thích ăn bánh sủi cảo.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "家人",
+  "pinyin": "jiārén",
+  "meaning_vi": "thành viên gia đình; (cũ) người hầu",
+  "han_viet": "gia nhân",
+  "part_of_speech": "danh từ, danh từ riêng",
+  "radical": "宀",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "星期天我和家人吃饭。",
+    "pinyin": "Xīngqītiān wǒ hé jiārén chīfàn.",
+    "vi": "Chủ nhật tôi ăn cơm cùng gia đình.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我非常爱我的家人。",
+    "pinyin": "Wǒ fēicháng ài wǒ de jiārén.",
+    "vi": "Tôi vô cùng yêu gia đình mình.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "鸡蛋",
+  "pinyin": "jīdàn",
+  "meaning_vi": "trứng (gà); trứng gà",
+  "han_viet": "kê đản",
+  "part_of_speech": "danh từ",
+  "radical": "鸟",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我早上吃了一个鸡蛋。",
+    "pinyin": "Wǒ zǎoshang chī le yí ge jīdàn.",
+    "vi": "Buổi sáng tôi đã ăn một quả trứng gà.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "超市里的鸡蛋很便宜。",
+    "pinyin": "Chāoshì lǐ de jīdàn hěn piányi.",
+    "vi": "Trứng gà trong siêu thị rất rẻ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "姐姐",
+  "pinyin": "jiějie",
+  "meaning_vi": "chị gái",
+  "han_viet": "thư thư",
+  "part_of_speech": "danh từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "学学你姐姐。",
+    "pinyin": "Xué xué nǐ jiějie.",
+    "vi": "Mày học chị mày đi.",
+    "source": "Tatoeba #349704 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "今年",
+  "pinyin": "jīnnián",
+  "meaning_vi": "năm nay",
+  "han_viet": "kim niên",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "人",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今年我系的学生人数是去年的三倍。",
+    "pinyin": "Jīnnián wǒ xì de xuésheng rénshù shì qùnián de sānbèi.",
+    "vi": "Số học sinh khoa chúng tôi năm nay nhiều gấp 3 năm ngoái.",
+    "source": "Tatoeba #3538009 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "在今年头3个月中，我军消灭敌军五万五。",
+    "pinyin": "Zài jīnnián tóu 3 gè yuèzhōng, wǒ jūn xiāomiè díjūn wǔ wàn wǔ.",
+    "vi": "Trong 3 tháng đầu năm nay, quân ta đã diệt 5 vạn rưởi quân địch.",
+    "source": "Tatoeba #3538012 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "今天",
+  "pinyin": "jīntiān",
+  "meaning_vi": "hôm nay; thời điểm hiện tại; bây giờ",
+  "han_viet": "kim thiên",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "人",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vi": "Hôm nay cực nóng.",
+    "source": "Tatoeba #343752 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "今天有点冷。",
+    "pinyin": "Jīntiān yǒudiǎn lěng.",
+    "vi": "Hôm nay trời hơi lạnh.",
+    "source": "Tatoeba #336045 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "九",
+  "pinyin": "jiǔ",
+  "meaning_vi": "chín; 9",
+  "han_viet": "cửu",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "乙",
+  "stroke_count": 2,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "现在已经九点多了。",
+    "pinyin": "Xiànzài yǐjīng jiǔ diǎn duō le.",
+    "vi": "Bây giờ đã hơn chín giờ rồi.",
+    "source": "Tatoeba #3538007 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "觉得",
+  "pinyin": "juéde",
+  "meaning_vi": "nghĩ rằng ...; cảm thấy rằng ...; cảm thấy (không thoải mái, v.v.)",
+  "han_viet": "giác đắc",
+  "part_of_speech": "động từ",
+  "radical": "见",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他觉得必须报道这件事。",
+    "pinyin": "Tā juéde bìxū bàodào zhè jiàn shì.",
+    "vi": "Ông ta cảm thấy phải báo cáo sự việc này.",
+    "source": "Tatoeba #4948552 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "开",
+  "pinyin": "kāi",
+  "meaning_vi": "mở (ngoại động từ hoặc nội động từ); (tàu thuyền, xe cộ, quân đội, v.v.) bắt đầu",
+  "han_viet": "khai",
+  "part_of_speech": "động từ, lượng từ",
+  "radical": "廾",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "爸爸会开车。",
+    "pinyin": "Bàba huì kāichē.",
+    "vi": "Bố biết lái xe.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "今天书店不开。",
+    "pinyin": "Jīntiān shūdiàn bù kāi.",
+    "vi": "Hôm nay nhà sách không mở cửa.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "开车",
+  "pinyin": "kāichē",
+  "meaning_vi": "lái xe",
+  "han_viet": "khai xa",
+  "part_of_speech": "động từ",
+  "radical": "廾",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "哥哥上午八点开车去公司。",
+    "pinyin": "Gēge shàngwǔ bā diǎn kāichē qù gōngsī.",
+    "vi": "8 giờ sáng anh trai lái xe đi công ty.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你会不会开车？",
+    "pinyin": "Nǐ huì bu huì kāichē?",
+    "vi": "Bạn có biết lái xe không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "看",
+  "pinyin": "kàn",
+  "meaning_vi": "nhìn; xem; đọc",
+  "han_viet": "khán",
+  "part_of_speech": "động từ, trợ từ",
+  "radical": "目",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你看过那部电影吗？",
+    "pinyin": "Nǐ kàn guò nà bù diànyǐng ma?",
+    "vi": "Anh đã xem phim ấy chưa ?",
+    "source": "Tatoeba #3537954 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我每次看这部电影都会哭。",
+    "pinyin": "Wǒ měicì kàn zhè bù diànyǐng dōuhuì kū.",
+    "vi": "Mỗi lần xem bộ phim này tôi đều khóc.",
+    "source": "Tatoeba #4952851 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "看病",
+  "pinyin": "kànbìng",
+  "meaning_vi": "đi khám bệnh; khám bệnh nhân",
+  "han_viet": "khán bệnh",
+  "part_of_speech": "động từ",
+  "radical": "目",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "弟弟生病了，妈妈去医院看病。",
+    "pinyin": "Dìdi shēngbìng le, māma qù yīyuàn kànbìng.",
+    "vi": "Em trai bị ốm rồi, mẹ đi bệnh viện khám bệnh.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "医生正在给小朋友看病。",
+    "pinyin": "Yīshēng zhèngzài gěi xiǎopéngyǒu kànbìng.",
+    "vi": "Bác sĩ đang khám bệnh cho em nhỏ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "看见",
+  "pinyin": "kànjiàn",
+  "meaning_vi": "nhìn thấy; bắt gặp",
+  "han_viet": "khán kiến",
+  "part_of_speech": "động từ",
+  "radical": "目",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我看见了马库斯的房子。",
+    "pinyin": "Wǒ kànjiàn le mǎ kù sī de fángzi.",
+    "vi": "Tôi đã thấy nhà của Marcus.",
+    "source": "Tatoeba #3365861 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "课",
+  "pinyin": "kè",
+  "meaning_vi": "môn học; khoá học; lớp",
+  "han_viet": "khóa",
+  "part_of_speech": "danh từ",
+  "radical": "讠",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我今天上午有汉语课。",
+    "pinyin": "Wǒ jīntiān shàngwǔ yǒu Hànyǔ kè.",
+    "vi": "Sáng nay tôi có tiết tiếng Trung.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "今天我们学习第一课。",
+    "pinyin": "Jīntiān wǒmen xuéxí dì-yī kè.",
+    "vi": "Hôm nay chúng ta học bài thứ nhất.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "可以",
+  "pinyin": "kěyǐ",
+  "meaning_vi": "có thể; được; khả thi",
+  "han_viet": "khả dĩ",
+  "part_of_speech": "động từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你可以走了。",
+    "pinyin": "Nǐ kěyǐ zǒu le.",
+    "vi": "Mày có thể đi.",
+    "source": "Tatoeba #824627 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "周一可以吗？",
+    "pinyin": "Zhōuyī kěyǐ ma?",
+    "vi": "Thứ hai OK không?",
+    "source": "Tatoeba #8765060 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "口",
+  "pinyin": "kǒu",
+  "meaning_vi": "miệng; lượng từ cho những thứ có miệng (người, động vật nuôi, đại bác, giếng, v.v.)",
+  "han_viet": "khẩu",
+  "part_of_speech": "lượng từ, danh từ",
+  "radical": "口",
+  "stroke_count": 3,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我国是一个人口众多，物产丰富的国家。",
+    "pinyin": "Wǒguó shì yígèrén kǒu zhòngduō, wùchǎn fēngfù de guójiā.",
+    "vi": "Nước tôi là một nước đông người nhiều của.",
+    "source": "Tatoeba #3537767 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "块",
+  "pinyin": "kuài",
+  "meaning_vi": "cục; tảng; miếng",
+  "han_viet": "khối",
+  "part_of_speech": "lượng từ",
+  "radical": "土",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个杯子十五块钱。",
+    "pinyin": "Zhège bēizi shíwǔ kuài qián.",
+    "vi": "Cái cốc này 15 tệ.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "苹果六块，包子两块。",
+    "pinyin": "Píngguǒ liù kuài, bāozi liǎng kuài.",
+    "vi": "Táo 6 tệ, bánh bao 2 tệ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "来",
+  "pinyin": "lái",
+  "meaning_vi": "đến; (dùng thay cho động từ cụ thể hơn)",
+  "han_viet": "lai",
+  "part_of_speech": "động từ, từ chỉ phương vị",
+  "radical": "木",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "来杯咖啡吗？",
+    "pinyin": "Lái bēi kāfēi ma?",
+    "vi": "Anh dùng thêm một ly cà phê nhé?",
+    "source": "Tatoeba #8696299 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "没一个人来过。",
+    "pinyin": "Méi yígèrén lái guò.",
+    "vi": "Chẳng ai đến cả.",
+    "source": "Tatoeba #3538064 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "老师",
+  "pinyin": "lǎoshī",
+  "meaning_vi": "giáo viên, thầy cô",
+  "han_viet": "lão sư",
+  "part_of_speech": "danh từ",
+  "radical": "老",
+  "stroke_count": null,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "老师好！",
+    "pinyin": "Lǎoshī hǎo!",
+    "vi": "Em chào thầy/cô!",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "了",
+  "pinyin": "le",
+  "meaning_vi": "(trợ từ chỉ hành động đã hoàn thành)",
+  "han_viet": "liễu",
+  "part_of_speech": "trợ từ ngữ khí, trợ từ",
+  "radical": "亅",
+  "stroke_count": 2,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "雪化了。",
+    "pinyin": "Xuě huà le.",
+    "vi": "Tuyết tan rồi.",
+    "source": "Tatoeba #1409378 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "谢幕了。",
+    "pinyin": "Xièmù le.",
+    "vi": "Tạ ơn.",
+    "source": "Tatoeba #1411569 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "冷",
+  "pinyin": "lěng",
+  "meaning_vi": "lạnh",
+  "han_viet": "lãnh",
+  "part_of_speech": "tính từ",
+  "radical": "冫",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天有点冷。",
+    "pinyin": "Jīntiān yǒudiǎn lěng.",
+    "vi": "Hôm nay trời hơi lạnh.",
+    "source": "Tatoeba #336045 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "今晚天气会变冷。",
+    "pinyin": "Jīnwǎn tiānqì huì biàn lěng.",
+    "vi": "Tối nay trời sẽ trở lạnh.",
+    "source": "Tatoeba #8969845 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "里",
+  "pinyin": "lǐ",
+  "meaning_vi": "lót; bên trong; phía trong",
+  "han_viet": "lý",
+  "part_of_speech": "từ chỉ phương vị, lượng từ",
+  "radical": "里",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我以前在山里。",
+    "pinyin": "Wǒ yǐqián zài shān lǐ.",
+    "vi": "Tôi từ trên núi xuống.",
+    "source": "Tatoeba #15 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他仍然还在教室里学习。",
+    "pinyin": "Tā réngrán hái zàijiào shì lǐ xuéxí.",
+    "vi": "Anh ấy vẫn còn đang học bài ở lớp.",
+    "source": "Tatoeba #3538033 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "两",
+  "pinyin": "liǎng",
+  "meaning_vi": "hai; cả hai; một vài",
+  "han_viet": "lưỡng",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "一",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我只写了两行。",
+    "pinyin": "Wǒ zhī xiě le liǎng xíng.",
+    "vi": "Tôi viết có hai dòng thôi.",
+    "source": "Tatoeba #3538041 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "把那两本书拿出来！",
+    "pinyin": "Bǎ nà liǎng běn shū náchū lái!",
+    "vi": "Lấy hai quyển sách ấy ra!",
+    "source": "Tatoeba #3537947 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "零",
+  "pinyin": "líng",
+  "meaning_vi": "không; số không; ký hiệu không",
+  "han_viet": "linh",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "雨",
+  "stroke_count": 13,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "现在九点零五分。",
+    "pinyin": "Xiànzài jiǔ diǎn líng wǔ fēn.",
+    "vi": "Bây giờ là 9 giờ 05 phút.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这件衣服二百零八元。",
+    "pinyin": "Zhè jiàn yīfu èrbǎi líng bā yuán.",
+    "vi": "Chiếc áo này 208 tệ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "六",
+  "pinyin": "liù",
+  "meaning_vi": "sáu; 6",
+  "han_viet": "lục",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "八",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他六点回来了。",
+    "pinyin": "Tā liù diǎn huílai le.",
+    "vi": "Anh ta quay trở lại vào lúc 6 giờ.",
+    "source": "Tatoeba #429099 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "吗",
+  "pinyin": "ma",
+  "meaning_vi": "không? (trợ từ nghi vấn)",
+  "han_viet": "ma",
+  "part_of_speech": "trợ từ",
+  "radical": "口",
+  "stroke_count": 6,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你是学生吗？",
+    "pinyin": "Nǐ shì xuésheng ma?",
+    "vi": "Bạn là học sinh phải không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "卖",
+  "pinyin": "mài",
+  "meaning_vi": "bán; phản bội; không tiếc công sức",
+  "han_viet": "mại",
+  "part_of_speech": "động từ",
+  "radical": "十",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "那家商店卖苹果和水果。",
+    "pinyin": "Nà jiā shāngdiàn mài píngguǒ hé shuǐguǒ.",
+    "vi": "Cửa hàng kia bán táo và trái cây.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "书店卖很多中文书。",
+    "pinyin": "Shūdiàn mài hěn duō Zhōngwén shū.",
+    "vi": "Nhà sách bán rất nhiều sách tiếng Trung.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "买",
+  "pinyin": "mǎi",
+  "meaning_vi": "mua; mua sắm",
+  "han_viet": "mãi",
+  "part_of_speech": "động từ",
+  "radical": "大",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你从哪儿买的这些蛋？",
+    "pinyin": "Nǐ cóng nǎr mǎi de zhèxiē dàn?",
+    "vi": "Bạn mua mấy quả trứng này ở đâu thế?",
+    "source": "Tatoeba #12569604 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我买到了一辆新摩托车。",
+    "pinyin": "Wǒ mǎi dàole yí liàng xīn mótuōchē.",
+    "vi": "Tôi mua được một cái mô-tô mới.",
+    "source": "Tatoeba #3537848 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "妈妈",
+  "pinyin": "māma",
+  "meaning_vi": "mẹ",
+  "han_viet": "ma ma",
+  "part_of_speech": "danh từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "妈妈在家。",
+    "pinyin": "Māma zài jiā.",
+    "vi": "Mẹ ở nhà.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "忙",
+  "pinyin": "máng",
+  "meaning_vi": "bận; vội vã; vội vàng",
+  "han_viet": "mang",
+  "part_of_speech": "động từ, tính từ",
+  "radical": "忄",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你忙，我自己干也行。",
+    "pinyin": "Nǐ máng, wǒ zìjǐ gān yě xíng.",
+    "vi": "Anh bận, tôi tự mình làm lấy cũng được.",
+    "source": "Tatoeba #3526191 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "猫",
+  "pinyin": "māo",
+  "meaning_vi": "mèo; (phương ngữ) trốn; (từ mượn) (thông tục) modem",
+  "han_viet": "miêu",
+  "part_of_speech": "danh từ, động từ",
+  "radical": "犭",
+  "stroke_count": 12,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "椅子下边有一只小猫。",
+    "pinyin": "Yǐzi xiàbian yǒu yì zhī xiǎo māo.",
+    "vi": "Dưới ghế có một con mèo nhỏ.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "妹妹很喜欢猫。",
+    "pinyin": "Mèimei hěn xǐhuan māo.",
+    "vi": "Em gái rất thích mèo.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "没关系",
+  "pinyin": "méiguānxi",
+  "meaning_vi": "không sao đâu",
+  "han_viet": "một quan hệ",
+  "part_of_speech": "động từ",
+  "radical": "氵",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "对不起！——没关系。",
+    "pinyin": "Duìbuqǐ! — Méiguānxi.",
+    "vi": "Xin lỗi! — Không sao đâu.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "今天不来也没关系。",
+    "pinyin": "Jīntiān bù lái yě méiguānxi.",
+    "vi": "Hôm nay không đến cũng không sao đâu.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "妹妹",
+  "pinyin": "mèimei",
+  "meaning_vi": "em gái; phụ nữ trẻ",
+  "han_viet": "muội muội",
+  "part_of_speech": "danh từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我有一个妹妹，她十岁。",
+    "pinyin": "Wǒ yǒu yí ge mèimei, tā shí suì.",
+    "vi": "Tôi có một em gái, em ấy 10 tuổi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我妹妹非常喜欢唱歌。",
+    "pinyin": "Wǒ mèimei fēicháng xǐhuan chànggē.",
+    "vi": "Em gái tôi vô cùng thích hát.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "没事",
+  "pinyin": "méishì",
+  "meaning_vi": "không quan trọng; không có gì; đừng bận tâm",
+  "han_viet": "một sự",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "下午我没事，我们去书店吧。",
+    "pinyin": "Xiàwǔ wǒ méishì, wǒmen qù shūdiàn ba.",
+    "vi": "Buổi chiều tôi không bận gì, chúng ta đi nhà sách nhé.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "没事，不要对不起。",
+    "pinyin": "Méishì, búyào duìbuqǐ.",
+    "vi": "Không có gì đâu, đừng xin lỗi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "没有",
+  "pinyin": "méiyǒu",
+  "meaning_vi": "không có; không tồn tại; chưa",
+  "han_viet": "một hữu",
+  "part_of_speech": "động từ, phó từ",
+  "radical": "氵",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他没有白死。",
+    "pinyin": "Tā méiyǒu bái sǐ.",
+    "vi": "Ông ấy không ra đi vô ích.",
+    "source": "Tatoeba #3710646 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我还没有洗头。",
+    "pinyin": "Wǒ hái méiyǒu xǐtóu.",
+    "vi": "Tôi chưa gội đầu.",
+    "source": "Tatoeba #1516097 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "们",
+  "pinyin": "men",
+  "meaning_vi": "dùng để chỉ số nhiều cho đại từ và danh từ chỉ người",
+  "han_viet": "môn",
+  "part_of_speech": null,
+  "radical": "亻",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "罪犯们密谋抢劫银行。",
+    "pinyin": "Zuìfàn men mìmóu qiǎngjié yínháng.",
+    "vi": "Bọn tội phạm đang âm mưu cướp ngân hàng.",
+    "source": "Tatoeba #4920144 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我们再进一步说明一下，便于同志们了解。",
+    "pinyin": "Wǒmen zài jìnyíbù shuōmíng yíxià, biànyú tóngzhì men liǎojiě.",
+    "vi": "Chúng tôi xin trình bày thêm để các đồng chí rõ.",
+    "source": "Tatoeba #3541774 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "面包",
+  "pinyin": "miànbāo",
+  "meaning_vi": "bánh mì",
+  "han_viet": "diện bao",
+  "part_of_speech": "danh từ",
+  "radical": "面",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "早饭我吃面包，喝牛奶。",
+    "pinyin": "Zǎofàn wǒ chī miànbāo, hē niúnǎi.",
+    "vi": "Bữa sáng tôi ăn bánh mì, uống sữa.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这个店的面包很好吃。",
+    "pinyin": "Zhège diàn de miànbāo hěn hǎochī.",
+    "vi": "Bánh mì của tiệm này rất ngon.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "面条儿",
+  "pinyin": "miàntiáor",
+  "meaning_vi": "mì sợi",
+  "han_viet": "diện điều",
+  "part_of_speech": "danh từ",
+  "radical": "面",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "午饭我想吃面条儿。",
+    "pinyin": "Wǔfàn wǒ xiǎng chī miàntiáor.",
+    "vi": "Bữa trưa tôi muốn ăn mì sợi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "爸爸做的面条儿真好吃！",
+    "pinyin": "Bàba zuò de miàntiáor zhēn hǎochī!",
+    "vi": "Mì sợi bố nấu thật ngon!",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "米饭",
+  "pinyin": "mǐfàn",
+  "meaning_vi": "(cơm) đã nấu",
+  "han_viet": "mễ phạn",
+  "part_of_speech": "danh từ",
+  "radical": "米",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "中国人喜欢吃米饭。",
+    "pinyin": "Zhōngguó rén xǐhuan chī mǐfàn.",
+    "vi": "Người Trung Quốc thích ăn cơm.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "请问，我要米饭和菜。",
+    "pinyin": "Qǐngwèn, wǒ yào mǐfàn hé cài.",
+    "vi": "Xin hỏi, tôi gọi cơm và thức ăn.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "明年",
+  "pinyin": "míngnián",
+  "meaning_vi": "năm sau",
+  "han_viet": "minh niên",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "明年我想去中国学习汉语。",
+    "pinyin": "Míngnián wǒ xiǎng qù Zhōngguó xuéxí Hànyǔ.",
+    "vi": "Năm sau tôi muốn sang Trung Quốc học tiếng Trung.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "明年我弟弟上小学。",
+    "pinyin": "Míngnián wǒ dìdi shàng xiǎoxué.",
+    "vi": "Năm sau em trai tôi vào tiểu học.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "明天",
+  "pinyin": "míngtiān",
+  "meaning_vi": "ngày mai",
+  "han_viet": "minh thiên",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "明天我能去你家。",
+    "pinyin": "Míngtiān wǒ néng qù nǐ jiā.",
+    "vi": "Ngày mai tôi đến nhà anh được.",
+    "source": "Tatoeba #3537825 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "明天，我们还来。",
+    "pinyin": "Míngtiān, wǒmen hái lái.",
+    "vi": "Ngày mai, chúng tôi còn đến đây.",
+    "source": "Tatoeba #3538035 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "名字",
+  "pinyin": "míngzi",
+  "meaning_vi": "tên (của người hoặc vật)",
+  "han_viet": "danh tự",
+  "part_of_speech": "danh từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "请问，你叫什么名字？",
+    "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+    "vi": "Xin hỏi, bạn tên là gì?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我不知道他的名字。",
+    "pinyin": "Wǒ bù zhīdào tā de míngzi.",
+    "vi": "Tôi không biết tên của anh ấy.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "那",
+  "pinyin": "nà",
+  "meaning_vi": "(chỉ định) đó; cái; những (phát âm thông tục )",
+  "han_viet": "na",
+  "part_of_speech": "đại từ, liên từ",
+  "radical": "阝",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "她又在说这说那。",
+    "pinyin": "Tā yòu zài shuō zhè shuō nà.",
+    "vi": "Bà ta lại nói này nói nọ.",
+    "source": "Tatoeba #3526197 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "把那两本书拿出来！",
+    "pinyin": "Bǎ nà liǎng běn shū náchū lái!",
+    "vi": "Lấy hai quyển sách ấy ra!",
+    "source": "Tatoeba #3537947 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "哪",
+  "pinyin": "nǎ",
+  "meaning_vi": "như thế nào; cái nào",
+  "han_viet": "na",
+  "part_of_speech": "đại từ, trợ từ ngữ khí",
+  "radical": "口",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "哪间卧室都干净。",
+    "pinyin": "Nǎ jiān wòshì dōu gānjìng.",
+    "vi": "Phòng ngủ nào cũng sạch sẽ.",
+    "source": "Tatoeba #3526265 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "那边",
+  "pinyin": "nàbian",
+  "meaning_vi": "đằng kia; ở đằng đó",
+  "han_viet": "na biên",
+  "part_of_speech": "đại từ",
+  "radical": "阝",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我一个人去那边。",
+    "pinyin": "Wǒ yígèrén qù nàbian.",
+    "vi": "Tôi đi qua đó một mình.",
+    "source": "Tatoeba #405492 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "那个",
+  "pinyin": "nàge5",
+  "meaning_vi": "cái đó; điều đó; cái kia (trái với cái này)",
+  "han_viet": "na cá",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我知道了那个消息。",
+    "pinyin": "Wǒ zhīdàole nàge5 xiāoxi.",
+    "vi": "Tôi được biết tin đó.",
+    "source": "Tatoeba #3537828 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "那个老人非常 亲切。",
+    "pinyin": "Nàge5 lǎorén fēicháng qīnqiè.",
+    "vi": "Ông già đó rất nhiệt tình.",
+    "source": "Tatoeba #810108 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "哪个",
+  "pinyin": "nǎge5",
+  "meaning_vi": "nào; ai",
+  "han_viet": "na cá",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你在哪个学校上学？",
+    "pinyin": "Nǐ zài nǎge5 xuéxiào shàngxué?",
+    "vi": "Anh học ở trường nào?",
+    "source": "Tatoeba #3526179 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你是从哪个国家来的？",
+    "pinyin": "Nǐ shì cóng nǎge5 guójiā lái de?",
+    "vi": "Bạn đến từ nước nào vậy?",
+    "source": "Tatoeba #75 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "那里",
+  "pinyin": "nàli",
+  "meaning_vi": "ở đó; nơi đó; ở đó; nơi đó",
+  "han_viet": "na lý",
+  "part_of_speech": "đại từ",
+  "radical": "阝",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "那里有很多学生。",
+    "pinyin": "Nàlǐ yǒu hěn duō xuésheng.",
+    "vi": "Ở kia có rất nhiều học sinh.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我明年想去那里玩。",
+    "pinyin": "Wǒ míngnián xiǎng qù nàlǐ wán.",
+    "vi": "Năm sau tôi muốn đến nơi đó chơi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "哪里",
+  "pinyin": "nǎlǐ",
+  "meaning_vi": "ở đâu?; một nơi nào đó; bất kỳ nơi nào",
+  "han_viet": "na lý",
+  "part_of_speech": "đại từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我哪里说过那样的话？",
+    "pinyin": "Wǒ nǎlǐ shuō guò nàyàng dehuà?",
+    "vi": "Tôi có nói thế đâu?",
+    "source": "Tatoeba #3538043 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "男",
+  "pinyin": "nán",
+  "meaning_vi": "nam; Nam tước, cấp thấp nhất trong năm cấp bậc quý tộc 五等爵位",
+  "han_viet": "nam",
+  "part_of_speech": "tính từ",
+  "radical": "田",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "那个男同学是我哥哥的朋友。",
+    "pinyin": "Nàge nán tóngxué shì wǒ gēge de péngyou.",
+    "vi": "Bạn học nam kia là bạn của anh trai tôi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "他是男老师，她是女老师。",
+    "pinyin": "Tā shì nán lǎoshī, tā shì nǚ lǎoshī.",
+    "vi": "Thầy ấy là thầy giáo nam, cô ấy là cô giáo nữ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "男朋友",
+  "pinyin": "nánpéngyou",
+  "meaning_vi": "bạn trai",
+  "han_viet": "nam bằng hữu",
+  "part_of_speech": "danh từ",
+  "radical": "田",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你男朋友真帅！",
+    "pinyin": "Nǐ nánpéngyou zhēn shuài!",
+    "vi": "Bạn trai của bạn đẹp trai quá!",
+    "source": "Tatoeba #3537648 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你的男朋友是谁？",
+    "pinyin": "Nǐ de nánpéngyou shì shéi?",
+    "vi": "Bạn trai của bạn là ai?",
+    "source": "Tatoeba #8934368 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "那儿",
+  "pinyin": "nàr",
+  "meaning_vi": "ở đó",
+  "han_viet": "na",
+  "part_of_speech": "đại từ, liên từ",
+  "radical": "阝",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "书店在那儿。",
+    "pinyin": "Shūdiàn zài nàr.",
+    "vi": "Nhà sách ở đằng kia.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你去那儿买什么？",
+    "pinyin": "Nǐ qù nàr mǎi shénme?",
+    "vi": "Bạn đến đằng kia mua gì thế?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "哪儿",
+  "pinyin": "nǎr",
+  "meaning_vi": "ở đâu?; bất cứ đâu; nơi nào đó",
+  "han_viet": "na",
+  "part_of_speech": "đại từ, trợ từ ngữ khí",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "您可以随便去哪儿。",
+    "pinyin": "Nín kěyǐ suíbiàn qù nǎr.",
+    "vi": "Bạn có thể tùy ý đi bất cứ đâu.",
+    "source": "Tatoeba #469416 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你可以随便去哪儿。",
+    "pinyin": "Nǐ kěyǐ suíbiàn qù nǎr.",
+    "vi": "Bạn có thể tùy ý đi bất cứ đâu.",
+    "source": "Tatoeba #469417 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "那些",
+  "pinyin": "nàxiē",
+  "meaning_vi": "những cái đó",
+  "han_viet": "na ta",
+  "part_of_speech": "đại từ",
+  "radical": "阝",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "那些书都是我的。",
+    "pinyin": "Nàxiē shū dōu shì wǒ de.",
+    "vi": "Những quyển sách kia đều là của tôi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "那些衣服很漂亮。",
+    "pinyin": "Nàxiē yīfu hěn piàoliang.",
+    "vi": "Những bộ quần áo kia rất đẹp.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "哪些",
+  "pinyin": "nǎxiē",
+  "meaning_vi": "những cái nào?; ai?; gì?",
+  "han_viet": "na ta",
+  "part_of_speech": "đại từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "哪些苹果好吃？",
+    "pinyin": "Nǎxiē píngguǒ hǎochī?",
+    "vi": "Những quả táo nào ngon?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你喜欢哪些中国菜？",
+    "pinyin": "Nǐ xǐhuan nǎxiē Zhōngguó cài?",
+    "vi": "Bạn thích những món Trung Quốc nào?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "呢",
+  "pinyin": "ne",
+  "meaning_vi": "trợ từ chỉ rằng câu hỏi được hỏi trước đó áp dụng cho từ đứng trước (\"Còn ...?\", \"Và ...?\")",
+  "han_viet": "ni",
+  "part_of_speech": "trợ từ ngữ khí",
+  "radical": "口",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你呢？",
+    "pinyin": "Nǐ ne?",
+    "vi": "Bạn thì sao?",
+    "source": "Tatoeba #691992 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "能",
+  "pinyin": "néng",
+  "meaning_vi": "có thể; có khả năng; có khả năng sẽ",
+  "han_viet": "năng",
+  "part_of_speech": "động từ",
+  "radical": "⺼",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "明天我能去你家。",
+    "pinyin": "Míngtiān wǒ néng qù nǐ jiā.",
+    "vi": "Ngày mai tôi đến nhà anh được.",
+    "source": "Tatoeba #3537825 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我想你能理解的。",
+    "pinyin": "Wǒ xiǎng nǐ néng lǐjiě de.",
+    "vi": "Tôi nghĩ anh có thể hiểu.",
+    "source": "Tatoeba #3710648 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "你",
+  "pinyin": "nǐ",
+  "meaning_vi": "bạn, anh, chị (ngôi thứ hai)",
+  "han_viet": "nễ",
+  "part_of_speech": "đại từ",
+  "radical": "亻",
+  "stroke_count": 7,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你好！",
+    "pinyin": "Nǐ hǎo!",
+    "vi": "Xin chào!",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "你好",
+  "pinyin": "nǐhǎo",
+  "meaning_vi": "xin chào; chào",
+  "han_viet": "nễ hảo",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你好，请问你是老师吗？",
+    "pinyin": "Nǐ hǎo, qǐngwèn nǐ shì lǎoshī ma?",
+    "vi": "Xin chào, xin hỏi bạn có phải giáo viên không?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你好，认识你很高兴！",
+    "pinyin": "Nǐ hǎo, rènshi nǐ hěn gāoxìng!",
+    "vi": "Xin chào, rất vui được làm quen với bạn!",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "年",
+  "pinyin": "nián",
+  "meaning_vi": "năm; ngũ cốc; mùa thu hoạch (cũ)",
+  "han_viet": "niên",
+  "part_of_speech": "từ chỉ thời gian, danh từ",
+  "radical": "干",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我进大学已经两年半了。",
+    "pinyin": "Wǒ jìn dàxué yǐjīng liǎng nián bàn le.",
+    "vi": "Tôi vào đại học đã được hai năm rưỡi.",
+    "source": "Tatoeba #3538018 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "学生人数一年比一年增加。",
+    "pinyin": "Xuésheng rénshù yì nián bǐ yì nián zēngjiā.",
+    "vi": "Số học sinh mỗi năm một tăng.",
+    "source": "Tatoeba #3537968 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "你们",
+  "pinyin": "nǐmen",
+  "meaning_vi": "các bạn (số nhiều)",
+  "han_viet": "nễ môn",
+  "part_of_speech": "đại từ",
+  "radical": "亻",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们努力向你们学习。",
+    "pinyin": "Wǒmen nǔlì xiàng nǐmen xuéxí.",
+    "vi": "Chúng tôi cố gắng học tập các đồng chí.",
+    "source": "Tatoeba #3541770 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "爱你们的同学！爱你们的父母！爱你们的国家！",
+    "pinyin": "Ài nǐmen de tóngxué! ài nǐmen de fùmǔ! ài nǐmen de guójiā!",
+    "vi": "Yêu bạn bè, yêu cha mẹ, yêu tổ quốc.",
+    "source": "Tatoeba #402715 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "您",
+  "pinyin": "nín",
+  "meaning_vi": "bạn (kính trọng, trái với thân mật 你)",
+  "han_viet": "nâm",
+  "part_of_speech": "đại từ",
+  "radical": "心",
+  "stroke_count": 11,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "您要赶快些。",
+    "pinyin": "Nín yào gǎnkuài xiē.",
+    "vi": "Bạn phải nhanh lên.",
+    "source": "Tatoeba #7768202 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "您可以随便去哪儿。",
+    "pinyin": "Nín kěyǐ suíbiàn qù nǎr.",
+    "vi": "Bạn có thể tùy ý đi bất cứ đâu.",
+    "source": "Tatoeba #469416 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "牛奶",
+  "pinyin": "niúnǎi",
+  "meaning_vi": "sữa bò",
+  "han_viet": "ngưu nãi",
+  "part_of_speech": "danh từ",
+  "radical": "牛",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我早上喝一杯牛奶。",
+    "pinyin": "Wǒ zǎoshang hē yì bēi niúnǎi.",
+    "vi": "Buổi sáng tôi uống một cốc sữa bò.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "孩子都很喜欢喝牛奶。",
+    "pinyin": "Háizi dōu hěn xǐhuan hē niúnǎi.",
+    "vi": "Trẻ con đều rất thích uống sữa bò.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "女",
+  "pinyin": "nǚ",
+  "meaning_vi": "nữ; phụ nữ; con gái",
+  "han_viet": "nữ",
+  "part_of_speech": "tính từ",
+  "radical": "女",
+  "stroke_count": 3,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "那个女医生是我妈妈。",
+    "pinyin": "Nàge nǚ yīshēng shì wǒ māma.",
+    "vi": "Nữ bác sĩ kia là mẹ tôi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我们学校有很多女学生。",
+    "pinyin": "Wǒmen xuéxiào yǒu hěn duō nǚ xuésheng.",
+    "vi": "Trường chúng tôi có rất nhiều nữ sinh.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "女儿",
+  "pinyin": "nǚ'ér",
+  "meaning_vi": "con gái",
+  "han_viet": "nữ nhi",
+  "part_of_speech": "danh từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "为女儿婚事，很伤脑筋。",
+    "pinyin": "Wèi nǚ'ér hūnshì, hěn shāngnǎojīn.",
+    "vi": "Vì chuyện hôn sự của con gái mà rất đau đầu.",
+    "source": "Tatoeba #3709303 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "女朋友",
+  "pinyin": "nǚpéngyou",
+  "meaning_vi": "bạn gái",
+  "han_viet": "nữ bằng hữu",
+  "part_of_speech": "danh từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "她是我哥哥的女朋友。",
+    "pinyin": "Tā shì wǒ gēge de nǚpéngyou.",
+    "vi": "Cô ấy là bạn gái của anh trai tôi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我和女朋友去看电影。",
+    "pinyin": "Wǒ hé nǚpéngyou qù kàn diànyǐng.",
+    "vi": "Tôi đi xem phim cùng bạn gái.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "女士",
+  "pinyin": "nǚshì",
+  "meaning_vi": "quý bà; phu nhân; cô",
+  "han_viet": "nữ sĩ",
+  "part_of_speech": "danh từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "您好，女士，请问您要什么？",
+    "pinyin": "Nín hǎo, nǚshì, qǐngwèn nín yào shénme?",
+    "vi": "Chào quý bà, xin hỏi bà muốn dùng gì?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "那边那个女士是医生。",
+    "pinyin": "Nàbiān nàge nǚshì shì yīshēng.",
+    "vi": "Người phụ nữ đằng kia là bác sĩ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "朋友",
+  "pinyin": "péngyou",
+  "meaning_vi": "bạn bè",
+  "han_viet": "bằng hữu",
+  "part_of_speech": "danh từ",
+  "radical": "月",
+  "stroke_count": null,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他是我的好朋友。",
+    "pinyin": "Tā shì wǒ de hǎo péngyou.",
+    "vi": "Cậu ấy là bạn thân của tôi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "便宜",
+  "pinyin": "piányi",
+  "meaning_vi": "rẻ; không đắt; lợi ích nhỏ",
+  "han_viet": "tiện nghi",
+  "part_of_speech": "tính từ, động từ",
+  "radical": "亻",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这种布既便宜又结实。",
+    "pinyin": "Zhèzhǒng bù jì piányi yòu jiēshi.",
+    "vi": "Thứ vải này đã rẽ lại bền.",
+    "source": "Tatoeba #3538027 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "漂亮",
+  "pinyin": "piàoliang",
+  "meaning_vi": "xinh đẹp; đẹp",
+  "han_viet": "phiêu lượng",
+  "part_of_speech": "tính từ",
+  "radical": "氵",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这件衣服真漂亮。",
+    "pinyin": "Zhè jiàn yīfu zhēn piàoliang.",
+    "vi": "Bộ đồ này rất đẹp.",
+    "source": "Tatoeba #3537655 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "这里你可以看到漂亮的颜色组合。",
+    "pinyin": "Zhèlǐ nǐ kěyǐ kàndào piàoliang de yánsè zǔhé.",
+    "vi": "Bạn có thể thấy một tổ hợp màu rất đẹp ở đây.",
+    "source": "Tatoeba #804919 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "苹果",
+  "pinyin": "píngguǒ",
+  "meaning_vi": "quả táo",
+  "han_viet": "bình quả",
+  "part_of_speech": "danh từ",
+  "radical": "艹",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "桌子上有很多苹果。",
+    "pinyin": "Zhuōzi shàng yǒu hěn duō píngguǒ.",
+    "vi": "Trên bàn có rất nhiều táo.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这些苹果十块钱。",
+    "pinyin": "Zhèxiē píngguǒ shí kuài qián.",
+    "vi": "Chỗ táo này 10 tệ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "七",
+  "pinyin": "qī",
+  "meaning_vi": "bảy; 7",
+  "han_viet": "thất",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "一",
+  "stroke_count": 2,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我早上七点起床。",
+    "pinyin": "Wǒ zǎoshang qī diǎn qǐchuáng.",
+    "vi": "Tôi thức dậy lúc 7 giờ sáng.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "今天七月七号。",
+    "pinyin": "Jīntiān qī yuè qī hào.",
+    "vi": "Hôm nay là ngày 7 tháng 7.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "前",
+  "pinyin": "qián",
+  "meaning_vi": "trước; phía trước; tiến lên",
+  "han_viet": "tiền",
+  "part_of_speech": "từ chỉ phương vị, động từ",
+  "radical": "刂",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "她进屋前擦了鞋。",
+    "pinyin": "Tā jìn wū qián cā le xié.",
+    "vi": "Trước khi vào nhà, cô ấy đã cọ giày của mình cho sạch.",
+    "source": "Tatoeba #792898 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "历览前贤国与家，成由勤俭破由奢。",
+    "pinyin": "Lì lǎn qián xián guó yǔ jiā, chéng yóu qínjiǎn pò yóu shē.",
+    "vi": "Xem xét các bậc tiền bối trong nước và gia đình, thành công là nhờ chăm chỉ và tiết kiệm, còn thất bại là do xa hoa và lãng phí.",
+    "source": "Tatoeba #12705155 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "钱",
+  "pinyin": "qián",
+  "meaning_vi": "tiền xu; tiền; đơn vị trọng lượng, một phần mười của một lạng 两",
+  "han_viet": "tiền",
+  "part_of_speech": "danh từ, danh từ riêng",
+  "radical": "钅",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我不要钱。",
+    "pinyin": "Wǒ búyào qián.",
+    "vi": "Tôi không cần tiền.",
+    "source": "Tatoeba #784401 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "汤姆把他的所有钱都给了玛丽。",
+    "pinyin": "Tāngmǔ bǎ tā de suǒyǒu qián dōu gěi le mǎlì.",
+    "vi": "Tom đưa cho Mary toàn bộ số tiền mà ông ấy có.",
+    "source": "Tatoeba #1865147 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "千",
+  "pinyin": "qiān",
+  "meaning_vi": "một nghìn",
+  "han_viet": "thiên",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "十",
+  "stroke_count": 3,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "有成千的人来参加今天的集会。",
+    "pinyin": "Yǒuchéng qiān de rén lái cānjiā jīntiān de jíhuì.",
+    "vi": "Hàng nghìn người đến dự cuộc mít tinh hôm nay.",
+    "source": "Tatoeba #3538004 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "起床",
+  "pinyin": "qǐchuáng",
+  "meaning_vi": "thức dậy; ngủ dậy",
+  "han_viet": "khởi sàng",
+  "part_of_speech": "động từ",
+  "radical": "走",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我每天6点起床。",
+    "pinyin": "Wǒ měitiān 6 diǎn qǐchuáng.",
+    "vi": "Hàng ngày sáu giờ tôi dậy.",
+    "source": "Tatoeba #3538000 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "才4点钟他就起床了。",
+    "pinyin": "Cái 4 diǎnzhōng tā jiù qǐchuáng le.",
+    "vi": "Vừa mới 4 giờ mà anh ấy đã dậy.",
+    "source": "Tatoeba #3538051 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "请",
+  "pinyin": "qǐng",
+  "meaning_vi": "mời; mời mọc; xin (làm gì đó)",
+  "han_viet": "thỉnh",
+  "part_of_speech": "động từ",
+  "radical": "讠",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "请你给我一杯水。",
+    "pinyin": "Qǐng nǐ gěi wǒ yì bēi shuǐ.",
+    "vi": "Làm ơn cho tôi một cốc nước.",
+    "source": "Tatoeba #334646 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我很抱歉用这种方式把你请来。",
+    "pinyin": "Wǒ hěn bàoqiàn yòng zhèzhǒng fāngshì bǎ nǐ qǐng lái.",
+    "vi": "Tôi xin lỗi vì đã dùng cách này để đưa anh đến.",
+    "source": "Tatoeba #4297294 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "请问",
+  "pinyin": "qǐngwèn",
+  "meaning_vi": "xin lỗi, cho tôi hỏi...?",
+  "han_viet": "thỉnh vấn",
+  "part_of_speech": "động từ",
+  "radical": "讠",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "请问，医院在哪儿？",
+    "pinyin": "Qǐngwèn, yīyuàn zài nǎr?",
+    "vi": "Xin hỏi, bệnh viện ở đâu vậy?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "请问，您叫什么名字？",
+    "pinyin": "Qǐngwèn, nín jiào shénme míngzi?",
+    "vi": "Xin hỏi, ngài tên là gì ạ?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "去",
+  "pinyin": "qù",
+  "meaning_vi": "đi; đi đến (một nơi); (về thời gian, v.v.) trước",
+  "han_viet": "khứ",
+  "part_of_speech": "động từ",
+  "radical": "厶",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们很想去。",
+    "pinyin": "Wǒmen hěn xiǎng qù.",
+    "vi": "Chúng tôi rất muốn đi.",
+    "source": "Tatoeba #3537865 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我得去医院。",
+    "pinyin": "Wǒ děi qù yīyuàn.",
+    "vi": "Tôi phải đi bệnh viện.",
+    "source": "Tatoeba #5842654 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "去年",
+  "pinyin": "qùnián",
+  "meaning_vi": "năm ngoái",
+  "han_viet": "khứ niên",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "厶",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今年我系的学生人数是去年的三倍。",
+    "pinyin": "Jīnnián wǒ xì de xuésheng rénshù shì qùnián de sānbèi.",
+    "vi": "Số học sinh khoa chúng tôi năm nay nhiều gấp 3 năm ngoái.",
+    "source": "Tatoeba #3538009 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "热",
+  "pinyin": "rè",
+  "meaning_vi": "hâm nóng; làm nóng; nóng (thời tiết)",
+  "han_viet": "nhiệt",
+  "part_of_speech": "tính từ, danh từ",
+  "radical": "灬",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天很热。",
+    "pinyin": "Jīntiān hěn rè.",
+    "vi": "Hôm nay cực nóng.",
+    "source": "Tatoeba #343752 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "“今天够热的” – “可不是, 比昨天热多了”",
+    "pinyin": "\" jīntiān gòu rè de \" – \" kěbúshì, bǐ zuótiān rè duō le \"",
+    "vi": "“Hôm nay nóng thật đấy” – “Chuẩn lun, nóng hơn hôm qua nhiều”",
+    "source": "Tatoeba #3709338 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "人",
+  "pinyin": "rén",
+  "meaning_vi": "người",
+  "han_viet": "nhân",
+  "part_of_speech": "danh từ",
+  "radical": "人",
+  "stroke_count": 2,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他是越南人。",
+    "pinyin": "Tā shì Yuènán rén.",
+    "vi": "Anh ấy là người Việt Nam.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "认识",
+  "pinyin": "rènshi",
+  "meaning_vi": "biết; nhận ra; quen thuộc",
+  "han_viet": "nhận thức",
+  "part_of_speech": "động từ, danh từ",
+  "radical": "讠",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你认识他吗?",
+    "pinyin": "Nǐ rènshi tā ma?",
+    "vi": "Mày có biết nó không?",
+    "source": "Tatoeba #431556 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我不认识那个人。",
+    "pinyin": "Wǒ bú rènshi nàgerén.",
+    "vi": "Tôi không quen người ấy.",
+    "source": "Tatoeba #3526199 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "日",
+  "pinyin": "rì",
+  "meaning_vi": "mặt trời; ngày; ngày, ngày trong tháng",
+  "han_viet": "nhật",
+  "part_of_speech": "từ chỉ thời gian, tính từ",
+  "radical": "日",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天是十月一日。",
+    "pinyin": "Jīntiān shì shí yuè yī rì.",
+    "vi": "Hôm nay là ngày 1 tháng 10.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "星期日我不工作。",
+    "pinyin": "Xīngqīrì wǒ bù gōngzuò.",
+    "vi": "Chủ nhật tôi không làm việc.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "三",
+  "pinyin": "sān",
+  "meaning_vi": "số ba",
+  "han_viet": "tam",
+  "part_of_speech": "số từ",
+  "radical": "一",
+  "stroke_count": 3,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我有三本书。",
+    "pinyin": "Wǒ yǒu sān běn shū.",
+    "vi": "Tôi có ba quyển sách.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "上",
+  "pinyin": "shàng",
+  "meaning_vi": "đầu tiên (của nhiều phần); leo; lên; đi lên",
+  "han_viet": "thượng",
+  "part_of_speech": "từ chỉ phương vị, động từ",
+  "radical": "一",
+  "stroke_count": 3,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我是在日本上的中学。",
+    "pinyin": "Wǒ shì zài rìběn shàng de zhōngxué.",
+    "vi": "Tôi đã học trung học tại Nhật Bản.",
+    "source": "Tatoeba #2737437 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他在工作上遇到了麻烦。",
+    "pinyin": "Tā zài gōngzuò shàng yùdào le máfan.",
+    "vi": "Nó gặp phải phiền toái khi làm việc.",
+    "source": "Tatoeba #3537642 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "上班",
+  "pinyin": "shàngbān",
+  "meaning_vi": "đi làm; đi trực; bắt đầu làm việc",
+  "han_viet": "thượng ban",
+  "part_of_speech": "động từ",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "爸爸早上八点去上班。",
+    "pinyin": "Bàba zǎoshang bā diǎn qù shàngbān.",
+    "vi": "8 giờ sáng bố đi làm.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "妈妈在医院上班。",
+    "pinyin": "Māma zài yīyuàn shàngbān.",
+    "vi": "Mẹ làm việc ở bệnh viện.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "商店",
+  "pinyin": "shāngdiàn",
+  "meaning_vi": "cửa hàng; tiệm",
+  "han_viet": "thương điếm",
+  "part_of_speech": "danh từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这家商店卖衣服。",
+    "pinyin": "Zhè jiā shāngdiàn mài yīfu.",
+    "vi": "Cửa hàng này bán quần áo.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "下午我去商店买杯子。",
+    "pinyin": "Xiàwǔ wǒ qù shāngdiàn mǎi bēizi.",
+    "vi": "Buổi chiều tôi đi cửa hàng mua cốc.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "上课",
+  "pinyin": "shàngkè",
+  "meaning_vi": "đi học; tham dự lớp; học hoặc dạy một lớp",
+  "han_viet": "thượng khóa",
+  "part_of_speech": "động từ",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "上午八点半上课。",
+    "pinyin": "Shàngwǔ bā diǎn bàn shàngkè.",
+    "vi": "8 giờ rưỡi sáng vào học.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "老师正在上课呢。",
+    "pinyin": "Lǎoshī zhèngzài shàngkè ne.",
+    "vi": "Thầy giáo đang giảng bài.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "上午",
+  "pinyin": "shàngwǔ",
+  "meaning_vi": "buổi sáng",
+  "han_viet": "thượng ngọ",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天上午我在家学习。",
+    "pinyin": "Jīntiān shàngwǔ wǒ zài jiā xuéxí.",
+    "vi": "Sáng nay tôi học bài ở nhà.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "明天上午你有时间吗？",
+    "pinyin": "Míngtiān shàngwǔ nǐ yǒu shíjiān ma?",
+    "vi": "Sáng mai bạn có thời gian không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "上学",
+  "pinyin": "shàngxué",
+  "meaning_vi": "đi học; theo học",
+  "han_viet": "thượng học",
+  "part_of_speech": "động từ",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你在哪个学校上学？",
+    "pinyin": "Nǐ zài nǎge5 xuéxiào shàngxué?",
+    "vi": "Anh học ở trường nào?",
+    "source": "Tatoeba #3526179 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "少",
+  "pinyin": "shǎo",
+  "meaning_vi": "ít; hơn; thiếu",
+  "han_viet": "thiểu",
+  "part_of_speech": "tính từ, động từ",
+  "radical": "小",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "大家事先要搞好调查研究，把方案设计得周密些，以便少走弯路。",
+    "pinyin": "Dàjiā shìxiān yào gǎohǎo diàochá yánjiū, bǎ fāng'àn shèjì de zhōumì xiē, yǐbiàn shǎo zǒuwānlù.",
+    "vi": "Mọi người trước tiên phải điều tra nghiên cứu kỹ đi, thiết kế phương án cẩn thận một chút, để bớt phải đi đường vòng.",
+    "source": "Tatoeba #3709308 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "谁",
+  "pinyin": "shéi",
+  "meaning_vi": "ai; cũng đọc là",
+  "han_viet": "thùy",
+  "part_of_speech": "đại từ",
+  "radical": "讠",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你家里都有谁？",
+    "pinyin": "Nǐ jiālǐ dōu yǒu shéi?",
+    "vi": "Nhà anh có những ai?",
+    "source": "Tatoeba #3537983 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我正在跟谁讲话？",
+    "pinyin": "Wǒ zhèngzài gēn shéi jiǎnghuà?",
+    "vi": "Tôi đang nói chuyện với ai đây?",
+    "source": "Tatoeba #353485 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "生病",
+  "pinyin": "shēngbìng",
+  "meaning_vi": "bị ốm",
+  "han_viet": "sinh bệnh",
+  "part_of_speech": "động từ",
+  "radical": "生",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他生病了，不能去上学。",
+    "pinyin": "Tā shēngbìng le, bù néng qù shàngxué.",
+    "vi": "Cậu ấy bị ốm rồi, không thể đi học.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "天气很冷，不要生病了。",
+    "pinyin": "Tiānqì hěn lěng, búyào shēngbìng le.",
+    "vi": "Trời rất lạnh, đừng để bị ốm nhé.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "什么",
+  "pinyin": "shénme",
+  "meaning_vi": "gì?; điều gì đó; bất kỳ điều gì",
+  "han_viet": "thập ma",
+  "part_of_speech": "đại từ",
+  "radical": "亻",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你中午想吃什么？",
+    "pinyin": "Nǐ zhōngwǔ xiǎng chī shénme?",
+    "vi": "Buổi trưa bạn muốn ăn gì?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这是什么书？",
+    "pinyin": "Zhè shì shénme shū?",
+    "vi": "Đây là sách gì?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "十",
+  "pinyin": "shí",
+  "meaning_vi": "mười; 10",
+  "han_viet": "thập",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "十",
+  "stroke_count": 2,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "五乘二等于十。",
+    "pinyin": "Wǔ chéng èrděng yú shí.",
+    "vi": "Năm nhân hai bằng mười.",
+    "source": "Tatoeba #4289997 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "事",
+  "pinyin": "shì",
+  "meaning_vi": "sự việc; điều; mục",
+  "han_viet": "sự",
+  "part_of_speech": "danh từ",
+  "radical": "亅",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "不关我的事。",
+    "pinyin": "Bù guān wǒ de shì.",
+    "vi": "Không phải chuyện của tôi.",
+    "source": "Tatoeba #4297298 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "那是下个月的事。",
+    "pinyin": "Nàshì xiàgèyuè de shì.",
+    "vi": "Đó là chuyện tháng sau.",
+    "source": "Tatoeba #3526212 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "是",
+  "pinyin": "shì",
+  "meaning_vi": "là",
+  "han_viet": "thị",
+  "part_of_speech": "động từ",
+  "radical": "日",
+  "stroke_count": 9,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我是学生。",
+    "pinyin": "Wǒ shì xuésheng.",
+    "vi": "Tôi là học sinh.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "时候",
+  "pinyin": "shíhou",
+  "meaning_vi": "thời gian; khoảng thời gian; khoảnh khắc",
+  "han_viet": "thời hậu",
+  "part_of_speech": "danh từ",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我很抱歉在这个时候打扰。",
+    "pinyin": "Wǒ hěn bàoqiàn zài zhège5 shíhou dǎrǎo.",
+    "vi": "Tôi rất xin lỗi vì làm phiền vào lúc này.",
+    "source": "Tatoeba #3710656 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "办事的时候走后门，是很不好的。",
+    "pinyin": "Bànshì de shíhou zǒuhòumén, shì hěn bùhǎo de.",
+    "vi": "Khi giải quyết công việc mà đi cửa sau là rất không tốt.",
+    "source": "Tatoeba #3709305 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "时间",
+  "pinyin": "shíjiān",
+  "meaning_vi": "(khái niệm) thời gian; (khoảng thời gian); (thời điểm) thời gian",
+  "han_viet": "thời gian",
+  "part_of_speech": "danh từ",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "时间不等人。",
+    "pinyin": "Shíjiān bùděng rén.",
+    "vi": "Thời gian không chờ đợi một ai.",
+    "source": "Tatoeba #3367336 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "时间就是金钱。",
+    "pinyin": "Shíjiān jiùshì jīnqián.",
+    "vi": "Thời gian là vàng.",
+    "source": "Tatoeba #4970148 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "手机",
+  "pinyin": "shǒujī",
+  "meaning_vi": "điện thoại di động",
+  "han_viet": "thủ cơ",
+  "part_of_speech": "danh từ",
+  "radical": "手",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他睡着的时候，一个高个子的男人钻空子偷走了他的手机。",
+    "pinyin": "Tā shuìzháo de shíhou, yí gè gāogèzi de nánrén zuànkòngzi tōu zǒu le tā de shǒujī.",
+    "vi": "Lúc anh ấy ngủ say, một người đàn ông dáng cao cao đã thừa cơ lấy trộm chiếc điện thoại của anh ấy.",
+    "source": "Tatoeba #3709247 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "书",
+  "pinyin": "shū",
+  "meaning_vi": "sách",
+  "han_viet": "thư",
+  "part_of_speech": "danh từ",
+  "radical": "丨",
+  "stroke_count": 4,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这本书很好。",
+    "pinyin": "Zhè běn shū hěn hǎo.",
+    "vi": "Quyển sách này rất hay.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "书店",
+  "pinyin": "shūdiàn",
+  "meaning_vi": "nhà sách",
+  "han_viet": "thư điếm",
+  "part_of_speech": "danh từ",
+  "radical": "丨",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我去书店买两本中文书。",
+    "pinyin": "Wǒ qù shūdiàn mǎi liǎng běn Zhōngwén shū.",
+    "vi": "Tôi đi nhà sách mua hai quyển sách tiếng Trung.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "大学前边有一家书店。",
+    "pinyin": "Dàxué qiánbian yǒu yì jiā shūdiàn.",
+    "vi": "Phía trước trường đại học có một nhà sách.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "睡",
+  "pinyin": "shuì",
+  "meaning_vi": "ngủ; nằm xuống",
+  "han_viet": "thụy",
+  "part_of_speech": "động từ",
+  "radical": "目",
+  "stroke_count": 13,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我睡了个好觉。",
+    "pinyin": "Wǒ shuì le gè hǎo jué.",
+    "vi": "Tôi đã có một giấc ngủ ngon.",
+    "source": "Tatoeba #5613626 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "水",
+  "pinyin": "shuǐ",
+  "meaning_vi": "nước",
+  "han_viet": "thủy",
+  "part_of_speech": "danh từ",
+  "radical": "水",
+  "stroke_count": 4,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "请喝水。",
+    "pinyin": "Qǐng hē shuǐ.",
+    "vi": "Mời uống nước.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "水果",
+  "pinyin": "shuǐguǒ",
+  "meaning_vi": "trái cây",
+  "han_viet": "thủy quả",
+  "part_of_speech": "danh từ",
+  "radical": "水",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "妈妈买了很多水果。",
+    "pinyin": "Māma mǎi le hěn duō shuǐguǒ.",
+    "vi": "Mẹ đã mua rất nhiều trái cây.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你喜欢吃什么水果？",
+    "pinyin": "Nǐ xǐhuan chī shénme shuǐguǒ?",
+    "vi": "Bạn thích ăn loại trái cây nào?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "睡觉",
+  "pinyin": "shuìjiào",
+  "meaning_vi": "đi ngủ; ngủ",
+  "han_viet": "thụy giác",
+  "part_of_speech": "động từ",
+  "radical": "目",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我该去睡觉了。",
+    "pinyin": "Wǒ gāi qù shuìjiào le.",
+    "vi": "Tôi phải đi ngủ.",
+    "source": "Tatoeba #2 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "她拥抱了一下儿子，然后让他上床睡觉。",
+    "pinyin": "Tā yōngbào le yíxià'ér zǐ, ránhòu ràng tā shàngchuáng shuìjiào.",
+    "vi": "Cô ấy ôm con vào lòng, sau đó để nó ngủ trên giường.",
+    "source": "Tatoeba #3575605 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "说",
+  "pinyin": "shuō",
+  "meaning_vi": "nói; trò chuyện; nói ra",
+  "han_viet": "thuyết",
+  "part_of_speech": "động từ",
+  "radical": "讠",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "她又在说这说那。",
+    "pinyin": "Tā yòu zài shuō zhè shuō nà.",
+    "vi": "Bà ta lại nói này nói nọ.",
+    "source": "Tatoeba #3526197 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他说的不见得对。",
+    "pinyin": "Tā shuō de bújiàndé duì.",
+    "vi": "Anh ấy nói chưa chắc đã đúng.",
+    "source": "Tatoeba #3709346 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "说话",
+  "pinyin": "shuōhuà",
+  "meaning_vi": "nói; trò chuyện; buôn chuyện",
+  "han_viet": "thuyết thoại",
+  "part_of_speech": "động từ",
+  "radical": "讠",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "停止大声说话。",
+    "pinyin": "Tíngzhǐ dàshēng shuōhuà.",
+    "vi": "Cấm nói lớn tiếng.",
+    "source": "Tatoeba #430993 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我跟他说话的时候，他一直往旁边看。",
+    "pinyin": "Wǒ gēn tā shuōhuà de shíhou, tā yìzhí wǎng pángbiān kàn.",
+    "vi": "Khi tôi nói chuyện với nó, nó cứ luôn nhìn qua bên cạnh.",
+    "source": "Tatoeba #3537627 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "四",
+  "pinyin": "sì",
+  "meaning_vi": "bốn; 4",
+  "han_viet": "tứ",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "囗",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "一，二，三，四，五。",
+    "pinyin": "Yī, èr, sān, sì, wǔ.",
+    "vi": "Một, hai, ba, bốn, năm.",
+    "source": "Tatoeba #12993361 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "岁",
+  "pinyin": "suì",
+  "meaning_vi": "tuổi; lượng từ cho năm (tuổi); năm",
+  "han_viet": "tuế",
+  "part_of_speech": null,
+  "radical": "山",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "Muiriel现在20岁了。",
+    "pinyin": "M u i r i e l xiànzài 2 0 suì le.",
+    "vi": "Bây giờ Muiriel được 20 tuổi.",
+    "source": "Tatoeba #7 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "他",
+  "pinyin": "tā",
+  "meaning_vi": "anh ấy, ông ấy (ngôi thứ ba nam)",
+  "han_viet": "tha",
+  "part_of_speech": "đại từ",
+  "radical": "亻",
+  "stroke_count": 5,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他是我哥哥。",
+    "pinyin": "Tā shì wǒ gēge.",
+    "vi": "Anh ấy là anh trai tôi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "它",
+  "pinyin": "tā",
+  "meaning_vi": "nó",
+  "han_viet": "tha",
+  "part_of_speech": "đại từ",
+  "radical": "宀",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "它有改善了。",
+    "pinyin": "Tā yǒu gǎishàn le.",
+    "vi": "Nó đã được cải thiện rồi.",
+    "source": "Tatoeba #771378 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我希望你会喜欢它。",
+    "pinyin": "Wǒ xīwàng nǐ huì xǐhuan tā.",
+    "vi": "Tôi mong rằng bạn sẽ thích nó.",
+    "source": "Tatoeba #3565111 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "她",
+  "pinyin": "tā",
+  "meaning_vi": "cô ấy",
+  "han_viet": "tha",
+  "part_of_speech": "đại từ",
+  "radical": "女",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "她说法语。",
+    "pinyin": "Tā shuōfa yǔ.",
+    "vi": "Cô ấy nói tiếng Pháp.",
+    "source": "Tatoeba #10260759 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你认为她多大？",
+    "pinyin": "Nǐ rènwéi tā duōdà?",
+    "vi": "Bạn nghĩ cô ấy bao nhiêu tuổi?",
+    "source": "Tatoeba #1450447 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "太",
+  "pinyin": "tài",
+  "meaning_vi": "cao nhất; vĩ đại; quá (nhiều)",
+  "han_viet": "thái",
+  "part_of_speech": "phó từ, tính từ",
+  "radical": "大",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他太多事了。",
+    "pinyin": "Tā tài duōshì le.",
+    "vi": "Anh ấy lắm chuyện quá.",
+    "source": "Tatoeba #3537998 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "现在太晚了。",
+    "pinyin": "Xiànzài tài wǎn le.",
+    "vi": "Bây giờ trễ quá rồi.",
+    "source": "Tatoeba #3539203 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "他们",
+  "pinyin": "tāmen",
+  "meaning_vi": "họ; bọn họ",
+  "han_viet": "tha môn",
+  "part_of_speech": "đại từ",
+  "radical": "亻",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他们是我的兄弟。",
+    "pinyin": "Tāmen shì wǒ de xiōngdì.",
+    "vi": "Họ là anh em của tôi.",
+    "source": "Tatoeba #463414 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他们不喜欢汤姆。",
+    "pinyin": "Tāmen bù xǐhuan tāngmǔ.",
+    "vi": "Họ không thích Tom.",
+    "source": "Tatoeba #9958547 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "它们",
+  "pinyin": "tāmen",
+  "meaning_vi": "chúng; chúng nó",
+  "han_viet": "tha môn",
+  "part_of_speech": "đại từ",
+  "radical": "宀",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这几条狗，它们灵着呢。",
+    "pinyin": "Zhè jǐ tiáo gǒu, tāmen líng zhene.",
+    "vi": "Mấy con chó này chúng nó khôn lắm.",
+    "source": "Tatoeba #3526175 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "她们",
+  "pinyin": "tāmen",
+  "meaning_vi": "họ; các cô ấy (nữ)",
+  "han_viet": "tha môn",
+  "part_of_speech": "đại từ",
+  "radical": "女",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "她们都是我的同学。",
+    "pinyin": "Tāmen dōu shì wǒ de tóngxué.",
+    "vi": "Các cô ấy đều là bạn học của tôi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "她们正在唱歌呢。",
+    "pinyin": "Tāmen zhèngzài chànggē ne.",
+    "vi": "Các cô ấy đang hát đấy.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "天",
+  "pinyin": "tiān",
+  "meaning_vi": "ngày; trời; thượng đế",
+  "han_viet": "thiên",
+  "part_of_speech": "danh từ",
+  "radical": "大",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "有一天你会忘了我。",
+    "pinyin": "Yǒu yì tiān nǐ huì wàng le wǒ.",
+    "vi": "Một ngày nào đó, bạn sẽ quên tôi.",
+    "source": "Tatoeba #334164 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "天气",
+  "pinyin": "tiānqì",
+  "meaning_vi": "thời tiết",
+  "han_viet": "thiên khí",
+  "part_of_speech": "danh từ",
+  "radical": "大",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "天气真好 ！",
+    "pinyin": "Tiānqì zhēn hǎo!",
+    "vi": "Thời tiết thật đẹp!",
+    "source": "Tatoeba #3537644 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "今晚天气会变冷。",
+    "pinyin": "Jīnwǎn tiānqì huì biàn lěng.",
+    "vi": "Tối nay trời sẽ trở lạnh.",
+    "source": "Tatoeba #8969845 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "听",
+  "pinyin": "tīng",
+  "meaning_vi": "nghe; nghe theo; tuân theo",
+  "han_viet": "thính",
+  "part_of_speech": "động từ",
+  "radical": "口",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你该听你父母的话。",
+    "pinyin": "Nǐ gāi tīng nǐ fùmǔ dehuà.",
+    "vi": "Bạn nên nghe lời cha mẹ.",
+    "source": "Tatoeba #811286 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "听见",
+  "pinyin": "tīngjiàn",
+  "meaning_vi": "nghe thấy",
+  "han_viet": "thính kiến",
+  "part_of_speech": "động từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你听见了吗？",
+    "pinyin": "Nǐ tīngjiàn le ma?",
+    "vi": "Bạn có nghe thấy không?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "对不起，我没听见。",
+    "pinyin": "Duìbuqǐ, wǒ méi tīngjiàn.",
+    "vi": "Xin lỗi, tôi không nghe thấy.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "同学",
+  "pinyin": "tóngxué",
+  "meaning_vi": "học cùng trường; bạn học; bạn cùng lớp",
+  "han_viet": "đồng học",
+  "part_of_speech": "danh từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们都是汤姆的同学。",
+    "pinyin": "Wǒmen dōu shì tāngmǔ de tóngxué.",
+    "vi": "Chúng tôi đều là bạn học của Tom.",
+    "source": "Tatoeba #8853936 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "爱你们的同学！爱你们的父母！爱你们的国家！",
+    "pinyin": "Ài nǐmen de tóngxué! ài nǐmen de fùmǔ! ài nǐmen de guójiā!",
+    "vi": "Yêu bạn bè, yêu cha mẹ, yêu tổ quốc.",
+    "source": "Tatoeba #402715 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "外",
+  "pinyin": "wài",
+  "meaning_vi": "bên ngoài; thêm vào; ngoại",
+  "han_viet": "ngoại",
+  "part_of_speech": "từ chỉ phương vị",
+  "radical": "夕",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "房间外很冷。",
+    "pinyin": "Fángjiān wài hěn lěng.",
+    "vi": "Bên ngoài phòng rất lạnh.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "学校外有很多商店。",
+    "pinyin": "Xuéxiào wài yǒu hěn duō shāngdiàn.",
+    "vi": "Bên ngoài trường có rất nhiều cửa hàng.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "外边",
+  "pinyin": "wàibian",
+  "meaning_vi": "bên ngoài; bề mặt ngoài; nước ngoài",
+  "han_viet": "ngoại biên",
+  "part_of_speech": "từ chỉ phương vị",
+  "radical": "夕",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "外边正在下雪。",
+    "pinyin": "Wàibian zhèngzài xiàxuě.",
+    "vi": "Bên ngoài tuyết đang rơi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "狗在房间外边玩。",
+    "pinyin": "Gǒu zài fángjiān wàibian wán.",
+    "vi": "Con chó đang chơi bên ngoài phòng.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "玩",
+  "pinyin": "wán",
+  "meaning_vi": "chơi; vui đùa; bỡn cợt",
+  "han_viet": "ngoạn",
+  "part_of_speech": "động từ",
+  "radical": "王",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "玩这些电脑游戏要反应灵敏。",
+    "pinyin": "Wán zhèxiē diànnǎo yóuxì yào fǎnyìng língmǐn.",
+    "vi": "Chơi trò chơi điện tử này cần phải phản ứng nhanh nhạy.",
+    "source": "Tatoeba #4929474 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "晚",
+  "pinyin": "wǎn",
+  "meaning_vi": "buổi tối; đêm; muộn",
+  "han_viet": "vãn",
+  "part_of_speech": "tính từ",
+  "radical": "日",
+  "stroke_count": 11,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "现在太晚了。",
+    "pinyin": "Xiànzài tài wǎn le.",
+    "vi": "Bây giờ trễ quá rồi.",
+    "source": "Tatoeba #3539203 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "她哭了一整晚。",
+    "pinyin": "Tā kū le yì zhěng wǎn.",
+    "vi": "Cô ấy đã khóc suốt đêm.",
+    "source": "Tatoeba #395921 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "晚饭",
+  "pinyin": "wǎnfàn",
+  "meaning_vi": "bữa tối; cơm tối; bữa ăn tối",
+  "han_viet": "vãn phạn",
+  "part_of_speech": "danh từ",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "告诉她我在做晚饭。",
+    "pinyin": "Gàosu tā wǒ zài zuò wǎnfàn.",
+    "vi": "Bảo cô ấy tôi đang nấu cơm tối.",
+    "source": "Tatoeba #5967320 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我会拒绝他吃晚饭的邀请。",
+    "pinyin": "Wǒ huì jùjué tā chī wǎnfàn de yāoqǐng.",
+    "vi": "Tôi từ chối lời mời cơm tối của anh ấy.",
+    "source": "Tatoeba #461614 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "晚上",
+  "pinyin": "wǎnshang",
+  "meaning_vi": "buổi tối; đêm; vào buổi tối",
+  "han_viet": "vãn thượng",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我晚上十点睡觉。",
+    "pinyin": "Wǒ wǎnshang shí diǎn shuìjiào.",
+    "vi": "Tôi đi ngủ lúc 10 giờ tối.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "今天晚上我们去饭店吃饭。",
+    "pinyin": "Jīntiān wǎnshang wǒmen qù fàndiàn chīfàn.",
+    "vi": "Tối nay chúng tôi đi nhà hàng ăn cơm.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "喂",
+  "pinyin": "wèi",
+  "meaning_vi": "này; cho ăn (động vật, em bé, người bệnh v.v.); cho ăn",
+  "han_viet": "úy",
+  "part_of_speech": "động từ, thán từ",
+  "radical": "口",
+  "stroke_count": 12,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "喂，你好，请问是老师吗？",
+    "pinyin": "Wèi, nǐ hǎo, qǐngwèn shì lǎoshī ma?",
+    "vi": "Alô, xin chào, xin hỏi có phải thầy/cô giáo không ạ?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "喂，妈妈，我到家了。",
+    "pinyin": "Wèi, māma, wǒ dào jiā le.",
+    "vi": "Alô, mẹ ơi, con về đến nhà rồi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "问",
+  "pinyin": "wèn",
+  "meaning_vi": "hỏi; thắc mắc",
+  "han_viet": "vấn",
+  "part_of_speech": "động từ",
+  "radical": "门",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我想问你一个问题。",
+    "pinyin": "Wǒ xiǎng wèn nǐ yí gè wèntí.",
+    "vi": "Tôi muốn hỏi bạn một vấn đề.",
+    "source": "Tatoeba #759376 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "汤姆问了玛丽谁画了图片。",
+    "pinyin": "Tāngmǔ wèn le mǎlì shéi huà le túpiàn.",
+    "vi": "Tom đã hỏi mary ai đã vẽ bức tranh.",
+    "source": "Tatoeba #8928639 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "问题",
+  "pinyin": "wèntí",
+  "meaning_vi": "câu hỏi; vấn đề; chủ đề",
+  "han_viet": "vấn đề",
+  "part_of_speech": "danh từ",
+  "radical": "门",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个问题很麻烦。",
+    "pinyin": "Zhège5 wèntí hěn máfan.",
+    "vi": "Vấn đề này rất phiền phức.",
+    "source": "Tatoeba #3537640 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我想问你一个问题。",
+    "pinyin": "Wǒ xiǎng wèn nǐ yí gè wèntí.",
+    "vi": "Tôi muốn hỏi bạn một vấn đề.",
+    "source": "Tatoeba #759376 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "我",
+  "pinyin": "wǒ",
+  "meaning_vi": "tôi, mình",
+  "han_viet": "ngã",
+  "part_of_speech": "đại từ",
+  "radical": "戈",
+  "stroke_count": 7,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我叫小明。",
+    "pinyin": "Wǒ jiào Xiǎo Míng.",
+    "vi": "Tôi tên là Tiểu Minh.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "我们",
+  "pinyin": "wǒmen",
+  "meaning_vi": "chúng tôi; chúng ta; bản thân chúng ta; của chúng tôi",
+  "han_viet": "ngã môn",
+  "part_of_speech": "đại từ",
+  "radical": "戈",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们很想去。",
+    "pinyin": "Wǒmen hěn xiǎng qù.",
+    "vi": "Chúng tôi rất muốn đi.",
+    "source": "Tatoeba #3537865 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我们也同意。",
+    "pinyin": "Wǒmen yě tóngyì.",
+    "vi": "Chúng tôi cũng đồng ý.",
+    "source": "Tatoeba #3537957 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "五",
+  "pinyin": "wǔ",
+  "meaning_vi": "năm; 5",
+  "han_viet": "ngũ",
+  "part_of_speech": "số từ, từ chỉ thời gian",
+  "radical": "二",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "现在五点钟。",
+    "pinyin": "Xiànzài wǔ diǎnzhōng.",
+    "vi": "Hiện tại là năm giờ.",
+    "source": "Tatoeba #9007280 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "五乘二等于十。",
+    "pinyin": "Wǔ chéng èrděng yú shí.",
+    "vi": "Năm nhân hai bằng mười.",
+    "source": "Tatoeba #4289997 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "午饭",
+  "pinyin": "wǔfàn",
+  "meaning_vi": "bữa trưa",
+  "han_viet": "ngọ phạn",
+  "part_of_speech": "danh từ",
+  "radical": "十",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我中午十二点吃午饭。",
+    "pinyin": "Wǒ zhōngwǔ shí'èr diǎn chī wǔfàn.",
+    "vi": "12 giờ trưa tôi ăn bữa trưa.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你今天午饭吃了什么？",
+    "pinyin": "Nǐ jīntiān wǔfàn chī le shénme?",
+    "vi": "Bữa trưa hôm nay bạn đã ăn gì?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "下",
+  "pinyin": "xià",
+  "meaning_vi": "xuống; hướng xuống; dưới",
+  "han_viet": "hạ",
+  "part_of_speech": "động từ, từ chỉ phương vị",
+  "radical": "一",
+  "stroke_count": 3,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "桌子下有一只猫。",
+    "pinyin": "Zhuōzi xià yǒu yì zhī māo.",
+    "vi": "Dưới bàn có một con mèo.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "外边下雨了。",
+    "pinyin": "Wàibian xiàyǔ le.",
+    "vi": "Bên ngoài trời mưa rồi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "下雨",
+  "pinyin": "xiàyǔ",
+  "meaning_vi": "trời mưa",
+  "han_viet": "hạ vũ",
+  "part_of_speech": "động từ",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天下雨，天气很冷。",
+    "pinyin": "Jīntiān xiàyǔ, tiānqì hěn lěng.",
+    "vi": "Hôm nay trời mưa, thời tiết rất lạnh.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "明天会下雨吗？",
+    "pinyin": "Míngtiān huì xiàyǔ ma?",
+    "vi": "Ngày mai trời có mưa không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "下班",
+  "pinyin": "xiàbān",
+  "meaning_vi": "tan làm; tan ca",
+  "han_viet": "hạ ban",
+  "part_of_speech": "động từ",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "爸爸下午六点下班。",
+    "pinyin": "Bàba xiàwǔ liù diǎn xiàbān.",
+    "vi": "6 giờ chiều bố tan làm.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我下班后去超市买菜。",
+    "pinyin": "Wǒ xiàbān hòu qù chāoshì mǎicài.",
+    "vi": "Sau khi tan làm tôi đi siêu thị mua thức ăn.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "下课",
+  "pinyin": "xiàkè",
+  "meaning_vi": "tan học; ra khỏi lớp; (nghĩa bóng) (đặc biệt là huấn luyện viên thể thao) bị sa thải",
+  "han_viet": "hạ khóa",
+  "part_of_speech": "động từ",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们上午十一点下课。",
+    "pinyin": "Wǒmen shàngwǔ shíyī diǎn xiàkè.",
+    "vi": "11 giờ trưa chúng tôi tan học.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "下课了，大家休息一下吧！",
+    "pinyin": "Xiàkè le, dàjiā xiūxi yíxià ba!",
+    "vi": "Tan học rồi, mọi người nghỉ ngơi một chút đi!",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "想",
+  "pinyin": "xiǎng",
+  "meaning_vi": "nghĩ (về); nghĩ đến; nghĩ ra",
+  "han_viet": "tưởng",
+  "part_of_speech": "động từ",
+  "radical": "心",
+  "stroke_count": 13,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你想我了？",
+    "pinyin": "Nǐ xiǎng wǒ le?",
+    "vi": "Bạn có nhớ tôi không?",
+    "source": "Tatoeba #334429 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你想我吗？",
+    "pinyin": "Nǐ xiǎng wǒ ma?",
+    "vi": "Bạn có nhớ tôi không?",
+    "source": "Tatoeba #4835859 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "先生",
+  "pinyin": "xiānsheng",
+  "meaning_vi": "giáo viên; quý ông; ngài; ông (Mr.)",
+  "han_viet": "tiên sinh",
+  "part_of_speech": "danh từ",
+  "radical": "儿",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "羊屁股先生可没告诉我还有搭档。",
+    "pinyin": "Yáng pìgǔ xiānsheng kě méi gàosu wǒ háiyǒu dādàng.",
+    "vi": "Ông Ramsbottom chẳng nói cho tôi biết còn có đối tác.",
+    "source": "Tatoeba #4302094 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "现在",
+  "pinyin": "xiànzài",
+  "meaning_vi": "bây giờ; hiện tại; lúc này",
+  "han_viet": "hiện tại",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "王",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "现在几点？",
+    "pinyin": "Xiànzài jǐdiǎn?",
+    "vi": "Bây giờ là mấy giờ?",
+    "source": "Tatoeba #8293429 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "现在太晚了。",
+    "pinyin": "Xiànzài tài wǎn le.",
+    "vi": "Bây giờ trễ quá rồi.",
+    "source": "Tatoeba #3539203 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "小",
+  "pinyin": "xiǎo",
+  "meaning_vi": "nhỏ; bé; một vài",
+  "han_viet": "tiểu",
+  "part_of_speech": "tính từ",
+  "radical": "小",
+  "stroke_count": 3,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "小张一会儿就把电视机修理好了，他有两下子，我佩服他！",
+    "pinyin": "Xiǎo zhāng yíhuìr jiù bǎ diànshìjī xiūlǐ hǎo le, tā yǒuliǎngxiàzǐ, wǒ pèifú tā!",
+    "vi": "Tiểu Trương một lúc đã sửa xong cái tivi, anh ấy có thực lực, tôi khâm phục anh ấy!",
+    "source": "Tatoeba #3709207 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "小王，我可以用一下你的自行车吗？那没说的，你骑走吧！",
+    "pinyin": "Xiǎo wáng, wǒ kěyǐ yòng yíxià nǐ de zìxíngchē ma? nà méishuōde, nǐ qí zǒu ba!",
+    "vi": "Tiểu Vương, tớ có thể dùng cái xe đạp của cậu một chút không? Cái đó khỏi phải nói, cậu đạp đi.",
+    "source": "Tatoeba #3709326 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "小朋友",
+  "pinyin": "xiǎopéngyǒu",
+  "meaning_vi": "trẻ em",
+  "han_viet": "tiểu bằng hữu",
+  "part_of_speech": "danh từ",
+  "radical": "小",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "小朋友们在学校学习。",
+    "pinyin": "Xiǎopéngyǒumen zài xuéxiào xuéxí.",
+    "vi": "Các em nhỏ học tập ở trường.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "那个小朋友今年五岁。",
+    "pinyin": "Nàge xiǎopéngyǒu jīnnián wǔ suì.",
+    "vi": "Em nhỏ kia năm nay 5 tuổi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "小时",
+  "pinyin": "xiǎoshí",
+  "meaning_vi": "giờ",
+  "han_viet": "tiểu thời",
+  "part_of_speech": "danh từ, lượng từ",
+  "radical": "小",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这工作花了我五小时。",
+    "pinyin": "Zhè gōngzuò huā le wǒ wǔ xiǎoshí.",
+    "vi": "Tôi đã tốn năm giờ đồng hồ cho công việc này.",
+    "source": "Tatoeba #2032300 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他常常坐着看书一连好几个小时。",
+    "pinyin": "Tā chángcháng zuò zhe kànshū yìlián hǎojǐ gè xiǎoshí.",
+    "vi": "Cô ấy thường ngồi xem sách vài tiếng liền.",
+    "source": "Tatoeba #1316016 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "小学",
+  "pinyin": "xiǎoxué",
+  "meaning_vi": "trường tiểu học; trường cấp một",
+  "han_viet": "tiểu học",
+  "part_of_speech": "danh từ",
+  "radical": "小",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我家前边是小学。",
+    "pinyin": "Wǒ jiā qiánbian shì xiǎoxué.",
+    "vi": "Phía trước nhà tôi là trường tiểu học.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "妹妹今年上小学了。",
+    "pinyin": "Mèimei jīnnián shàng xiǎoxué le.",
+    "vi": "Năm nay em gái vào học tiểu học rồi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "小学生",
+  "pinyin": "xiǎoxuéshēng",
+  "meaning_vi": "học sinh tiểu học; trẻ em đi học; (nghĩa bóng) người mới bắt đầu",
+  "han_viet": "tiểu học sinh",
+  "part_of_speech": "danh từ",
+  "radical": "小",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我弟弟是小学生。",
+    "pinyin": "Wǒ dìdi shì xiǎoxuéshēng.",
+    "vi": "Em trai tôi là học sinh tiểu học.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "小学生上午八点上学。",
+    "pinyin": "Xiǎoxuéshēng shàngwǔ bā diǎn shàngxué.",
+    "vi": "Học sinh tiểu học 8 giờ sáng đi học.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "下午",
+  "pinyin": "xiàwǔ",
+  "meaning_vi": "buổi chiều; p.m.",
+  "han_viet": "hạ ngọ",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我下午两点有课。",
+    "pinyin": "Wǒ xiàwǔ liǎng diǎn yǒu kè.",
+    "vi": "2 giờ chiều tôi có tiết học.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "昨天下午我去看电影了。",
+    "pinyin": "Zuótiān xiàwǔ wǒ qù kàn diànyǐng le.",
+    "vi": "Chiều hôm qua tôi đã đi xem phim.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "写",
+  "pinyin": "xiě",
+  "meaning_vi": "viết",
+  "han_viet": "tả",
+  "part_of_speech": "động từ",
+  "radical": "冖",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我只写了两行。",
+    "pinyin": "Wǒ zhī xiě le liǎng xíng.",
+    "vi": "Tôi viết có hai dòng thôi.",
+    "source": "Tatoeba #3538041 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "昨天，我收到一封用英语写的信。",
+    "pinyin": "Zuótiān, wǒ shōudào yì fēng yòng yīngyǔ xiě de xìn.",
+    "vi": "Hôm qua, tôi có nhận một bức thư viết bằng tiếng Anh.",
+    "source": "Tatoeba #334643 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "些",
+  "pinyin": "xiē",
+  "meaning_vi": "lượng từ chỉ số lượng nhỏ lớn hơn 1: một ít, một vài, một số",
+  "han_viet": "ta",
+  "part_of_speech": "lượng từ",
+  "radical": "二",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "您要赶快些。",
+    "pinyin": "Nín yào gǎnkuài xiē.",
+    "vi": "Bạn phải nhanh lên.",
+    "source": "Tatoeba #7768202 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "清理的时候，我们看到了些他的东西。",
+    "pinyin": "Qīnglǐ de shíhou, wǒmen kàndào le xiē tā de dōngxi.",
+    "vi": "Trong lúc dọn dẹp, chúng tôi đã tình cờ tìm được một số thứ của ông nhà.",
+    "source": "Tatoeba #3710654 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "谢谢",
+  "pinyin": "xièxie",
+  "meaning_vi": "cảm ơn; cảm ơn bạn",
+  "han_viet": "tạ tạ",
+  "part_of_speech": "động từ",
+  "radical": "讠",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "不用了，谢谢。",
+    "pinyin": "Búyòng le, xièxie.",
+    "vi": "Không, cám ơn.",
+    "source": "Tatoeba #3710652 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "“等他回来，我要让他给你打电话吗？”“是的，谢谢。”",
+    "pinyin": "\" děng tā huílai, wǒ yào ràng tā gěi nǐ dǎdiànhuà ma? \" \" shìde, xièxie. \"",
+    "vi": "\"Đợi anh ấy quay về, tôi sẽ bảo anh ấy gọi điện thoại cho bạn nhé?\" \"Vâng, cảm ơn.\"",
+    "source": "Tatoeba #333207 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "喜欢",
+  "pinyin": "xǐhuan",
+  "meaning_vi": "thích; ưa thích",
+  "han_viet": "hỉ hoan",
+  "part_of_speech": "động từ",
+  "radical": "口",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "大家都喜欢她。",
+    "pinyin": "Dàjiā dōu xǐhuan tā.",
+    "vi": "Tất cả mọi người đều thích cô ấy.",
+    "source": "Tatoeba #9419130 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你喜欢唱歌吗？",
+    "pinyin": "Nǐ xǐhuan chànggē ma?",
+    "vi": "Bạn thích hát không?",
+    "source": "Tatoeba #397199 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "新",
+  "pinyin": "xīn",
+  "meaning_vi": "mới; vừa mới; meso- (hoá học)",
+  "han_viet": "tân",
+  "part_of_speech": "tính từ, phó từ",
+  "radical": "斤",
+  "stroke_count": 13,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我买到了一辆新摩托车。",
+    "pinyin": "Wǒ mǎi dàole yí liàng xīn mótuōchē.",
+    "vi": "Tôi mua được một cái mô-tô mới.",
+    "source": "Tatoeba #3537848 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "昨天你买了一本新出版的越南词典，是吗？",
+    "pinyin": "Zuótiān nǐ mǎi le yì běn xīn chūbǎn de yuènán cídiǎn, shì ma?",
+    "vi": "Hôm qua anh mua được một quyển từ điển mới xuất bản phải không?",
+    "source": "Tatoeba #3526225 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "星期",
+  "pinyin": "xīngqī",
+  "meaning_vi": "tuần; ngày trong tuần; Chủ nhật",
+  "han_viet": "tinh kỳ",
+  "part_of_speech": "danh từ",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天星期几？",
+    "pinyin": "Jīntiān xīngqī jǐ?",
+    "vi": "Hôm nay là thứ mấy?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "星期六我不上班。",
+    "pinyin": "Xīngqīliù wǒ bú shàngbān.",
+    "vi": "Thứ Bảy tôi không đi làm.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "星期日",
+  "pinyin": "Xīngqīrì",
+  "meaning_vi": "chủ nhật",
+  "han_viet": "tinh kỳ nhật",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "明天是星期日。",
+    "pinyin": "Míngtiān shì Xīngqīrì.",
+    "vi": "Ngày mai là Chủ nhật.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "星期日我在家休息。",
+    "pinyin": "Xīngqīrì wǒ zài jiā xiūxi.",
+    "vi": "Chủ nhật tôi nghỉ ngơi ở nhà.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "星期天",
+  "pinyin": "Xīngqītiān",
+  "meaning_vi": "Chủ Nhật",
+  "han_viet": "tinh kỳ thiên",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "星期天我去朋友家玩。",
+    "pinyin": "Xīngqītiān wǒ qù péngyou jiā wán.",
+    "vi": "Chủ nhật tôi đến nhà bạn chơi.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我喜欢星期天。",
+    "pinyin": "Wǒ xǐhuan Xīngqītiān.",
+    "vi": "Tôi thích ngày Chủ nhật.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "休息",
+  "pinyin": "xiūxi",
+  "meaning_vi": "nghỉ; nghỉ ngơi",
+  "han_viet": "hưu tức",
+  "part_of_speech": "động từ",
+  "radical": "亻",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你病了，该休息了。",
+    "pinyin": "Nǐ bìng le, gāi xiūxi le.",
+    "vi": "Bạn bị ốm rồi, nghỉ ngơi cho nhiều đi.",
+    "source": "Tatoeba #366889 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他停止扫地，倚着扫帚休息。",
+    "pinyin": "Tā tíngzhǐ sǎodì, yǐ zhe sàozhou xiūxi.",
+    "vi": "Nó ngưng quét dọn, dựa vào cây chổi để nghỉ mệt.",
+    "source": "Tatoeba #3669879 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "学",
+  "pinyin": "xué",
+  "meaning_vi": "học; học tập; bắt chước",
+  "han_viet": "học",
+  "part_of_speech": "động từ",
+  "radical": "子",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "学吧！",
+    "pinyin": "Xué ba!",
+    "vi": "Học đi!",
+    "source": "Tatoeba #628103 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "学学你姐姐。",
+    "pinyin": "Xué xué nǐ jiějie.",
+    "vi": "Mày học chị mày đi.",
+    "source": "Tatoeba #349704 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "雪",
+  "pinyin": "xuě",
+  "meaning_vi": "tuyết; (văn học) xoá đi (nhục nhã, v.v.)",
+  "han_viet": "tuyết",
+  "part_of_speech": "danh từ",
+  "radical": "雨",
+  "stroke_count": 11,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "雪化了。",
+    "pinyin": "Xuě huà le.",
+    "vi": "Tuyết tan rồi.",
+    "source": "Tatoeba #1409378 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "学生",
+  "pinyin": "xuésheng",
+  "meaning_vi": "học sinh, sinh viên",
+  "han_viet": "học sinh",
+  "part_of_speech": "danh từ",
+  "radical": "子",
+  "stroke_count": null,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们都是学生。",
+    "pinyin": "Wǒmen dōu shì xuésheng.",
+    "vi": "Chúng tôi đều là học sinh.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "学习",
+  "pinyin": "xuéxí",
+  "meaning_vi": "học; tìm hiểu",
+  "han_viet": "học tập",
+  "part_of_speech": "động từ",
+  "radical": "子",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我不喜欢学习。",
+    "pinyin": "Wǒ bù xǐhuan xuéxí.",
+    "vi": "Tôi không thích học.",
+    "source": "Tatoeba #4673805 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "她哥哥很认真学习。",
+    "pinyin": "Tā gēge hěn rènzhēn xuéxí.",
+    "vi": "Anh trai của cô ấy học rất nghiêm túc.",
+    "source": "Tatoeba #3488737 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "学校",
+  "pinyin": "xuéxiào",
+  "meaning_vi": "trường học",
+  "han_viet": "học hiệu",
+  "part_of_speech": "danh từ",
+  "radical": "子",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你在哪个学校上学？",
+    "pinyin": "Nǐ zài nǎge5 xuéxiào shàngxué?",
+    "vi": "Anh học ở trường nào?",
+    "source": "Tatoeba #3526179 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "要",
+  "pinyin": "yào",
+  "meaning_vi": "muốn; cần; yêu cầu",
+  "han_viet": "yếu",
+  "part_of_speech": "động từ",
+  "radical": "覀",
+  "stroke_count": 9,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "您要赶快些。",
+    "pinyin": "Nín yào gǎnkuài xiē.",
+    "vi": "Bạn phải nhanh lên.",
+    "source": "Tatoeba #7768202 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "要努力完成计划。",
+    "pinyin": "Yào nǔlì wánchéng jìhuà.",
+    "vi": "Hãy ra sức hoàn thành kế hoạch.",
+    "source": "Tatoeba #3538031 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "也",
+  "pinyin": "yě",
+  "meaning_vi": "(phó từ) cũng; vừa ... vừa ... (chỉ dùng trước vị ngữ)",
+  "han_viet": "dã",
+  "part_of_speech": "phó từ, trợ từ ngữ khí",
+  "radical": "乚",
+  "stroke_count": 3,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们也同意。",
+    "pinyin": "Wǒmen yě tóngyì.",
+    "vi": "Chúng tôi cũng đồng ý.",
+    "source": "Tatoeba #3537957 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我也和你想的一样。",
+    "pinyin": "Wǒ yě hé nǐ xiǎng de yíyàng.",
+    "vi": "Tôi cũng nghĩ như anh.",
+    "source": "Tatoeba #3526261 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "一",
+  "pinyin": "yī",
+  "meaning_vi": "số một",
+  "han_viet": "nhất",
+  "part_of_speech": "số từ",
+  "radical": "一",
+  "stroke_count": 1,
+  "source": "self-written sample; HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我有一个哥哥。",
+    "pinyin": "Wǒ yǒu yí ge gēge.",
+    "vi": "Tôi có một người anh trai.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "一半",
+  "pinyin": "yíbàn",
+  "meaning_vi": "một nửa",
+  "han_viet": "nhất bán",
+  "part_of_speech": "số từ",
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我吃了一半米饭。",
+    "pinyin": "Wǒ chī le yíbàn mǐfàn.",
+    "vi": "Tôi đã ăn một nửa bát cơm.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这些水果一半是我的，一半是你的。",
+    "pinyin": "Zhèxiē shuǐguǒ yíbàn shì wǒ de, yíbàn shì nǐ de.",
+    "vi": "Chỗ trái cây này một nửa là của tôi, một nửa là của bạn.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "一点儿",
+  "pinyin": "yìdiǎnr",
+  "meaning_vi": "một chút; một ít; một chấm",
+  "han_viet": "nhất điểm",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我会说一点儿汉语。",
+    "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+    "vi": "Tôi biết nói một chút tiếng Trung.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我想喝一点儿水。",
+    "pinyin": "Wǒ xiǎng hē yìdiǎnr shuǐ.",
+    "vi": "Tôi muốn uống một chút nước.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "衣服",
+  "pinyin": "yīfu",
+  "meaning_vi": "quần áo",
+  "han_viet": "y phục",
+  "part_of_speech": "danh từ",
+  "radical": "衣",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这件衣服真漂亮。",
+    "pinyin": "Zhè jiàn yīfu zhēn piàoliang.",
+    "vi": "Bộ đồ này rất đẹp.",
+    "source": "Tatoeba #3537655 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "医生",
+  "pinyin": "yīshēng",
+  "meaning_vi": "bác sĩ",
+  "han_viet": "y sinh",
+  "part_of_speech": "danh từ",
+  "radical": "匸",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "玛丽是一位医生。",
+    "pinyin": "Mǎlì shì yí wèi yīshēng.",
+    "vi": "Mary là một bác sỹ.",
+    "source": "Tatoeba #3068670 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "她以为我是医生。",
+    "pinyin": "Tā yǐwéi wǒ shì yīshēng.",
+    "vi": "Cô ấy đã cho rằng tôi là một bác sỹ.",
+    "source": "Tatoeba #1050408 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "一下",
+  "pinyin": "yíxià",
+  "meaning_vi": "(dùng sau động từ) thử xem; làm (gì đó một chút để thử); một lần",
+  "han_viet": "nhất hạ",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我们再进一步说明一下，便于同志们了解。",
+    "pinyin": "Wǒmen zài jìnyíbù shuōmíng yíxià, biànyú tóngzhì men liǎojiě.",
+    "vi": "Chúng tôi xin trình bày thêm để các đồng chí rõ.",
+    "source": "Tatoeba #3541774 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "小王，我可以用一下你的自行车吗？那没说的，你骑走吧！",
+    "pinyin": "Xiǎo wáng, wǒ kěyǐ yòng yíxià nǐ de zìxíngchē ma? nà méishuōde, nǐ qí zǒu ba!",
+    "vi": "Tiểu Vương, tớ có thể dùng cái xe đạp của cậu một chút không? Cái đó khỏi phải nói, cậu đạp đi.",
+    "source": "Tatoeba #3709326 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "一些",
+  "pinyin": "yìxiē",
+  "meaning_vi": "một số; một vài; một ít",
+  "han_viet": "nhất ta",
+  "part_of_speech": null,
+  "radical": "一",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "何不送给她一些花?",
+    "pinyin": "Hébù sònggěi tā yìxiē huā?",
+    "vi": "Sao bạn không thử tặng cho cô ấy ít hoa?",
+    "source": "Tatoeba #1586913 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我们想学一些日文歌曲。",
+    "pinyin": "Wǒmen xiǎng xué yìxiē rìwén gēqǔ.",
+    "vi": "Chúng tôi muốn học những bài hát tiếng Nhật.",
+    "source": "Tatoeba #1735617 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "医院",
+  "pinyin": "yīyuàn",
+  "meaning_vi": "bệnh viện",
+  "han_viet": "y viện",
+  "part_of_speech": "danh từ",
+  "radical": "匸",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我得去医院。",
+    "pinyin": "Wǒ děi qù yīyuàn.",
+    "vi": "Tôi phải đi bệnh viện.",
+    "source": "Tatoeba #5842654 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "他现在在医院。",
+    "pinyin": "Tā xiànzài zài yīyuàn.",
+    "vi": "Bây giờ anh ấy đang ở trong bệnh viện.",
+    "source": "Tatoeba #8865167 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "椅子",
+  "pinyin": "yǐzi",
+  "meaning_vi": "ghế",
+  "han_viet": "ỷ tử",
+  "part_of_speech": "danh từ",
+  "radical": "木",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "既然买了桌子就一并把椅子也买了吧。",
+    "pinyin": "Jìrán mǎi le zhuōzi jiù yíbìng bǎ yǐzi yě mǎi le ba.",
+    "vi": "Đã mua cái bàn thì mua luôn cái ghế.",
+    "source": "Tatoeba #3538049 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "有",
+  "pinyin": "yǒu",
+  "meaning_vi": "có; có (gì đó); (dạng kết hợp) có; với; mang tính chất gì đó (như trong 有意 cố ý)",
+  "han_viet": "hữu",
+  "part_of_speech": "động từ",
+  "radical": "月",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "它有改善了。",
+    "pinyin": "Tā yǒu gǎishàn le.",
+    "vi": "Nó đã được cải thiện rồi.",
+    "source": "Tatoeba #771378 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你家里都有谁？",
+    "pinyin": "Nǐ jiālǐ dōu yǒu shéi?",
+    "vi": "Nhà anh có những ai?",
+    "source": "Tatoeba #3537983 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "有的",
+  "pinyin": "yǒude",
+  "meaning_vi": "(có) một số (người...); một số (tồn tại)",
+  "han_viet": "hữu đích",
+  "part_of_speech": "đại từ",
+  "radical": "月",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "另外，这间房里面没有冷气设备之类的东西，有的只是一把团扇。",
+    "pinyin": "Lìngwài, zhè jiān fáng lǐmiàn méiyǒu lěngqì shèbèi zhīlèi de dōngxi, yǒude zhǐshì yì bǎ tuánshàn.",
+    "vi": "Ngoài ra, phòng này không có thiết bị làm lạnh hay gì hết, mà chỉ có một cái quạt giấy.",
+    "source": "Tatoeba #1941168 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "有些",
+  "pinyin": "yǒuxiē",
+  "meaning_vi": "một số; hơi",
+  "han_viet": "hữu ta",
+  "part_of_speech": "đại từ",
+  "radical": "月",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "有些同学不喜欢喝茶。",
+    "pinyin": "Yǒuxiē tóngxué bù xǐhuan hē chá.",
+    "vi": "Một số bạn học không thích uống trà.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这些水果有些很便宜。",
+    "pinyin": "Zhèxiē shuǐguǒ yǒuxiē hěn piányi.",
+    "vi": "Trong số trái cây này có một số rất rẻ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "有一点儿",
+  "pinyin": "yǒuyìdiǎnr",
+  "meaning_vi": "một chút; một ít",
+  "han_viet": "hữu nhất điểm",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天天气有一点儿冷。",
+    "pinyin": "Jīntiān tiānqì yǒuyìdiǎnr lěng.",
+    "vi": "Hôm nay thời tiết hơi lạnh.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这件衣服有一点儿贵。",
+    "pinyin": "Zhè jiàn yīfu yǒuyìdiǎnr guì.",
+    "vi": "Chiếc áo này hơi đắt.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "雨",
+  "pinyin": "yǔ",
+  "meaning_vi": "mưa",
+  "han_viet": "vũ",
+  "part_of_speech": "danh từ",
+  "radical": "雨",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "突然天下起雨来。",
+    "pinyin": "Tūrán tiānxià qǐ yǔ lái.",
+    "vi": "Bỗng nhiên trời mưa.",
+    "source": "Tatoeba #3526255 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "元",
+  "pinyin": "yuán",
+  "meaning_vi": "đơn vị tiền tệ (đặc biệt là nhân dân tệ Trung Quốc)",
+  "han_viet": "nguyên",
+  "part_of_speech": "lượng từ",
+  "radical": "儿",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这本书三十元。",
+    "pinyin": "Zhè běn shū sānshí yuán.",
+    "vi": "Quyển sách này 30 tệ.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "两个苹果十元。",
+    "pinyin": "Liǎng ge píngguǒ shí yuán.",
+    "vi": "Hai quả táo 10 tệ.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "月",
+  "pinyin": "yuè",
+  "meaning_vi": "mặt trăng; tháng; hàng tháng",
+  "han_viet": "nguyệt",
+  "part_of_speech": "danh từ, từ chỉ thời gian",
+  "radical": "月",
+  "stroke_count": 4,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他到这里已经半个月了。",
+    "pinyin": "Tā dào zhèlǐ yǐjīng bàngè yuè le.",
+    "vi": "Ang ấy đến đây đã nửa tháng rồi.",
+    "source": "Tatoeba #3538021 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我在海上已经生活了好几个月。",
+    "pinyin": "Wǒ zài hǎishàng yǐjīng shēnghuó le hǎojǐ gè yuè.",
+    "vi": "Tôi đã sống hàng tháng trên biển.",
+    "source": "Tatoeba #3538002 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "再",
+  "pinyin": "zài",
+  "meaning_vi": "lại; một lần nữa; tái-",
+  "han_viet": "tái",
+  "part_of_speech": "phó từ",
+  "radical": "冂",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你别再跟他争吵了。",
+    "pinyin": "Nǐ bié zài gēn tā zhēngchǎo le.",
+    "vi": "Anh đừng cãi nhau với nó nữa.",
+    "source": "Tatoeba #3526195 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你要再来一块蛋糕吗？",
+    "pinyin": "Nǐ yào zài lái yíkuài dàngāo ma?",
+    "vi": "Anh có muốn miếng bánh ngọt khác không?",
+    "source": "Tatoeba #2318394 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "在",
+  "pinyin": "zài",
+  "meaning_vi": "tồn tại; còn sống; (ai đó hoặc cái gì đó) ở (vị trí)",
+  "han_viet": "tại",
+  "part_of_speech": "giới từ, động từ",
+  "radical": "土",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "汤姆在吗？",
+    "pinyin": "Tāngmǔ zài ma?",
+    "vi": "Tom có ở đó không?",
+    "source": "Tatoeba #8696442 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我以前在山里。",
+    "pinyin": "Wǒ yǐqián zài shān lǐ.",
+    "vi": "Tôi từ trên núi xuống.",
+    "source": "Tatoeba #15 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "再见",
+  "pinyin": "zàijiàn",
+  "meaning_vi": "tạm biệt; gặp lại sau",
+  "han_viet": "tái kiến",
+  "part_of_speech": "động từ",
+  "radical": "冂",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "老师再见，明天见！",
+    "pinyin": "Lǎoshī zàijiàn, míngtiān jiàn!",
+    "vi": "Tạm biệt thầy/cô, hẹn gặp lại ngày mai!",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "再见，回家休息吧！",
+    "pinyin": "Zàijiàn, huíjiā xiūxi ba!",
+    "vi": "Tạm biệt, về nhà nghỉ ngơi đi nhé!",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "早",
+  "pinyin": "zǎo",
+  "meaning_vi": "sớm; buổi sáng; Chào buổi sáng!",
+  "han_viet": "tảo",
+  "part_of_speech": "tính từ",
+  "radical": "日",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我从早考到晚。",
+    "pinyin": "Wǒ cóng zǎo kǎo dào wǎn.",
+    "vi": "Tôi đã làm bài thi từ sáng tới tối.",
+    "source": "Tatoeba #767731 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你该早一点来的。",
+    "pinyin": "Nǐ gāi zǎo yìdiǎn lái de.",
+    "vi": "Lẽ ra bạn nên đến sớm hơn một chút.",
+    "source": "Tatoeba #471376 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "早饭",
+  "pinyin": "zǎofàn",
+  "meaning_vi": "bữa sáng",
+  "han_viet": "tảo phạn",
+  "part_of_speech": "danh từ",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你吃早饭了吗？",
+    "pinyin": "Nǐ chī zǎofàn le ma?",
+    "vi": "Bạn ăn sáng chưa?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我早上七点半吃早饭。",
+    "pinyin": "Wǒ zǎoshang qī diǎn bàn chī zǎofàn.",
+    "vi": "Tôi ăn sáng lúc 7 giờ rưỡi.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "早上",
+  "pinyin": "zǎoshang",
+  "meaning_vi": "buổi sáng sớm",
+  "han_viet": "tảo thượng",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他每天早上八点起床。",
+    "pinyin": "Tā měitiān zǎoshang bā diǎn qǐchuáng.",
+    "vi": "Anh ấy thức dậy lúc tám giờ sáng hàng ngày.",
+    "source": "Tatoeba #3695640 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我每天早上到公园里遛狗。",
+    "pinyin": "Wǒ měitiān zǎoshang dào gōngyuán lǐ liúgǒu.",
+    "vi": "Sáng nào tôi cũng dắt chó đi dạo tại công viên.",
+    "source": "Tatoeba #334688 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "怎么",
+  "pinyin": "zěnme",
+  "meaning_vi": "như thế nào?; cái gì?; tại sao?",
+  "han_viet": "chẩm ma",
+  "part_of_speech": "đại từ",
+  "radical": "心",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个汉字怎么读？",
+    "pinyin": "Zhège hànzì zěnme dú?",
+    "vi": "Chữ Hán này đọc thế nào?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你明天怎么去学校？",
+    "pinyin": "Nǐ míngtiān zěnme qù xuéxiào?",
+    "vi": "Ngày mai bạn đi đến trường bằng cách nào?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "怎么样",
+  "pinyin": "zěnmeyàng",
+  "meaning_vi": "như thế nào?; thế nào?; ra sao?",
+  "han_viet": "chẩm ma dạng",
+  "part_of_speech": "đại từ",
+  "radical": "心",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "今天天气怎么样？",
+    "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+    "vi": "Hôm nay thời tiết thế nào?",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这家饭店的菜怎么样？",
+    "pinyin": "Zhè jiā fàndiàn de cài zěnmeyàng?",
+    "vi": "Món ăn của nhà hàng này thế nào?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "找",
+  "pinyin": "zhǎo",
+  "meaning_vi": "cố gắng tìm; tìm; đến gặp ai đó",
+  "han_viet": "trảo",
+  "part_of_speech": "động từ",
+  "radical": "扌",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "帮我找间空房间。",
+    "pinyin": "Bāng wǒ zhǎo jiān kōngfángjiān.",
+    "vi": "Giúp tôi tìm một căn phòng trống.",
+    "source": "Tatoeba #1944852 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "有谁来找我，你就说我出去了。",
+    "pinyin": "Yǒu shéi lái zhǎo wǒ, nǐ jiù shuō wǒ chūqù le.",
+    "vi": "Có ai đến tìm tôi thì anh bảo tôi đi vắng.",
+    "source": "Tatoeba #3526241 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "这",
+  "pinyin": "zhè",
+  "meaning_vi": "(đại từ) này; những...này",
+  "han_viet": "giá",
+  "part_of_speech": "đại từ",
+  "radical": "辶",
+  "stroke_count": 8,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "可惜这是真的。",
+    "pinyin": "Kěxī zhè shì zhēnde.",
+    "vi": "Tiếc rằng cái đó là sự thật.",
+    "source": "Tatoeba #38 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "这是没办法的。",
+    "pinyin": "Zhè shì méibànfǎ de.",
+    "vi": "Vụ này hết cách rồi.",
+    "source": "Tatoeba #335851 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "这边",
+  "pinyin": "zhèbiān",
+  "meaning_vi": "bên này; ở đây",
+  "han_viet": "giá biên",
+  "part_of_speech": "đại từ",
+  "radical": "辶",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "医院在这边，学校在那边。",
+    "pinyin": "Yīyuàn zài zhèbiān, xuéxiào zài nàbiān.",
+    "vi": "Bệnh viện ở bên này, trường học ở bên kia.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "请看这边！",
+    "pinyin": "Qǐng kàn zhèbiān!",
+    "vi": "Xin hãy nhìn sang bên này!",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "这个",
+  "pinyin": "zhège5",
+  "meaning_vi": "(đại từ) này; (tính từ) này",
+  "han_viet": "giá cá",
+  "part_of_speech": null,
+  "radical": null,
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这个问题很麻烦。",
+    "pinyin": "Zhège5 wèntí hěn máfan.",
+    "vi": "Vấn đề này rất phiền phức.",
+    "source": "Tatoeba #3537640 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "谁负责这个部门？",
+    "pinyin": "Shéi fùzé zhège5 bùmén?",
+    "vi": "Ai phụ trách khâu này?",
+    "source": "Tatoeba #811005 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "这里",
+  "pinyin": "zhèlǐ",
+  "meaning_vi": "ở đây",
+  "han_viet": "giá lý",
+  "part_of_speech": "đại từ",
+  "radical": "辶",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他到这里已经半个月了。",
+    "pinyin": "Tā dào zhèlǐ yǐjīng bàngè yuè le.",
+    "vi": "Ang ấy đến đây đã nửa tháng rồi.",
+    "source": "Tatoeba #3538021 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "这里你可以看到漂亮的颜色组合。",
+    "pinyin": "Zhèlǐ nǐ kěyǐ kàndào piàoliang de yánsè zǔhé.",
+    "vi": "Bạn có thể thấy một tổ hợp màu rất đẹp ở đây.",
+    "source": "Tatoeba #804919 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "真",
+  "pinyin": "zhēn",
+  "meaning_vi": "thật; sự thật; quả thật",
+  "han_viet": "chân",
+  "part_of_speech": "phó từ, tính từ",
+  "radical": "目",
+  "stroke_count": 10,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "天气真好 ！",
+    "pinyin": "Tiānqì zhēn hǎo!",
+    "vi": "Thời tiết thật đẹp!",
+    "source": "Tatoeba #3537644 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "你男朋友真帅！",
+    "pinyin": "Nǐ nánpéngyou zhēn shuài!",
+    "vi": "Bạn trai của bạn đẹp trai quá!",
+    "source": "Tatoeba #3537648 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "正在",
+  "pinyin": "zhèngzài",
+  "meaning_vi": "đang ở (thời điểm đó); ngay tại (nơi đó); đang trong quá trình (làm gì đó)",
+  "han_viet": "chính tại",
+  "part_of_speech": "phó từ",
+  "radical": "止",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我正在跟谁讲话？",
+    "pinyin": "Wǒ zhèngzài gēn shéi jiǎnghuà?",
+    "vi": "Tôi đang nói chuyện với ai đây?",
+    "source": "Tatoeba #353485 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "目前正在考虑是否由她来做这项工作。",
+    "pinyin": "Mùqián zhèngzài kǎolǜ shìfǒu yóu tā lái zuò zhè xiàng gōngzuò.",
+    "vi": "Trước mắt đang cân nhắc xem có để cho anh ta làm công việc này hay không.",
+    "source": "Tatoeba #4932035 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "这儿",
+  "pinyin": "zhèr",
+  "meaning_vi": "ở đây",
+  "han_viet": "giá",
+  "part_of_speech": "đại từ",
+  "radical": "辶",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我住在这儿。",
+    "pinyin": "Wǒ zhù zài zhèr.",
+    "vi": "Tôi sống ở đây.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "这儿的苹果非常好吃。",
+    "pinyin": "Zhèr de píngguǒ fēicháng hǎochī.",
+    "vi": "Táo ở đây vô cùng ngon.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "这些",
+  "pinyin": "zhèxiē",
+  "meaning_vi": "những... này",
+  "han_viet": "giá ta",
+  "part_of_speech": "đại từ",
+  "radical": "辶",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我只知道这些。",
+    "pinyin": "Wǒ zhī zhīdào zhèxiē.",
+    "vi": "Tôi chỉ biết thế thôi.",
+    "source": "Tatoeba #3526251 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我认识这些学生。",
+    "pinyin": "Wǒ rènshi zhèxiē xuésheng.",
+    "vi": "Tôi biết những sinh viên này.",
+    "source": "Tatoeba #3537985 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "只",
+  "pinyin": "zhī",
+  "meaning_vi": "hạt bắt đầu chín",
+  "han_viet": "chích",
+  "part_of_speech": "phó từ, lượng từ",
+  "radical": "口",
+  "stroke_count": 5,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我只知道这些。",
+    "pinyin": "Wǒ zhī zhīdào zhèxiē.",
+    "vi": "Tôi chỉ biết thế thôi.",
+    "source": "Tatoeba #3526251 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我只写了两行。",
+    "pinyin": "Wǒ zhī xiě le liǎng xíng.",
+    "vi": "Tôi viết có hai dòng thôi.",
+    "source": "Tatoeba #3538041 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "知道",
+  "pinyin": "zhīdào",
+  "meaning_vi": "biết; nhận thức được; cũng đọc là",
+  "han_viet": "tri đạo",
+  "part_of_speech": "động từ",
+  "radical": "矢",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我只知道这些。",
+    "pinyin": "Wǒ zhī zhīdào zhèxiē.",
+    "vi": "Tôi chỉ biết thế thôi.",
+    "source": "Tatoeba #3526251 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "我知道相信这一点。",
+    "pinyin": "Wǒ zhīdào xiāngxìn zhè yìdiǎn.",
+    "vi": "Tôi được biết tin đó.",
+    "source": "Tatoeba #6678087 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "中国",
+  "pinyin": "Zhōngguó",
+  "meaning_vi": "Trung Quốc",
+  "han_viet": "trung quốc",
+  "part_of_speech": "địa danh",
+  "radical": "丨",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "中国发展得很快。",
+    "pinyin": "Zhōngguó fāzhǎn déhěn kuài.",
+    "vi": "Trung Quốc phát triển rất nhanh.",
+    "source": "Tatoeba #3702663 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "中国很快地发展。",
+    "pinyin": "Zhōngguó hěn kuài de fāzhǎn.",
+    "vi": "Trung Quốc phát triển nhanh chóng.",
+    "source": "Tatoeba #3702665 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "中文",
+  "pinyin": "Zhōngwén",
+  "meaning_vi": "ngôn ngữ Trung Quốc",
+  "han_viet": "trung văn",
+  "part_of_speech": "danh từ riêng",
+  "radical": "丨",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我很喜欢看中文电影。",
+    "pinyin": "Wǒ hěn xǐhuan kàn Zhōngwén diànyǐng.",
+    "vi": "Tôi rất thích xem phim tiếng Trung.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "我买了三本中文书。",
+    "pinyin": "Wǒ mǎi le sān běn Zhōngwén shū.",
+    "vi": "Tôi đã mua ba quyển sách tiếng Trung.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "中午",
+  "pinyin": "zhōngwǔ",
+  "meaning_vi": "buổi trưa; trưa",
+  "han_viet": "trung ngọ",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "丨",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我中午十二点吃午饭。",
+    "pinyin": "Wǒ zhōngwǔ shí'èr diǎn chī wǔfàn.",
+    "vi": "Buổi trưa tôi ăn cơm lúc 12 giờ.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "今天中午很热。",
+    "pinyin": "Jīntiān zhōngwǔ hěn rè.",
+    "vi": "Trưa nay rất nóng.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "中学",
+  "pinyin": "zhōngxué",
+  "meaning_vi": "trường trung học",
+  "han_viet": "trung học",
+  "part_of_speech": "danh từ",
+  "radical": "丨",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我是在日本上的中学。",
+    "pinyin": "Wǒ shì zài rìběn shàng de zhōngxué.",
+    "vi": "Tôi đã học trung học tại Nhật Bản.",
+    "source": "Tatoeba #2737437 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "中学生",
+  "pinyin": "zhōngxuéshēng",
+  "meaning_vi": "học sinh trung học; học sinh cấp ba",
+  "han_viet": "trung học sinh",
+  "part_of_speech": "danh từ",
+  "radical": "丨",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我弟弟是中学生。",
+    "pinyin": "Wǒ dìdi shì zhōngxuéshēng.",
+    "vi": "Em trai tôi là học sinh trung học.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "中学生上午七点半上课。",
+    "pinyin": "Zhōngxuéshēng shàngwǔ qī diǎn bàn shàngkè.",
+    "vi": "Học sinh trung học vào lớp lúc 7 giờ rưỡi sáng.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "住",
+  "pinyin": "zhù",
+  "meaning_vi": "sống; ở; lưu lại",
+  "han_viet": "trú",
+  "part_of_speech": "động từ",
+  "radical": "亻",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我有个朋友住在札幌。",
+    "pinyin": "Wǒ yǒu gè péngyou zhù zài zháhuǎng.",
+    "vi": "Tôi có một người bạn sống ở Sapporo.",
+    "source": "Tatoeba #421305 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "桌子",
+  "pinyin": "zhuōzi",
+  "meaning_vi": "bàn; bàn làm việc",
+  "han_viet": "trác tử",
+  "part_of_speech": "danh từ",
+  "radical": "木",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "这张桌子不好。",
+    "pinyin": "Zhè zhāng zhuōzi bùhǎo.",
+    "vi": "Cái bàn này không tốt.",
+    "source": "Tatoeba #3537965 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "既然买了桌子就一并把椅子也买了吧。",
+    "pinyin": "Jìrán mǎi le zhuōzi jiù yíbìng bǎ yǐzi yě mǎi le ba.",
+    "vi": "Đã mua cái bàn thì mua luôn cái ghế.",
+    "source": "Tatoeba #3538049 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "字",
+  "pinyin": "zì",
+  "meaning_vi": "chữ; ký hiệu; kí tự",
+  "han_viet": "tự",
+  "part_of_speech": "danh từ",
+  "radical": "子",
+  "stroke_count": 6,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我认识这个字。",
+    "pinyin": "Wǒ rènshi zhège zì.",
+    "vi": "Tôi biết chữ này.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "老师写字很好看。",
+    "pinyin": "Lǎoshī xiězì hěn hǎokàn.",
+    "vi": "Thầy giáo viết chữ rất đẹp.",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "坐",
+  "pinyin": "zuò",
+  "meaning_vi": "ngồi; ngồi xuống; đi (xe buýt, máy bay, v.v.)",
+  "han_viet": "tọa",
+  "part_of_speech": "động từ",
+  "radical": "土",
+  "stroke_count": 7,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "他常常坐着看书一连好几个小时。",
+    "pinyin": "Tā chángcháng zuò zhe kànshū yìlián hǎojǐ gè xiǎoshí.",
+    "vi": "Cô ấy thường ngồi xem sách vài tiếng liền.",
+    "source": "Tatoeba #1316016 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "做",
+  "pinyin": "zuò",
+  "meaning_vi": "làm; sản xuất; viết; sáng tác",
+  "han_viet": "tố",
+  "part_of_speech": "động từ",
+  "radical": "亻",
+  "stroke_count": 11,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "你犯得上这样做吗？",
+    "pinyin": "Nǐ fàndeshàng zhèyàng zuò ma?",
+    "vi": "Mày có đáng phải làm thế này không?",
+    "source": "Tatoeba #3709249 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "告诉她我在做晚饭。",
+    "pinyin": "Gàosu tā wǒ zài zuò wǎnfàn.",
+    "vi": "Bảo cô ấy tôi đang nấu cơm tối.",
+    "source": "Tatoeba #5967320 (CC BY 2.0 FR)"
+   }
+  ]
+ },
+ {
+  "hanzi": "做饭",
+  "pinyin": "zuòfàn",
+  "meaning_vi": "chuẩn bị bữa ăn; nấu ăn",
+  "han_viet": "tố phạn",
+  "part_of_speech": "động từ",
+  "radical": "亻",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "妈妈正在家做饭呢。",
+    "pinyin": "Māma zhèngzài jiā zuòfàn ne.",
+    "vi": "Mẹ đang nấu cơm ở nhà.",
+    "source": "self-written"
+   },
+   {
+    "hanzi": "你会做饭吗？",
+    "pinyin": "Nǐ huì zuòfàn ma?",
+    "vi": "Bạn có biết nấu ăn không?",
+    "source": "self-written"
+   }
+  ]
+ },
+ {
+  "hanzi": "昨天",
+  "pinyin": "zuótiān",
+  "meaning_vi": "hôm qua",
+  "han_viet": "tạc thiên",
+  "part_of_speech": "từ chỉ thời gian",
+  "radical": "日",
+  "stroke_count": null,
+  "source": "HSK 2025 list: krmanik/HSK-3.0 (CC BY-SA 4.0); meaning: CVDICT (CC BY-SA 4.0); readings/POS: complete-hsk-vocabulary (MIT)",
+  "examples": [
+   {
+    "hanzi": "我昨天被解雇了。",
+    "pinyin": "Wǒ zuótiān bèi jiěgù le.",
+    "vi": "Tôi đã bị sa thải hồi hôm qua.",
+    "source": "Tatoeba #777587 (CC BY 2.0 FR)"
+   },
+   {
+    "hanzi": "昨天，我收到一封用英语写的信。",
+    "pinyin": "Zuótiān, wǒ shōudào yì fēng yòng yīngyǔ xiě de xìn.",
+    "vi": "Hôm qua, tôi có nhận một bức thư viết bằng tiếng Anh.",
+    "source": "Tatoeba #334643 (CC BY 2.0 FR)"
+   }
+  ]
+ }
+]

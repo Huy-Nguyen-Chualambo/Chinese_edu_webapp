@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "hsk4-de-thi-thu-mini",
+    "hsk_level": 4,
+    "title_vi": "Đề thi thử mini HSK 4",
+    "time_limit_min": 30,
+    "pass_score": 60,
+    "questions": [
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Vì sao người nói đến muộn?",
+        "tts_text": "真不好意思，路上堵车，所以我来晚了。",
+        "options": [
+          "Vì tắc đường",
+          "Vì ngủ quên",
+          "Vì trời mưa",
+          "Vì lỡ tàu"
+        ],
+        "answer": "Vì tắc đường",
+        "points": 6,
+        "explanation_vi": "路上堵车 — đường bị tắc."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Cuộc họp thế nào?",
+        "tts_text": "由于经理去出差了，明天的会议推迟到下个星期。",
+        "options": [
+          "Bị hủy",
+          "Vẫn họp ngày mai",
+          "Đổi địa điểm",
+          "Hoãn sang tuần sau"
+        ],
+        "answer": "Hoãn sang tuần sau",
+        "points": 6,
+        "explanation_vi": "推迟到下个星期 — hoãn sang tuần sau."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói nghĩ gì về món ăn?",
+        "tts_text": "这个菜好吃是好吃，就是有点儿太咸了。",
+        "options": [
+          "Ngon nhưng hơi mặn",
+          "Không ngon",
+          "Quá cay",
+          "Rất rẻ"
+        ],
+        "answer": "Ngon nhưng hơi mặn",
+        "points": 6,
+        "explanation_vi": "X是X，就是…… — X thì X thật, chỉ là…."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói sẽ làm gì?",
+        "tts_text": "不管明天下不下雨，我都要去爬山。",
+        "options": [
+          "Chỉ đi khi trời đẹp",
+          "Ở nhà nếu mưa",
+          "Không đi leo núi",
+          "Đi leo núi dù trời có mưa"
+        ],
+        "answer": "Đi leo núi dù trời có mưa",
+        "points": 6,
+        "explanation_vi": "不管……都…… — bất kể… đều…."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Điều gì đã xảy ra?",
+        "tts_text": "我差点儿忘了带护照，还好妈妈提醒了我。",
+        "options": [
+          "Đã quên hộ chiếu",
+          "Suýt quên hộ chiếu",
+          "Mẹ quên hộ chiếu",
+          "Mất hộ chiếu"
+        ],
+        "answer": "Suýt quên hộ chiếu",
+        "points": 6,
+        "explanation_vi": "差点儿忘了 — suýt nữa quên."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: So với đi xe buýt, đi tàu điện ngầm thế nào?",
+        "tts_text": "坐公交车不如坐地铁方便。",
+        "options": [
+          "Kém tiện hơn",
+          "Tiện như nhau",
+          "Tiện hơn",
+          "Đắt hơn"
+        ],
+        "answer": "Tiện hơn",
+        "points": 6,
+        "explanation_vi": "A 不如 B — A không bằng B, tức tàu điện ngầm tiện hơn."
+      },
+      {
+        "section": "reading",
+        "prompt": "“仔细” nghĩa là:",
+        "options": [
+          "cẩn thận, kỹ lưỡng",
+          "nhanh chóng",
+          "đơn giản",
+          "nghiêm trọng"
+        ],
+        "answer": "cẩn thận, kỹ lưỡng",
+        "points": 7
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: ___你已经决定了，就别再想了。",
+        "options": [
+          "即使",
+          "尽管",
+          "既然",
+          "不管"
+        ],
+        "answer": "既然",
+        "points": 7,
+        "explanation_vi": "既然……就…… — đã… thì…."
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 这个字太难了，___老师都不认识。",
+        "options": [
+          "连",
+          "就",
+          "却",
+          "并"
+        ],
+        "answer": "连",
+        "points": 7,
+        "explanation_vi": "连……都…… — ngay cả… cũng…."
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 快一点儿，___就要迟到了。",
+        "options": [
+          "因此",
+          "否则",
+          "于是",
+          "然而"
+        ],
+        "answer": "否则",
+        "points": 7,
+        "explanation_vi": "否则 — nếu không thì."
+      },
+      {
+        "section": "reading",
+        "prompt": "“Không phải tôi không muốn đi, mà là không có thời gian.” là câu nào?",
+        "options": [
+          "我不是不想去，就是没有时间。",
+          "我不想去，而是没有时间。",
+          "我不是不想去，而是没有时间。",
+          "我不是想去，而是有时间。"
+        ],
+        "answer": "我不是不想去，而是没有时间。",
+        "points": 7,
+        "explanation_vi": "不是……而是……"
+      },
+      {
+        "section": "reading",
+        "prompt": "Đọc: 小明本来打算周末去旅游，可是突然要加班，只好取消了计划。Câu nào đúng?",
+        "options": [
+          "Tiểu Minh đã đi du lịch",
+          "Tiểu Minh phải tăng ca nên hủy kế hoạch",
+          "Tiểu Minh không thích đi du lịch",
+          "Tiểu Minh tăng ca xong rồi đi du lịch"
+        ],
+        "answer": "Tiểu Minh phải tăng ca nên hủy kế hoạch",
+        "points": 7
+      },
+      {
+        "section": "writing",
+        "prompt": "Viết chữ Hán cho “jīngyàn” (kinh nghiệm):",
+        "options": [],
+        "answer": "经验",
+        "points": 11
+      },
+      {
+        "section": "writing",
+        "prompt": "Sắp xếp và viết lại thành câu: 把 / 我 / 作业 / 已经 / 做完了",
+        "options": [],
+        "answer": "我已经把作业做完了",
+        "points": 11,
+        "explanation_vi": "Chủ ngữ + phó từ + 把 + tân ngữ + động từ + bổ ngữ."
+      }
+    ]
+  }
+]

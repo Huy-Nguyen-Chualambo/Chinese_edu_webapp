@@ -1,0 +1,51 @@
+# Hán-Việt tự viết (cần người rà soát). Cú pháp: 字:âm  hoặc chữ đa âm: 字:âm_mặc_định,âm2@pinyin_số
+# HSK 1
+出:xuất 面:diện 上:thượng 中:trung 年:niên 有:hữu 外:ngoại 时:thời 期:kỳ 来:lai 车:xa 分:phân 打:đả 开:khai 儿:nhi
+高:cao 后:hậu 点:điểm 机:cơ 公:công 得:đắc 前:tiền 天:thiên 气:khí 下:hạ 电:điện 手:thủ 小:tiểu 会:hội,cối@kuai4
+本:bản 对:đối 工:công 作:tác 口:khẩu 事:sự 名:danh 同:đồng 道:đạo 到:đáo 看:khán 以:dĩ 明:minh 日:nhật 要:yếu
+能:năng 现:hiện 新:tân 文:văn 话:thoại 常:thường 关:quan 起:khởi 国:quốc 间:gian 客:khách 女:nữ 热:nhiệt 正:chính
+听:thính 见:kiến 可:khả 认:nhận 语:ngữ 回:hồi 便:tiện 说:thuyết 样:dạng 商:thương 先:tiên 服:phục 包:bao 边:biên
+病:bệnh 视:thị 房:phòng 个:cá 字:tự 果:quả 去:khứ 题:đề 想:tưởng 在:tại 市:thị 院:viện 西:tây 少:thiểu,thiếu@shao4
+号:hiệu 件:kiện 课:khóa 问:vấn 晚:vãn 白:bạch 歌:ca 了:liễu 请:thỉnh 么:ma 习:tập 只:chỉ,chích@zhi1 住:trú 超:siêu
+店:điếm 影:ảnh 读:độc 里:lý 忙:mang 系:hệ 那:na 男:nam 太:thái 衣:y 早:tảo 这:giá 真:chân 东:đông 飞:phi 今:kim
+觉:giác 们:môn 米:mễ 士:sĩ 班:ban 雨:vũ 元:nguyên 月:nguyệt 再:tái 知:tri 兴:hưng,hứng@xing4 贵:quý 火:hỏa 没:một
+哪:na 些:ta 奶:nãi 钱:tiền 识:thức 写:tả 喜:hỉ 星:tinh 医:y 茶:trà 租:tô 脑:não 都:đô 还:hoàn 玩:ngoạn 和:hòa
+零:linh 千:thiên 午:ngọ 候:hậu 做:tố 百:bách 半:bán 孩:hài 姐:thư 条:điều 亮:lượng 十:thập 四:tứ 岁:tuế 休:hưu
+息:tức 怎:chẩm 菜:thái 唱:xướng 非:phi 钟:chung 给:cấp 蛋:đản 冷:lãnh 两:lưỡng 卖:mại 买:mãi 妹:muội 牛:ngưu
+宜:nghi 床:sàng 睡:thụy 谢:tạ 欢:hoan 雪:tuyết 校:hiệu 也:dã 找:trảo 吧:ba 穿:xuyên 哥:ca 司:ti 汉:hán 几:kỷ
+叫:khiếu 鸡:kê 块:khối 六:lục 猫:miêu 漂:phiêu 什:thập 它:tha 她:tha 喂:úy 五:ngũ 椅:ỷ 坐:tọa 第:đệ 狗:cẩu
+很:ngận 饺:giảo 九:cửu 呢:ni 您:nâm 苹:bình 七:thất 谁:thùy 桌:trác 昨:tạc
+# HSK 2
+动:động 地:địa 体:thể 自:tự 过:quá 场:trường 头:đầu 意:ý 长:trường,trưởng@zhang3 路:lộ 然:nhiên 为:vi,vị@wei4
+进:tiến 情:tình 色:sắc 球:cầu 身:thân 表:biểu 交:giao 运:vận 位:vị 比:tỷ 别:biệt 从:tòng 近:cận 经:kinh 快:khoái
+考:khảo 网:võng 往:vãng 等:đẳng 花:hoa 记:ký 试:thí 思:tư 门:môn 教:giáo 票:phiếu 乐:lạc,nhạc@yue4 游:du 步:bộ
+望:vọng 远:viễn 次:thứ 画:họa 所:sở 周:chu 馆:quán 酒:tửu 夫:phu 着:trước 足:túc 笔:bút 告:cáo 离:ly 旅:lữ
+笑:tiếu 眼:nhãn 因:nhân 准:chuẩn 备:bị 最:tối 词:từ 红:hồng 室:thất 就:tựu 送:tống 完:hoàn 万:vạn 洗:tẩy 药:dược
+错:thác 站:trạm 跑:bào 跳:khiêu 跟:cân 黑:hắc 坏:hoại 绿:lục 舞:vũ 姓:tính 爷:gia 已:dĩ 走:tẩu 帮:bang 但:đãn
+铁:thiết 介:giới 始:thủy 裤:khố 楼:lâu 疼:đông 忘:vong 右:hữu 鱼:ngư 左:tả 懂:đổng 诉:tố 累:lụy 慢:mạn 晴:tình
+妻:thê 让:nhượng 肉:nhục 舒:thư 虽:tuy 颜:nhan 啊:a 绍:thiệu 咖:ca 啡:phi 篮:lam 每:mỗi 拿:nã 鸟:điểu 旁:bàng
+踢:thích 希:hy 睛:tình 阴:âm 泳:vịnh 丈:trượng 己:kỷ
+# HSK 3
+发:phát 心:tâm 用:dụng 行:hành,hàng@hang2 成:thành 力:lực 于:vu 实:thực 理:lý 方:phương 定:định 物:vật 业:nghiệp
+当:đương,đáng@dang4 合:hợp 相:tương,tướng@xiang4 重:trọng,trùng@chong2 主:chủ 法:pháp 加:gia 感:cảm 收:thu
+难:nan,nạn@nan4 化:hóa 放:phóng 信:tín 员:viên 全:toàn 处:xứ,xử@chu3 节:tiết 平:bình 数:số,sổ@shu3 特:đặc
+提:đề 单:đơn 接:tiếp 安:an 如:như 风:phong 区:khu 总:tổng 报:báo 假:giả 海:hải 结:kết 解:giải 目:mục
+调:điều,điệu@diao4 受:thụ 应:ứng,ưng@ying1 办:biện 助:trợ 级:cấp 务:vụ 复:phục 者:giả 求:cầu 演:diễn 初:sơ
+图:đồ 展:triển 干:can,cán@gan4 空:không 清:thanh 其:kỳ 选:tuyển 料:liệu 片:phiến 差:sai 害:hại 适:thích 照:chiếu
+极:cực 音:âm 激:kích 必:tất 除:trừ 带:đới 算:toán 园:viên 短:đoản 急:cấp 持:trì 声:thanh 活:hoạt 种:chủng
+变:biến 赛:tái 久:cửu 才:tài 南:nam 而:nhi 向:hướng 据:cứ 像:tượng 讲:giảng 历:lịch 留:lưu 毛:mao 共:cộng
+直:trực 愿:nguyện 顾:cố 参:tham 查:tra 典:điển 环:hoàn 答:đáp 议:nghị 护:hộ 检:kiểm 坚:kiên 婚:hôn 决:quyết
+刻:khắc 练:luyện 满:mãn 轻:khinh 容:dung 易:dịch 山:sơn 鲜:tiên 养:dưỡng 言:ngôn 终:chung 担:đảm 扫:tảo 灯:đăng
+趣:thú 刚:cương 注:chú 故:cố 怕:phạ 码:mã 换:hoán 季:quý 简:giản 健:kiện 角:giác 卡:tạp 居:cư 育:dục 突:đột
+需:nhu 邮:bưu 遇:ngộ 静:tĩnh 被:bị 冰:băng 层:tầng 城:thành 概:khái 烧:thiêu 更:canh,cánh@geng4 黄:hoàng 或:hoặc
+借:tá 礼:lễ 马:mã 奇:kỳ 树:thụ 阳:dương 香:hương 牙:nha 银:ngân 饮:ẩm 戏:hí 张:trương 纸:chỉ 遍:biến 较:giảo
+箱:tương 草:thảo 尝:thường 迟:trì 船:thuyền 春:xuân 糕:cao 段:đoạn 耳:nhĩ 朵:đóa 封:phong 冒:mạo 根:căn 境:cảnh
+迎:nghênh 脚:cước 街:nhai 束:thúc 乎:hồ 旧:cựu 凉:lương 聊:liêu 拍:phách 盘:bàn 汽:khí 沙:sa 世:thế 刷:xoát
+甜:điềm 鞋:hài 闻:văn 响:hưởng 末:mạt 姨:di 把:bả 搬:ban 凌:lăng 宾:tân 熊:hùng 梯:thê 丢:đâu 冬:đông 饿:ngạ
+且:thả 附:phụ 该:cai 净:tịnh 斤:cân 河:hà 板:bản 康:khang 句:cú 渴:khát 脸:kiểm 辆:lượng 胖:bàn 怪:quái 界:giới
+双:song 叔:thúc 糖:đường 卫:vệ 屋:ốc 夏:hạ 瓜:qua 页:hiệt 越:việt 羽:vũ 脏:tảng,tạng@zang4 嘴:chủy 矮:ải 阿:a
+饱:bão 须:tu 绩:tích 衬:sấn 衫:sam 聪:thông 锻:đoán 炼:luyện 刮:quát 哭:khốc 筷:khoái 矿:khoáng 泉:tuyền 蓝:lam
+邻:lân 史:sử 努:nỗ 爬:bà 啤:bi 瓶:bình 骑:kỵ 铅:duyên 楚:sở 秋:thu 裙:quần 伞:tản 勺:chước 瘦:sấu 挺:đĩnh
+腿:thối 碗:oản 蕉:tiêu 惯:quán 李:lý 澡:tảo 择:trạch 羊:dương 般:ban 又:hựu 咱:cha
+# Từ ghép có âm Hán-Việt riêng (chữ cùng pinyin nhưng khác âm)
+容易:dung_dị 好:hảo,hiếu@hao4

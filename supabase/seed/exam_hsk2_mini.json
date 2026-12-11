@@ -1,0 +1,25 @@
+[
+  {
+    "slug": "hsk2-de-thi-thu-mini",
+    "hsk_level": 2,
+    "title_vi": "Đề thi thử mini HSK 2",
+    "time_limit_min": 20,
+    "pass_score": 60,
+    "questions": [
+      {"section": "listening", "prompt": "Nghe và chọn: Người nói đến bằng gì?", "tts_text": "我是坐地铁来的。", "options": ["Tàu điện ngầm", "Taxi", "Xe buýt", "Đi bộ"], "answer": "Tàu điện ngầm", "points": 6, "explanation_vi": "是坐地铁来的 — đến bằng tàu điện ngầm."},
+      {"section": "listening", "prompt": "Nghe và chọn: Ai cao hơn?", "tts_text": "我哥哥比我高。", "options": ["Người nói", "Hai người cao bằng nhau", "Anh trai người nói", "Em trai người nói"], "answer": "Anh trai người nói", "points": 6, "explanation_vi": "A 比 B 高 — A cao hơn B."},
+      {"section": "listening", "prompt": "Nghe và chọn: Người nói đã từng làm gì?", "tts_text": "我去过两次中国。", "options": ["Chưa từng đến Trung Quốc", "Đến Trung Quốc hai lần", "Sắp đến Trung Quốc", "Sống ở Trung Quốc hai năm"], "answer": "Đến Trung Quốc hai lần", "points": 6, "explanation_vi": "去过两次 — đã từng đi hai lần."},
+      {"section": "listening", "prompt": "Nghe và chọn: Sắp xảy ra chuyện gì?", "tts_text": "快要下雨了，我们回家吧。", "options": ["Trời sắp nắng", "Trời đang mưa to", "Trời sắp mưa", "Trời đã tạnh"], "answer": "Trời sắp mưa", "points": 6, "explanation_vi": "快要……了 — sắp."},
+      {"section": "listening", "prompt": "Nghe và chọn: Nhà vệ sinh ở đâu?", "tts_text": "洗手间在药店的左边。", "options": ["Bên phải hiệu thuốc", "Trong hiệu thuốc", "Sau hiệu thuốc", "Bên trái hiệu thuốc"], "answer": "Bên trái hiệu thuốc", "points": 6},
+      {"section": "listening", "prompt": "Nghe và chọn: Vì sao người nói không đi học?", "tts_text": "因为我生病了，所以今天没去上课。", "options": ["Vì bị ốm", "Vì trời mưa", "Vì bận", "Vì đi du lịch"], "answer": "Vì bị ốm", "points": 6, "explanation_vi": "因为我生病了 — vì tôi bị ốm."},
+      {"section": "reading", "prompt": "“准备” nghĩa là:", "options": ["bắt đầu", "chuẩn bị", "giới thiệu", "hy vọng"], "answer": "chuẩn bị", "points": 7},
+      {"section": "reading", "prompt": "Chọn từ điền vào chỗ trống: 他跑___很快。", "options": ["的", "地", "得", "着"], "answer": "得", "points": 7, "explanation_vi": "Động từ + 得 + tính từ."},
+      {"section": "reading", "prompt": "Chọn từ điền vào chỗ trống: 你喝咖啡___喝茶？", "options": ["还是", "和", "也", "但是"], "answer": "还是", "points": 7, "explanation_vi": "Câu hỏi lựa chọn dùng 还是."},
+      {"section": "reading", "prompt": "Chọn từ điền vào chỗ trống: ___今天很冷，但是他没穿很多衣服。", "options": ["因为", "所以", "就", "虽然"], "answer": "虽然", "points": 7, "explanation_vi": "虽然……但是…… — tuy… nhưng…"},
+      {"section": "reading", "prompt": "“Mẹ bảo tôi đi mua hoa quả.” là câu nào?", "options": ["妈妈让我去买水果。", "我让妈妈去买水果。", "妈妈去让我买水果。", "妈妈买水果让我。"], "answer": "妈妈让我去买水果。", "points": 7},
+      {"section": "reading", "prompt": "Đọc: 我家离学校很近，我每天走路去学校，十分钟就到了。Câu nào đúng?", "options": ["Nhà người nói xa trường", "Người nói đi xe buýt đến trường", "Người nói đi bộ mười phút đến trường", "Người nói đi học muộn"], "answer": "Người nói đi bộ mười phút đến trường", "points": 7},
+      {"section": "writing", "prompt": "Viết chữ Hán cho “yǐjīng” (đã):", "options": [], "answer": "已经", "points": 11},
+      {"section": "writing", "prompt": "Sắp xếp và viết lại thành câu: 比 / 今天 / 热 / 昨天", "options": [], "answer": "今天比昨天热", "points": 11, "explanation_vi": "A 比 B + tính từ."}
+    ]
+  }
+]

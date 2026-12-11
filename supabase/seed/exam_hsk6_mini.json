@@ -1,0 +1,186 @@
+[
+  {
+    "slug": "hsk6-de-thi-thu-mini",
+    "hsk_level": 6,
+    "title_vi": "Đề thi thử mini HSK 6",
+    "time_limit_min": 40,
+    "pass_score": 60,
+    "questions": [
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói cảm thấy thế nào?",
+        "tts_text": "跑了一天，我累透了，只想好好睡一觉。",
+        "options": [
+          "Rất phấn khởi",
+          "Hơi đói",
+          "Mệt rã rời",
+          "Bình thường"
+        ],
+        "answer": "Mệt rã rời",
+        "points": 6,
+        "explanation_vi": "累透了 — mệt rã rời."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Khi nào anh ấy mới đến?",
+        "tts_text": "除非你亲自去请他，否则他是不会来的。",
+        "options": [
+          "Chắc chắn sẽ đến",
+          "Chỉ khi bạn đích thân mời",
+          "Đến cùng bạn bè",
+          "Đã đến rồi"
+        ],
+        "answer": "Chỉ khi bạn đích thân mời",
+        "points": 6,
+        "explanation_vi": "除非……否则…… — trừ phi… nếu không thì…."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Điều gì đã xảy ra?",
+        "tts_text": "我们本来打算去爬山，不料下起了大雨。",
+        "options": [
+          "Đã leo núi xong",
+          "Đổi sang đi biển",
+          "Trời đổ mưa bất ngờ",
+          "Không ai muốn đi"
+        ],
+        "answer": "Trời đổ mưa bất ngờ",
+        "points": 6,
+        "explanation_vi": "不料 — không ngờ."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói nghĩ gì về đồ đắt?",
+        "tts_text": "贵的东西未必就好，关键要看是否适合自己。",
+        "options": [
+          "Đồ đắt luôn tốt",
+          "Không bao giờ mua đồ đắt",
+          "Đồ rẻ tốt hơn",
+          "Đồ đắt chưa chắc đã tốt"
+        ],
+        "answer": "Đồ đắt chưa chắc đã tốt",
+        "points": 6,
+        "explanation_vi": "未必 — chưa chắc."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Mục đích để lại số điện thoại là gì?",
+        "tts_text": "请留下您的电话号码，以便我们及时联系您。",
+        "options": [
+          "Để tiện liên lạc kịp thời",
+          "Để nhận quà",
+          "Để đăng ký thành viên",
+          "Để thanh toán"
+        ],
+        "answer": "Để tiện liên lạc kịp thời",
+        "points": 6,
+        "explanation_vi": "以便 — để tiện."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Thầy giáo đã làm gì?",
+        "tts_text": "老师一再提醒我们，考试的时候千万不能粗心。",
+        "options": [
+          "Thầy chưa nói gì",
+          "Thầy nhắc đi nhắc lại phải cẩn thận",
+          "Thầy khen học sinh",
+          "Kỳ thi đã kết thúc"
+        ],
+        "answer": "Thầy nhắc đi nhắc lại phải cẩn thận",
+        "points": 6,
+        "explanation_vi": "一再 — nhiều lần."
+      },
+      {
+        "section": "reading",
+        "prompt": "“珍惜” nghĩa là:",
+        "options": [
+          "lãng phí",
+          "trân trọng",
+          "tranh giành",
+          "tưởng tượng"
+        ],
+        "answer": "trân trọng",
+        "points": 7
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: ___参加比赛的人，都能得到一份礼物。",
+        "options": [
+          "凡是",
+          "除非",
+          "就算",
+          "以便"
+        ],
+        "answer": "凡是",
+        "points": 7,
+        "explanation_vi": "凡是……都…… — phàm là… đều…."
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 他虽然年轻，___很有经验。",
+        "options": [
+          "以免",
+          "却",
+          "要么",
+          "则"
+        ],
+        "answer": "却",
+        "points": 7,
+        "explanation_vi": "虽……却…… — tuy… nhưng…."
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 我___才买到这张票。",
+        "options": [
+          "很容易",
+          "容易",
+          "不容易",
+          "好不容易"
+        ],
+        "answer": "好不容易",
+        "points": 7,
+        "explanation_vi": "好不容易才…… — khó khăn lắm mới…."
+      },
+      {
+        "section": "reading",
+        "prompt": "“Một trận mưa lớn đã làm hỏng con đường.” là câu nào?",
+        "options": [
+          "路把一场大雨冲坏了。",
+          "一场大雨被路冲坏了。",
+          "一场大雨冲坏把路了。",
+          "一场大雨把路冲坏了。"
+        ],
+        "answer": "一场大雨把路冲坏了。",
+        "points": 7,
+        "explanation_vi": "Câu 把 với chủ ngữ là sự vật."
+      },
+      {
+        "section": "reading",
+        "prompt": "Đọc: 现在很多人习惯网上购物，方便是方便，可是也容易买很多用不着的东西。Ý chính là gì?",
+        "options": [
+          "Mua sắm trực tuyến tiện nhưng dễ mua đồ không cần",
+          "Mua sắm trực tuyến rất bất tiện",
+          "Không ai mua sắm trực tuyến",
+          "Đồ trên mạng đều rẻ"
+        ],
+        "answer": "Mua sắm trực tuyến tiện nhưng dễ mua đồ không cần",
+        "points": 7
+      },
+      {
+        "section": "writing",
+        "prompt": "Viết chữ Hán cho “zérèn” (trách nhiệm):",
+        "options": [],
+        "answer": "责任",
+        "points": 11
+      },
+      {
+        "section": "writing",
+        "prompt": "Sắp xếp và viết lại thành câu: 要么 / 你去 / 我去 / 要么",
+        "options": [],
+        "answer": "要么你去要么我去",
+        "points": 11,
+        "explanation_vi": "要么 A，要么 B — hoặc A hoặc B."
+      }
+    ]
+  }
+]

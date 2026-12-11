@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-be-vietnam), system-ui, sans-serif;
+  --font-han: var(--font-noto-sc), "Noto Sans SC", sans-serif;
+
+  --color-cream: #fff8ef;
+  --color-ink: #1f1b3a;          /* body text, AA on all light surfaces */
+  --color-ink-soft: #4a4568;
+  --color-grape: #6d3fd9;        /* primary: 6.1:1 on white */
+  --color-grape-light: #e9ddff;
+  --color-coral: #c2410c;        /* text-safe coral */
+  --color-coral-light: #ffe1d2;
+  --color-mint: #0f766e;
+  --color-mint-light: #ccf5ec;
+  --color-sun: #fcd34d;
+  --color-sun-light: #fff3c4;
+  --color-sky: #1d4ed8;
+  --color-sky-light: #dbe8ff;
+  --color-pink: #be185d;
+  --color-pink-light: #ffdcec;
+}
+
+@layer components {
+  /* Claymorphism: rounded, puffy, outer drop + inner highlights */
+  .clay {
+    border-radius: 2rem;
+    background: white;
+    box-shadow:
+      0 18px 36px -12px rgb(76 50 140 / 0.28),
+      inset -6px -8px 14px rgb(76 50 140 / 0.10),
+      inset 6px 8px 14px rgb(255 255 255 / 0.9);
+  }
+  .clay-sm {
+    border-radius: 1.25rem;
+    box-shadow:
+      0 10px 20px -8px rgb(76 50 140 / 0.30),
+      inset -4px -5px 9px rgb(76 50 140 / 0.12),
+      inset 4px 5px 9px rgb(255 255 255 / 0.85);
+  }
+  .clay-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 3.25rem;           /* large touch target */
+    padding: 0 1.75rem;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: transform 150ms ease, box-shadow 150ms ease;
+    box-shadow:
+      0 12px 22px -8px rgb(76 50 140 / 0.45),
+      inset -4px -5px 10px rgb(0 0 0 / 0.18),
+      inset 4px 5px 10px rgb(255 255 255 / 0.35);
+  }
+  .clay-btn:hover { transform: translateY(-2px); }
+  .clay-btn:active { transform: translateY(1px) scale(0.98); }
+  .clay-btn:focus-visible { outline: 3px solid var(--color-sun); outline-offset: 3px; }
+  .han { font-family: var(--font-han); }
+}
+
+body { background: var(--color-cream); color: var(--color-ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .clay-btn, .float { transition: none !important; animation: none !important; }
+}
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
+.float { animation: float 5s ease-in-out infinite; }

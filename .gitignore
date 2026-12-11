@@ -1,0 +1,15 @@
+node_modules
+.next
+# secrets: every .env file except the template (covers .env.local and backups like .env.local.local-backup)
+.env*
+!.env.example
+next-env.d.ts
+*.tsbuildinfo
+supabase/.temp
+.claude/settings.local.json
+
+# downloaded source datasets
+data/raw/
+
+# editor/agent tooling runtime files
+.github/modernize/

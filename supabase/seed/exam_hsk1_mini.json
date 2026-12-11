@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "hsk1-de-thi-thu-mini",
+    "hsk_level": 1,
+    "title_vi": "Đề thi thử mini HSK 1",
+    "time_limit_min": 15,
+    "pass_score": 60,
+    "questions": [
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói làm nghề gì?",
+        "tts_text": "我是老师。",
+        "options": [
+          "Lái xe",
+          "Học sinh",
+          "Giáo viên",
+          "Bác sĩ"
+        ],
+        "answer": "Giáo viên",
+        "points": 8,
+        "explanation_vi": "我是老师 — Tôi là giáo viên."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Nhà người nói có mấy người?",
+        "tts_text": "我家有三口人。",
+        "options": [
+          "3",
+          "4",
+          "8",
+          "2"
+        ],
+        "answer": "3",
+        "points": 8,
+        "explanation_vi": "三口人 — ba người."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người nói uống gì?",
+        "tts_text": "我不喝茶，我喝水。",
+        "options": [
+          "Trà",
+          "Nước",
+          "Không uống gì",
+          "Cà phê"
+        ],
+        "answer": "Nước",
+        "points": 8,
+        "explanation_vi": "不喝茶，喝水 — không uống trà, uống nước."
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Người trả lời đi đâu?",
+        "tts_text": "你去哪儿？我去北京。",
+        "options": [
+          "Không đi đâu",
+          "Đến trường",
+          "Bắc Kinh",
+          "Về nhà"
+        ],
+        "answer": "Bắc Kinh",
+        "points": 8
+      },
+      {
+        "section": "listening",
+        "prompt": "Nghe và chọn: Quyển sách là của ai?",
+        "tts_text": "这是我朋友的书。",
+        "options": [
+          "Giáo viên",
+          "Bạn của người nói",
+          "Người nói",
+          "Mẹ của người nói"
+        ],
+        "answer": "Bạn của người nói",
+        "points": 8,
+        "explanation_vi": "我朋友的书 — sách của bạn tôi."
+      },
+      {
+        "section": "reading",
+        "prompt": "“学生” nghĩa là:",
+        "options": [
+          "bạn bè",
+          "sách",
+          "học sinh",
+          "giáo viên"
+        ],
+        "answer": "học sinh",
+        "points": 8
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 你是越南人___？",
+        "options": [
+          "的",
+          "不",
+          "是",
+          "吗"
+        ],
+        "answer": "吗",
+        "points": 8,
+        "explanation_vi": "Câu hỏi có/không kết thúc bằng 吗."
+      },
+      {
+        "section": "reading",
+        "prompt": "Chọn từ điền vào chỗ trống: 我爸爸___老师。",
+        "options": [
+          "很",
+          "是",
+          "的",
+          "吗"
+        ],
+        "answer": "是",
+        "points": 8
+      },
+      {
+        "section": "reading",
+        "prompt": "“Tôi yêu mẹ.” là câu nào?",
+        "options": [
+          "妈妈爱我。",
+          "我是妈妈。",
+          "我爱妈妈。",
+          "我的妈妈。"
+        ],
+        "answer": "我爱妈妈。",
+        "points": 8
+      },
+      {
+        "section": "reading",
+        "prompt": "Đọc: 我叫小明，我八岁。Câu nào đúng?",
+        "options": [
+          "Tiểu Minh 18 tuổi",
+          "Tiểu Minh ở Bắc Kinh",
+          "Tiểu Minh là giáo viên",
+          "Tiểu Minh 8 tuổi"
+        ],
+        "answer": "Tiểu Minh 8 tuổi",
+        "points": 8
+      },
+      {
+        "section": "writing",
+        "prompt": "Viết chữ Hán cho “nǐ hǎo” (xin chào):",
+        "options": [],
+        "answer": "你好",
+        "points": 10
+      },
+      {
+        "section": "writing",
+        "prompt": "Sắp xếp và viết lại thành câu: 是 / 我 / 学生",
+        "options": [],
+        "answer": "我是学生",
+        "points": 10,
+        "explanation_vi": "Chủ ngữ + 是 + danh từ."
+      }
+    ]
+  }
+]

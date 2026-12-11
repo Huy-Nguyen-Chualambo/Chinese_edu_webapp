@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "hsk4-nghe-phong-van-xin-viec",
+    "hsk_level": 4,
+    "sort_order": 1,
+    "title_vi": "Phỏng vấn xin việc",
+    "title_hanzi": "面试",
+    "audio_url": null,
+    "lines": [
+      {"speaker": "A", "hanzi": "你好，请先简单介绍一下你自己。", "pinyin": "Nǐ hǎo, qǐng xiān jiǎndān jièshào yíxià nǐ zìjǐ.", "vi": "Chào bạn, mời bạn giới thiệu ngắn gọn về bản thân."},
+      {"speaker": "B", "hanzi": "您好！我叫阮安，来自越南，去年在北京大学硕士毕业。", "pinyin": "Nín hǎo! Wǒ jiào Ruǎn Ān, láizì Yuènán, qùnián zài Běijīng Dàxué shuòshì bìyè.", "vi": "Chào anh! Tôi tên Nguyễn An, đến từ Việt Nam, năm ngoái tốt nghiệp thạc sĩ ở Đại học Bắc Kinh."},
+      {"speaker": "A", "hanzi": "你为什么来我们公司应聘？", "pinyin": "Nǐ wèi shénme lái wǒmen gōngsī yìngpìn?", "vi": "Vì sao bạn đến ứng tuyển vào công ty chúng tôi?"},
+      {"speaker": "B", "hanzi": "一方面，我的专业跟这个工作很符合；另一方面，我对贵公司的工作很感兴趣。", "pinyin": "Yì fāngmiàn, wǒ de zhuānyè gēn zhège gōngzuò hěn fúhé; lìng yì fāngmiàn, wǒ duì guì gōngsī de gōngzuò hěn gǎn xìngqù.", "vi": "Một mặt, chuyên ngành của tôi rất phù hợp với công việc này; mặt khác, tôi rất hứng thú với công việc ở quý công ty."},
+      {"speaker": "A", "hanzi": "这个工作经常要出差，压力也比较大，你能接受吗？", "pinyin": "Zhège gōngzuò jīngcháng yào chūchāi, yālì yě bǐjiào dà, nǐ néng jiēshòu ma?", "vi": "Công việc này thường phải đi công tác, áp lực cũng khá lớn, bạn có chấp nhận được không?"},
+      {"speaker": "B", "hanzi": "没问题。我性格比较冷静，而且不怕困难。", "pinyin": "Méi wèntí. Wǒ xìnggé bǐjiào lěngjìng, érqiě bú pà kùnnan.", "vi": "Không vấn đề gì. Tính tôi khá điềm tĩnh, hơn nữa không sợ khó khăn."},
+      {"speaker": "A", "hanzi": "好的。结果我们会在一个星期以内通知你。", "pinyin": "Hǎo de. Jiéguǒ wǒmen huì zài yí ge xīngqī yǐnèi tōngzhī nǐ.", "vi": "Được rồi. Chúng tôi sẽ thông báo kết quả cho bạn trong vòng một tuần."},
+      {"speaker": "B", "hanzi": "谢谢您，我等您的消息。", "pinyin": "Xièxie nín, wǒ děng nín de xiāoxi.", "vi": "Cảm ơn anh, tôi chờ tin của anh."}
+    ]
+  },
+  {
+    "slug": "hsk4-nghe-du-lich-mot-minh",
+    "hsk_level": 4,
+    "sort_order": 2,
+    "title_vi": "Chuyến du lịch một mình",
+    "title_hanzi": "一个人的旅行",
+    "audio_url": null,
+    "lines": [
+      {"speaker": null, "hanzi": "去年暑假，我第一次一个人去旅行。", "pinyin": "Qùnián shǔjià, wǒ dìyī cì yí ge rén qù lǚxíng.", "vi": "Kỳ nghỉ hè năm ngoái, lần đầu tiên tôi đi du lịch một mình."},
+      {"speaker": null, "hanzi": "出发以前，我本来很紧张，担心会遇到各种问题。", "pinyin": "Chūfā yǐqián, wǒ běnlái hěn jǐnzhāng, dānxīn huì yùdào gè zhǒng wèntí.", "vi": "Trước khi xuất phát, lúc đầu tôi rất căng thẳng, lo sẽ gặp đủ thứ vấn đề."},
+      {"speaker": null, "hanzi": "没想到，飞机竟然晚点了三个小时，我差点儿没赶上动车。", "pinyin": "Méi xiǎngdào, fēijī jìngrán wǎndiǎnle sān ge xiǎoshí, wǒ chàdiǎnr méi gǎnshàng dòngchē.", "vi": "Không ngờ máy bay trễ những ba tiếng, tôi suýt nữa không kịp tàu cao tốc."},
+      {"speaker": null, "hanzi": "不过，一路上我遇到了很多友好的人。", "pinyin": "Búguò, yílù shang wǒ yùdàole hěn duō yǒuhǎo de rén.", "vi": "Có điều, dọc đường tôi gặp được rất nhiều người thân thiện."},
+      {"speaker": null, "hanzi": "宾馆的服务员不仅给我介绍了附近的景点，还告诉我哪儿的小吃最有名。", "pinyin": "Bīnguǎn de fúwùyuán bùjǐn gěi wǒ jièshàole fùjìn de jǐngdiǎn, hái gàosu wǒ nǎr de xiǎochī zuì yǒumíng.", "vi": "Nhân viên khách sạn không chỉ giới thiệu cho tôi các điểm tham quan gần đó, mà còn nói cho tôi biết món ăn vặt ở đâu nổi tiếng nhất."},
+      {"speaker": null, "hanzi": "通过这次旅行，我变得更加自信了。", "pinyin": "Tōngguò zhè cì lǚxíng, wǒ biàn de gèngjiā zìxìn le.", "vi": "Qua chuyến đi này, tôi trở nên tự tin hơn."},
+      {"speaker": null, "hanzi": "我觉得，一直担心，不如勇敢地去试一试。", "pinyin": "Wǒ juéde, yìzhí dānxīn, bùrú yǒnggǎn de qù shì yi shì.", "vi": "Tôi thấy, cứ lo lắng mãi thì không bằng dũng cảm thử xem."}
+    ]
+  }
+]
