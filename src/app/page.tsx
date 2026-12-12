@@ -198,6 +198,10 @@ export default async function LandingPage({ searchParams }: { searchParams: Prom
           <p>© {new Date().getFullYear()} HànNgữ Vui · Học tiếng Trung giản thể theo HSK 3.0</p>
           <p>Dữ liệu từ điển: CC-CEDICT (CC BY-SA 4.0) · Câu ví dụ: Tatoeba (CC BY 2.0 FR)</p>
         </div>
+        <nav className="mx-auto mt-3 flex max-w-6xl gap-6 px-5 text-sm font-semibold text-ink-soft" aria-label="Liên kết pháp lý">
+          <Link href="/privacy" className="hover:text-grape">Chính sách quyền riêng tư</Link>
+          <Link href="/terms" className="hover:text-grape">Điều khoản sử dụng</Link>
+        </nav>
       </footer>
     </div>
   );

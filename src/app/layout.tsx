@@ -14,8 +14,13 @@ const notoSC = Noto_Sans_SC({
 });
 
 export const metadata: Metadata = {
-  title: "Học Tiếng Trung HSK 3.0 — Vui như chơi",
-  description: "Lộ trình học tiếng Trung (giản thể) theo HSK 3.0 cấp 1–6 dành cho người Việt.",
+  title: "HànNgữ Vui — Học tiếng Trung HSK 3.0",
+  description: "HànNgữ Vui: lộ trình học tiếng Trung (giản thể) theo HSK 3.0 cấp 1–6 dành cho người Việt.",
+  applicationName: "HànNgữ Vui",
+  // Optional: Google Search Console meta-tag verification token (set in the hosting environment)
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : undefined,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
