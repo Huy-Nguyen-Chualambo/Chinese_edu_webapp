@@ -14,7 +14,7 @@ const STATUS: Record<string, { label: string; cls: string }> = {
 export function WordRow({ word, status = "new" }: { word: Word; status?: string }) {
   const st = STATUS[status] ?? STATUS.new;
   return (
-    <li className="clay-sm flex items-center gap-4 bg-white p-4">
+    <li className="clay-sm flex items-center gap-3 bg-white p-3 sm:gap-4 sm:p-4">
       <SpeakButton text={word.hanzi} />
       <Link href={`/words/${word.id}`} className="min-w-0 flex-1">
         <p className="han text-2xl font-bold">{word.hanzi}</p>

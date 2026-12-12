@@ -43,13 +43,13 @@ export function MatchingGame({ words, onPair }: { words: Word[]; onPair: (ok: bo
     }
   };
 
-  const cell = "clay-sm min-h-16 w-full px-3 font-semibold transition";
+  const cell = "clay-sm min-h-16 w-full break-words px-2 text-sm font-semibold transition sm:px-3 sm:text-base";
   return (
     <div className="mx-auto max-w-2xl">
       <p className="mb-4 text-center font-bold text-ink-soft">
         Nối chữ Hán với {target === "meaning" ? "nghĩa tiếng Việt" : "pinyin"}
       </p>
-      <div className="grid grid-cols-2 gap-4">
+      <div className="grid grid-cols-2 gap-3 sm:gap-4">
         <ul className="grid gap-3">
           {batch.map((w) => (
             <li key={w.id}>

@@ -4,13 +4,14 @@ import { SpeakButton } from "@/components/SpeakButton";
 import { StrokeOrder } from "@/components/StrokeOrder";
 import { Meaning, Pinyin } from "@/components/StudyPrefs";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function WordPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const supabase = await createClient();
   const { data: word } = await supabase.from("words").select("*").eq("id", id).maybeSingle();
   if (!word) notFound();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const [{ data: examples }, { data: progress }] = await Promise.all([
     supabase.from("example_sentences").select("*").eq("word_id", id).order("sort_order"),
     supabase.from("user_word_progress").select("*").eq("user_id", user!.id).eq("word_id", id).maybeSingle(),

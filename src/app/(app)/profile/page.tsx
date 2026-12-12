@@ -2,10 +2,11 @@ import Link from "next/link";
 import { Avatar } from "@/components/Avatar";
 import { ProfileForm } from "@/components/ProfileForm";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function ProfilePage() {
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const uid = user!.id;
   const [{ data: profile }, { data: stats }] = await Promise.all([
     supabase.from("profiles").select("*").eq("id", uid).single(),

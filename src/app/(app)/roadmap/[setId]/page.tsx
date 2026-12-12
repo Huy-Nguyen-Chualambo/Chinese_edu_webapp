@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { WordRow } from "@/components/WordRow";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 const GAMES = [
   { game: "flashcard", label: "Thẻ từ", icon: "🃏" },
@@ -19,7 +20,7 @@ export default async function SetPage({ params }: { params: Promise<{ setId: str
 
   const { data: items } = await supabase.from("word_set_items").select("word_id, sort_order").eq("set_id", setId).order("sort_order");
   const ids = (items ?? []).map((i) => i.word_id);
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const [{ data: words }, { data: progress }] = await Promise.all([
     supabase.from("words").select("*").in("id", ids),
     supabase.from("user_word_progress").select("word_id, status").eq("user_id", user!.id).in("word_id", ids),

@@ -1,9 +1,10 @@
 import { StoreGrid } from "@/components/StoreGrid";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function StorePage() {
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const uid = user!.id;
   const [{ data: items }, { data: inventory }, { data: stats }, { data: profile }] = await Promise.all([
     supabase.from("shop_items").select("*").eq("is_active", true).order("category").order("price_coins"),

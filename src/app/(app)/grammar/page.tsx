@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 import { normalizePinyin } from "@/lib/text";
 
 const LEVEL_COLORS = ["bg-coral-light", "bg-sun-light", "bg-mint-light", "bg-sky-light", "bg-pink-light", "bg-grape-light"];
@@ -10,7 +11,7 @@ export default async function GrammarListPage({ searchParams }: { searchParams: 
   const level = Number(sp.level) || 0;
 
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const [{ data: lessons }, { data: progress }] = await Promise.all([
     supabase.from("grammar_lessons").select("id, slug, hsk_level, sort_order, title_hanzi, title_pinyin, title_vi")
       .order("hsk_level").order("sort_order"),

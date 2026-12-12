@@ -5,6 +5,7 @@ import { MarkCompletedButton } from "@/components/MarkCompletedButton";
 import { SpeakButton } from "@/components/SpeakButton";
 import { Meaning, Pinyin } from "@/components/StudyPrefs";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function GrammarLessonPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -12,7 +13,7 @@ export default async function GrammarLessonPage({ params }: { params: Promise<{ 
   const { data: lesson } = await supabase.from("grammar_lessons").select("*").eq("slug", slug).maybeSingle();
   if (!lesson) notFound();
 
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const [{ data: patterns }, { data: questions }, { data: progress }] = await Promise.all([
     supabase.from("grammar_patterns").select("*").eq("lesson_id", lesson.id).order("sort_order"),
     supabase.from("grammar_questions").select("*").eq("lesson_id", lesson.id).order("sort_order"),

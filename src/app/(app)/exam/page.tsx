@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function ExamListPage() {
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const [{ data: papers }, { data: attempts }] = await Promise.all([
     supabase.from("exam_papers").select("*").eq("is_published", true).order("hsk_level").order("title_vi"),
     supabase.from("exam_attempts").select("paper_id, score, passed").eq("user_id", user!.id).not("submitted_at", "is", null),

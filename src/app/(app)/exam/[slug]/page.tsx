@@ -4,13 +4,14 @@ import { startExam } from "@/app/(app)/actions";
 import { VoiceWarning } from "@/components/VoiceWarning";
 import { SECTION_LABEL, SECTIONS } from "@/lib/exam";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function ExamIntroPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const supabase = await createClient();
   const { data: paper } = await supabase.from("exam_papers").select("*").eq("slug", slug).eq("is_published", true).maybeSingle();
   if (!paper) notFound();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const [{ data: questions }, { data: attempts }] = await Promise.all([
     supabase.rpc("get_exam_questions", { p_paper_id: paper.id }),
     supabase.from("exam_attempts").select("*").eq("user_id", user!.id).eq("paper_id", paper.id).order("started_at", { ascending: false }),

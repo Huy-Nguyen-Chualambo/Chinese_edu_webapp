@@ -53,13 +53,26 @@
       inset -4px -5px 10px rgb(0 0 0 / 0.18),
       inset 4px 5px 10px rgb(255 255 255 / 0.35);
   }
-  .clay-btn:hover { transform: translateY(-2px); }
+  @media (hover: hover) { .clay-btn:hover { transform: translateY(-2px); } }
   .clay-btn:active { transform: translateY(1px) scale(0.98); }
   .clay-btn:focus-visible { outline: 3px solid var(--color-sun); outline-offset: 3px; }
   .han { font-family: var(--font-han); }
+
+  /* Phones: single, lighter shadow layers. Long lists of puffy cards are expensive to paint. */
+  @media (max-width: 767px) {
+    .clay {
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 18px -10px rgb(76 50 140 / 0.30), inset -3px -4px 8px rgb(76 50 140 / 0.08), inset 3px 4px 8px rgb(255 255 255 / 0.9);
+    }
+    .clay-sm {
+      box-shadow: 0 5px 12px -6px rgb(76 50 140 / 0.30), inset -2px -3px 6px rgb(76 50 140 / 0.10), inset 2px 3px 6px rgb(255 255 255 / 0.85);
+    }
+    .clay-btn { padding: 0 1.25rem; box-shadow: 0 8px 14px -8px rgb(76 50 140 / 0.45), inset -3px -4px 7px rgb(0 0 0 / 0.16), inset 3px 4px 7px rgb(255 255 255 / 0.3); }
+  }
 }
 
-body { background: var(--color-cream); color: var(--color-ink); }
+body { background: var(--color-cream); color: var(--color-ink); overflow-wrap: break-word; -webkit-tap-highlight-color: transparent; }
+html { -webkit-text-size-adjust: 100%; }
 
 @media (prefers-reduced-motion: reduce) {
   .clay-btn, .float { transition: none !important; animation: none !important; }

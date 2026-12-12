@@ -1,5 +1,6 @@
 import { WordRow } from "@/components/WordRow";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function WordsPage({ searchParams }: { searchParams: Promise<{ q?: string; by?: string; level?: string }> }) {
   const sp = await searchParams;
@@ -19,7 +20,7 @@ export default async function WordsPage({ searchParams }: { searchParams: Promis
   }
   const { data: words } = await query;
 
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const ids = (words ?? []).map((w) => w.id);
   const { data: progress } = ids.length
     ? await supabase.from("user_word_progress").select("word_id, status").eq("user_id", user!.id).in("word_id", ids)

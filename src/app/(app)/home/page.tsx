@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 function startOfVnDay() {
   // Midnight in Asia/Ho_Chi_Minh (UTC+7, no DST) as an ISO timestamp
@@ -10,7 +11,7 @@ function startOfVnDay() {
 
 export default async function HomePage() {
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const uid = user!.id;
   const [{ data: profile }, { data: stats }, { count: dueCount }, { count: todayCount }, { data: levels }, { data: games }] =
     await Promise.all([

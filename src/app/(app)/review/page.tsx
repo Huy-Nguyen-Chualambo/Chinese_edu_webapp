@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { ReviewQueue } from "@/components/ReviewQueue";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function ReviewPage() {
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   const { data: due } = await supabase.from("user_word_progress").select("word_id")
     .eq("user_id", user!.id).lte("due_at", new Date().toISOString())
     .order("due_at").limit(50);

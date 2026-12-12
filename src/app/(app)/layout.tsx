@@ -4,10 +4,11 @@ import { AppNav } from "@/components/AppNav";
 import { Avatar } from "@/components/Avatar";
 import { PrefsToggles, StudyPrefsProvider } from "@/components/StudyPrefs";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   if (!user) redirect("/?login=required");
   const [{ data: stats }, { data: profile }] = await Promise.all([
     supabase.from("user_stats").select("xp, coins, streak").eq("user_id", user.id).maybeSingle(),
@@ -23,7 +24,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   const chip = "clay-sm flex min-h-10 shrink-0 items-center px-2.5 sm:px-3";
   return (
     <StudyPrefsProvider>
-      <div className="min-h-screen pb-24 md:pb-10" style={backgroundCss ? { background: backgroundCss, backgroundAttachment: "fixed" } : undefined}>
+      <div className="min-h-screen pb-28 md:pb-10" style={backgroundCss ? { background: backgroundCss } : undefined}>
         <header className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-3 pt-4 sm:px-5 sm:pt-5">
           <Link href="/home" className="hidden items-center gap-2 text-lg font-extrabold sm:flex">
             <span className="clay-sm han grid h-10 w-10 place-items-center bg-coral-light text-xl text-coral">汉</span>
@@ -41,7 +42,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
           </div>
         </header>
         <div className="mt-4"><AppNav /></div>
-        <main className="mx-auto max-w-5xl px-5 py-6">{children}</main>
+        <main className="mx-auto max-w-5xl px-4 py-5 sm:px-5 sm:py-6">{children}</main>
       </div>
     </StudyPrefsProvider>
   );

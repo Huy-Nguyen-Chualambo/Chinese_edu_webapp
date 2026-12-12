@@ -2,6 +2,7 @@ import Link from "next/link";
 import { redirect } from "next/navigation";
 import { GoogleSignInButton } from "@/components/GoogleSignInButton";
 import { createClient } from "@/lib/supabase/server";
+import { getCurrentUser } from "@/lib/supabase/user";
 
 const LEVELS = [
   { level: 1, words: 300,  hanzi: "你好", theme: "Chào hỏi, số đếm, gia đình",      bg: "bg-coral-light", fg: "text-coral" },
@@ -26,7 +27,7 @@ const TESTIMONIALS = [
 export default async function LandingPage({ searchParams }: { searchParams: Promise<{ login?: string }> }) {
   const { login } = await searchParams;
   const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
+  const user = await getCurrentUser();
   if (user) redirect("/home");
 
   const maxXp = Math.max(...DEMO_WEEK.map((d) => d.xp));

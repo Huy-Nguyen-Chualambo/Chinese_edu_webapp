@@ -18,8 +18,8 @@ export function AppNav() {
   const path = usePathname();
   return (
     <nav aria-label="Điều hướng ứng dụng"
-      className="fixed inset-x-0 bottom-0 z-20 border-t border-ink/10 bg-cream/95 backdrop-blur md:static md:border-0 md:bg-transparent">
-      <ul className="mx-auto flex max-w-5xl gap-1 overflow-x-auto px-2 py-2 md:flex-wrap md:gap-3 md:overflow-visible md:px-5">
+      className="fixed inset-x-0 bottom-0 z-20 border-t border-ink/10 bg-cream pb-[env(safe-area-inset-bottom)] md:static md:pb-0 md:border-0 md:bg-transparent">
+      <ul className="mx-auto flex max-w-5xl gap-1 overflow-x-auto overscroll-x-contain px-2 py-2 md:flex-wrap md:gap-3 md:overflow-visible md:px-5">
         {ITEMS.map((it) => {
           const active = path === it.href || path.startsWith(it.href + "/");
           return (
